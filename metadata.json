@@ -1,6 +1,0 @@
-{
-  "name": "Sententiae — ラテン語格言100選",
-  "description": "ラテン語の格言や有名なフレーズ100個を、原文・読み・英訳・日本語訳・解説付きで快適に閲覧できるアーカイブアプリ。",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
