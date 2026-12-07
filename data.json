@@ -1,0 +1,1642 @@
+[
+  {
+    "id": 1,
+    "latin": "Carpe diem.",
+    "reading": "カルペ・ディエム",
+    "english": "Seize the day.",
+    "japanese": "その日を摘め（今この瞬間を大切にせよ）。",
+    "author": "ホラティウス",
+    "category": "人生・時間",
+    "note": "古代ローマの詩人ホラティウスの『頌歌』の一節。未来を当てにせず、今日という日を精一杯生きよという教え。",
+    "words": [
+      { "word": "Carpe", "lemma": "carpō", "pos": "動詞・命令法現在2単", "meaning": "摘め、味わえ" },
+      { "word": "diem", "lemma": "diēs", "pos": "名詞・男性対格単数", "meaning": "日、今日を" }
+    ],
+    "grammar": "動詞 carpō の命令法現在2人称単数 carpe が、直接目的語である男性対格単数 diem を支配する簡潔な命令文です。元来は果実や花を「摘み取る」という意味の動詞が比喩的に使われています。"
+  },
+  {
+    "id": 2,
+    "latin": "Memento mori.",
+    "reading": "メメント・モリ",
+    "english": "Remember that you must die.",
+    "japanese": "死を思え（自分がいつか死ぬことを忘れるな）。",
+    "author": "古代ローマの格言",
+    "category": "人生・時間",
+    "note": "凱旋式の将軍の背後で奴隷が囁いた言葉とされ、生の有限性を自覚することで謙虚さと今の価値を説く。",
+    "words": [
+      { "word": "Memento", "lemma": "meminī", "pos": "欠如動詞・命令法未来2単", "meaning": "覚えておけ、思え" },
+      { "word": "mori", "lemma": "morior", "pos": "形式受動態動詞・不定法現在", "meaning": "死ぬこと" }
+    ],
+    "grammar": "完了形しか持たない欠如動詞 meminī の命令法未来 mementō（「常に心に留めておけ」）が、形式受動態動詞 morior の不定法現在 morī を目的語として取る構文です。"
+  },
+  {
+    "id": 3,
+    "latin": "Tempus fugit.",
+    "reading": "テンプス・フギト",
+    "english": "Time flies.",
+    "japanese": "時は逃げる（光陰矢の如し）。",
+    "author": "ウェルギリウス",
+    "category": "人生・時間",
+    "note": "ウェルギリウスの『農耕詩』にある「かけがえのない時は逃げ去る」に由来し、日時計の銘文によく刻まれる。",
+    "words": [
+      { "word": "Tempus", "lemma": "tempus", "pos": "名詞・中性主格単数", "meaning": "時、時間" },
+      { "word": "fugit", "lemma": "fugiō", "pos": "動詞・直説法現在3単", "meaning": "逃げる、過ぎ去る" }
+    ],
+    "grammar": "第3変化中性名詞 tempus（主格単数）を主語とし、自動詞 fugiō の直説法現在3人称単数 fugit で受ける最も基本的な「主語＋動詞」の文構造です。"
+  },
+  {
+    "id": 4,
+    "latin": "Ars longa, vita brevis.",
+    "reading": "アルス・ロンガ、ウィータ・ブレウィス",
+    "english": "Art is long, life is short.",
+    "japanese": "芸術（技術）は長く、人生は短し。",
+    "author": "ヒポクラテス（セネカ訳）",
+    "category": "人生・時間",
+    "note": "もともとは医術の習得に一生がかかることを説いたヒポクラテスの箴言をセネカがラテン語に訳したもの。",
+    "words": [
+      { "word": "Ars", "lemma": "ars", "pos": "名詞・女性主格単数", "meaning": "技術、芸術" },
+      { "word": "longa", "lemma": "longus", "pos": "形容詞・女性主格単数", "meaning": "長い" },
+      { "word": "vita", "lemma": "vīta", "pos": "名詞・女性主格単数", "meaning": "人生、命" },
+      { "word": "brevis", "lemma": "brevis", "pos": "形容詞・女性主格単数", "meaning": "短い" }
+    ],
+    "grammar": "繋辞動詞 est（〜である）が省略された格言特有の簡潔な体言止め構文です。女性名詞 ars・vīta に合わせ、述語形容詞 longa・brevis もそれぞれ女性主格単数で性・数・格が一致しています。"
+  },
+  {
+    "id": 5,
+    "latin": "Cogito, ergo sum.",
+    "reading": "コギト・エルゴ・スム",
+    "english": "I think, therefore I am.",
+    "japanese": "我思う、ゆえに我あり。",
+    "author": "ルネ・デカルト",
+    "category": "知恵・学び",
+    "note": "デカルトが『哲学原理』で用いた近代哲学の出発点。すべてを疑っても、疑っている自分の存在だけは確実だとする命題。",
+    "words": [
+      { "word": "Cogito", "lemma": "cōgitō", "pos": "動詞・直説法現在1単", "meaning": "私は考える、思う" },
+      { "word": "ergo", "lemma": "ergō", "pos": "副詞・接続詞", "meaning": "ゆえに、それゆえ" },
+      { "word": "sum", "lemma": "sum (esse)", "pos": "不規則動詞・直説法現在1単", "meaning": "私は存在する" }
+    ],
+    "grammar": "ラテン語では動詞の活用語尾が人称を示すため、主語 ego（私は）が省略されています。cōgitō（思考する）と存在動詞 sum（在る）を帰結の副詞 ergō で結んだ命題です。"
+  },
+  {
+    "id": 6,
+    "latin": "Veni, vidi, vici.",
+    "reading": "ウェニ・ウィディ・ウィキ",
+    "english": "I came, I saw, I conquered.",
+    "japanese": "来た、見た、勝った。",
+    "author": "ユリウス・カエサル",
+    "category": "勇気・行動",
+    "note": "紀元前47年、ゼラの戦いで電撃的な勝利を収めたカエサルがローマ元老院へ送った簡潔な戦勝報告。",
+    "words": [
+      { "word": "Veni", "lemma": "veniō", "pos": "動詞・直説法完了1単", "meaning": "私は来た" },
+      { "word": "vidi", "lemma": "videō", "pos": "動詞・直説法完了1単", "meaning": "私は見た" },
+      { "word": "vici", "lemma": "vincō", "pos": "動詞・直説法完了1単", "meaning": "私は勝った" }
+    ],
+    "grammar": "直説法完了1人称単数の動詞3語を接続詞なしで並べた「接続詞省略（アシュンデトン）」と頭韻（v-）の修辞です。いずれも2音節で統一され、電光石火のスピード感を演出しています。"
+  },
+  {
+    "id": 7,
+    "latin": "Alea iacta est.",
+    "reading": "アーレア・ヤクタ・エスト",
+    "english": "The die is cast.",
+    "japanese": "賽は投げられた。",
+    "author": "ユリウス・カエサル",
+    "category": "勇気・行動",
+    "note": "カエサルがルビコン川を渡って内戦へ踏み切る際に放ったとされる言葉。もはや後戻りはできない決断を表す。",
+    "words": [
+      { "word": "Alea", "lemma": "ālea", "pos": "名詞・女性主格単数", "meaning": "賽（さいころ）、賭け" },
+      { "word": "iacta est", "lemma": "iaciō", "pos": "動詞・直説法完了受動3単", "meaning": "投げられた" }
+    ],
+    "grammar": "完了受動態は「完了分詞＋esse（現在）」で作ります。主語 ālea が女性単数であるため、完了分詞も女性主格単数 iacta に一致しています。"
+  },
+  {
+    "id": 8,
+    "latin": "Per aspera ad astra.",
+    "reading": "ペル・アスペラ・アド・アストラ",
+    "english": "Through hardships to the stars.",
+    "japanese": "困難を通じて星々へ。",
+    "author": "セネカに由来",
+    "category": "勇気・行動",
+    "note": "苦難や試練を乗り越えてこそ、栄光や高みに到達できるという格言。大学や宇宙機関の標語としても有名。",
+    "words": [
+      { "word": "Per", "lemma": "per", "pos": "前置詞（+対格）", "meaning": "〜を通って、〜を経て" },
+      { "word": "aspera", "lemma": "asper", "pos": "形容詞・中性対格複数（名詞化）", "meaning": "険しいもの、苦難" },
+      { "word": "ad", "lemma": "ad", "pos": "前置詞（+対格）", "meaning": "〜へ、〜に向かって" },
+      { "word": "astra", "lemma": "astrum", "pos": "名詞・中性対格複数", "meaning": "星々" }
+    ],
+    "grammar": "対格支配の前置詞 per と ad を対置し、動詞（例えば「進む」）を省略した標語表現です。形容詞の中性複数形 aspera が「険しい事柄（苦難）」と名詞化されています。"
+  },
+  {
+    "id": 9,
+    "latin": "Amor fati.",
+    "reading": "アモール・ファティ",
+    "english": "Love of fate.",
+    "japanese": "運命愛（自らの運命を愛せよ）。",
+    "author": "ストア派・ニーチェ",
+    "category": "運命・哲学",
+    "note": "人生に起こる苦難や必然をただ耐えるのではなく、積極的に肯定し愛する姿勢を示す哲学的概念。",
+    "words": [
+      { "word": "Amor", "lemma": "amor", "pos": "名詞・男性主格単数", "meaning": "愛" },
+      { "word": "fati", "lemma": "fātum", "pos": "名詞・中性属格単数", "meaning": "運命の（運命への）" }
+    ],
+    "grammar": "主格名詞 amor を属格 fātī が修飾する名詞句です。ここでの fātī は「運命を愛すること」という愛の対象を表す「目的語的属格」です。"
+  },
+  {
+    "id": 10,
+    "latin": "Amor vincit omnia.",
+    "reading": "アモール・ウィンキト・オムニア",
+    "english": "Love conquers all.",
+    "japanese": "愛はすべてを征服する。",
+    "author": "ウェルギリウス",
+    "category": "愛・人間",
+    "note": "ウェルギリウス『牧歌』第10歌の「Omnia vincit Amor」から広まった言葉。チョーサーの『カンタベリー物語』にも登場する。",
+    "words": [
+      { "word": "Amor", "lemma": "amor", "pos": "名詞・男性主格単数", "meaning": "愛" },
+      { "word": "vincit", "lemma": "vincō", "pos": "動詞・直説法現在3単", "meaning": "打ち勝つ、征服する" },
+      { "word": "omnia", "lemma": "omnis", "pos": "形容詞・中性対格複数（名詞化）", "meaning": "すべてのもの" }
+    ],
+    "grammar": "主語 amor（主格）、他動詞 vincit（現在3単）、直接目的語 omnia（中性複数対格の名詞的用法＝万事・すべて）による典型的なSVO語順の文です。"
+  },
+  {
+    "id": 11,
+    "latin": "Mens sana in corpore sano.",
+    "reading": "メンス・サーナ・イン・コルポレ・サーノ",
+    "english": "A sound mind in a sound body.",
+    "japanese": "健全な身体に健全な精神。",
+    "author": "ユウェナリス",
+    "category": "愛・人間",
+    "note": "ローマの風刺詩人ユウェナリスの句。本来は「健全な身体に健全な精神が宿ることを祈るべきだ」という祈願の言葉。",
+    "words": [
+      { "word": "Mens", "lemma": "mēns", "pos": "名詞・女性主格単数", "meaning": "精神、心" },
+      { "word": "sana", "lemma": "sānus", "pos": "形容詞・女性主格単数", "meaning": "健全な" },
+      { "word": "in", "lemma": "in", "pos": "前置詞（+奪格）", "meaning": "〜の中に" },
+      { "word": "corpore", "lemma": "corpus", "pos": "名詞・中性奪格単数", "meaning": "身体" },
+      { "word": "sano", "lemma": "sānus", "pos": "形容詞・中性奪格単数", "meaning": "健全な" }
+    ],
+    "grammar": "場所を表す前置詞 in が奪格を支配し、中性名詞 corpus の奪格単数 corpore に形容詞 sānō が一致しています。前半の女性主格 mēns sāna と対照的に響き合う名詞句です。"
+  },
+  {
+    "id": 12,
+    "latin": "Errare humanum est.",
+    "reading": "エラーレ・フーマーヌム・エスト",
+    "english": "To err is human.",
+    "japanese": "過つのは人間の常である。",
+    "author": "セネカ・キケロに由来",
+    "category": "知恵・学び",
+    "note": "誰にでも間違いはあるという寛容の格言。後半に「過ちに固執するのは愚か」と続くこともある。",
+    "words": [
+      { "word": "Errare", "lemma": "errō", "pos": "動詞・不定法現在", "meaning": "迷うこと、過つこと" },
+      { "word": "humanum", "lemma": "hūmānus", "pos": "形容詞・中性主格単数", "meaning": "人間的な" },
+      { "word": "est", "lemma": "sum (esse)", "pos": "動詞・直説法現在3単", "meaning": "〜である" }
+    ],
+    "grammar": "不定法現在 errāre が文の主語として機能しています。不定法が主語になると文法上は「中性単数」扱いとなるため、補語形容詞も中性主格単数 hūmānum になります。"
+  },
+  {
+    "id": 13,
+    "latin": "Scientia potentia est.",
+    "reading": "スキエンティア・ポテンティア・エスト",
+    "english": "Knowledge is power.",
+    "japanese": "知は力なり。",
+    "author": "フランシス・ベーコン",
+    "category": "知恵・学び",
+    "note": "ベーコン『聖なる瞑想』に由来。自然を正しく理解する知識こそが、人間の可能性を広げる力になるという思想。",
+    "words": [
+      { "word": "Scientia", "lemma": "scientia", "pos": "名詞・女性主格単数", "meaning": "知識、学知" },
+      { "word": "potentia", "lemma": "potentia", "pos": "名詞・女性主格単数", "meaning": "力、能力" },
+      { "word": "est", "lemma": "sum (esse)", "pos": "動詞・直説法現在3単", "meaning": "〜である" }
+    ],
+    "grammar": "主語 scientia と述語名詞 potentia がともに女性主格単数で置かれ、文末の繋辞動詞 est で結ばれる標準的なラテン語SOV語順の定義文です。"
+  },
+  {
+    "id": 14,
+    "latin": "Festina lente.",
+    "reading": "フェスティナー・レンテー",
+    "english": "Make haste slowly.",
+    "japanese": "ゆっくり急げ（急がば回れ）。",
+    "author": "アウグストゥス",
+    "category": "勇気・行動",
+    "note": "初代ローマ皇帝アウグストゥスが好んだ座右の銘。迅速さと慎重さの均衡を保つことの重要性を説く。",
+    "words": [
+      { "word": "Festina", "lemma": "festīnō", "pos": "動詞・命令法現在2単", "meaning": "急げ" },
+      { "word": "lente", "lemma": "lentē", "pos": "副詞", "meaning": "ゆっくりと、慎重に" }
+    ],
+    "grammar": "第1活用動詞 festīnō の命令法現在2人称単数 festīnā に、形容詞 lentus から派生した副詞 lentē を組み合わせた撞着語法（オクシモロン）です。"
+  },
+  {
+    "id": 15,
+    "latin": "Dum spiro, spero.",
+    "reading": "ドゥム・スピーロ、スペーロ",
+    "english": "While I breathe, I hope.",
+    "japanese": "息のある限り、私は希望を持つ。",
+    "author": "キケロに由来",
+    "category": "運命・哲学",
+    "note": "命がある限り希望を捨ててはならないという不屈の言葉。米国サウスカロライナ州の標語にもなっている。",
+    "words": [
+      { "word": "Dum", "lemma": "dum", "pos": "接続詞", "meaning": "〜する間、〜する限り" },
+      { "word": "spiro", "lemma": "spīrō", "pos": "動詞・直説法現在1単", "meaning": "私は息をする" },
+      { "word": "spero", "lemma": "spērō", "pos": "動詞・直説法現在1単", "meaning": "私は希望する" }
+    ],
+    "grammar": "時を表す従属接続詞 dum が導く副詞節（spīrō）と主節（spērō）から成ります。音のよく似た2つの1人称単数現在形を並べることで強い韻律を生み出しています。"
+  },
+  {
+    "id": 16,
+    "latin": "Sapere aude.",
+    "reading": "サペレ・アウデ",
+    "english": "Dare to be wise.",
+    "japanese": "あえて賢明であれ（自らの理性を使う勇気を持て）。",
+    "author": "ホラティウス",
+    "category": "知恵・学び",
+    "note": "ホラティウスの『書簡詩』に由来し、後にカントが「啓蒙とは何か」の中で啓蒙思想の標語として掲げた。",
+    "words": [
+      { "word": "Sapere", "lemma": "sapiō", "pos": "動詞・不定法現在", "meaning": "賢明であること、識別すること" },
+      { "word": "aude", "lemma": "audeō", "pos": "半形式受動態動詞・命令法現在2単", "meaning": "あえて〜せよ、勇気を持て" }
+    ],
+    "grammar": "不定法を伴う動詞 audeō（あえて〜する）の命令法現在2単 aude に、不定法 sapere（本来は「味を知る」から転じて「賢くある」）を前置して強調した構文です。"
+  },
+  {
+    "id": 17,
+    "latin": "Audaces fortuna iuvat.",
+    "reading": "アウダーケース・フォルトゥーナ・ユワト",
+    "english": "Fortune favors the bold.",
+    "japanese": "運命の女神は勇者に味方する。",
+    "author": "ウェルギリウス",
+    "category": "勇気・行動",
+    "note": "『アエネイス』の一節。大プリニウスがウェスウィウス山噴火の際に救助へ向かうときにも口にしたと伝わる。",
+    "words": [
+      { "word": "Audaces", "lemma": "audāx", "pos": "形容詞・男性対格複数（名詞化）", "meaning": "大胆な者たちを" },
+      { "word": "fortuna", "lemma": "fortūna", "pos": "名詞・女性主格単数", "meaning": "運命、幸運の女神" },
+      { "word": "iuvat", "lemma": "iuvō", "pos": "動詞・直説法現在3単", "meaning": "助ける、味方する" }
+    ],
+    "grammar": "動詞 iuvō は直接目的語に対格を取ります。形容詞 audāx の複数対格名詞化 audācēs を文頭に置くことで「大胆な者たちこそを」と焦点化しています。"
+  },
+  {
+    "id": 18,
+    "latin": "Aurea mediocritas.",
+    "reading": "アウレア・メディオクリタース",
+    "english": "The golden mean.",
+    "japanese": "黄金の中庸。",
+    "author": "ホラティウス",
+    "category": "運命・哲学",
+    "note": "極端な贅沢や貧困、過剰と不足を避け、節度ある中庸を保つことこそが最も価値があるという生き方。",
+    "words": [
+      { "word": "Aurea", "lemma": "aureus", "pos": "形容詞・女性主格単数", "meaning": "黄金の、この上なく貴重な" },
+      { "word": "mediocritas", "lemma": "mediocritās", "pos": "名詞・女性主格単数", "meaning": "中庸、ほどよさ" }
+    ],
+    "grammar": "女性抽象名詞 mediocritās（mediocris「中程度の」から派生）を形容詞 aurea が修飾する名詞句です。性・数・格（女性主格単数）が完全に一致しています。"
+  },
+  {
+    "id": 19,
+    "latin": "Veritas vos liberabit.",
+    "reading": "ウェーリタース・ウォース・リーベラービト",
+    "english": "The truth will set you free.",
+    "japanese": "真理はあなたがたを自由にする。",
+    "author": "新約聖書（ヨハネ伝）",
+    "category": "知恵・学び",
+    "note": "ヨハネによる福音書第8章のラテン語ウルガタ訳。世界中の多くの大学や学術機関のモットーに採用されている。",
+    "words": [
+      { "word": "Veritas", "lemma": "vēritās", "pos": "名詞・女性主格単数", "meaning": "真理、真実" },
+      { "word": "vos", "lemma": "vōs", "pos": "人称代名詞・2複対格", "meaning": "あなたがたを" },
+      { "word": "liberabit", "lemma": "līberō", "pos": "動詞・直説法未来3単", "meaning": "解放するだろう" }
+    ],
+    "grammar": "主語 vēritās、直接目的語 vōs、動詞 līberō の直説法未来3人称単数 līberābit（-bi- が第1活用の未来標識）による明快なSOV文です。"
+  },
+  {
+    "id": 20,
+    "latin": "In vino veritas.",
+    "reading": "イン・ウィーノ・ウェーリタース",
+    "english": "In wine, there is truth.",
+    "japanese": "酒の中に真実あり。",
+    "author": "大プリニウス",
+    "category": "愛・人間",
+    "note": "酒に酔うと人は建前を脱ぎ捨てて本音を語るという意味。日本の「酒は本心をあらわす」に通じる格言。",
+    "words": [
+      { "word": "In", "lemma": "in", "pos": "前置詞（+奪格）", "meaning": "〜の中に" },
+      { "word": "vino", "lemma": "vīnum", "pos": "名詞・中性奪格単数", "meaning": "ぶどう酒" },
+      { "word": "veritas", "lemma": "vēritās", "pos": "名詞・女性主格単数", "meaning": "真実" }
+    ],
+    "grammar": "場所の前置詞句 in vīnō（in＋奪格）と主語 vēritās から成り、存在動詞 est が省略されています。簡潔な省略が格言らしい余韻を残します。"
+  },
+  {
+    "id": 21,
+    "latin": "Vanitas vanitatum, et omnia vanitas.",
+    "reading": "ワーニタース・ワーニタートゥム、エト・オムニア・ワーニタース",
+    "english": "Vanity of vanities; all is vanity.",
+    "japanese": "空の空、すべては空である。",
+    "author": "旧約聖書（コヘレトの言葉）",
+    "category": "運命・哲学",
+    "note": "地上の一切の栄華や物質的価値の儚さを説く有名な聖句。バロック期の静物画「ヴァニタス」の主題にもなった。",
+    "words": [
+      { "word": "Vanitas", "lemma": "vānitās", "pos": "名詞・女性主格単数", "meaning": "空虚、むなしさ" },
+      { "word": "vanitatum", "lemma": "vānitās", "pos": "名詞・女性属格複数", "meaning": "空虚のうちの" },
+      { "word": "et", "lemma": "et", "pos": "接続詞", "meaning": "そして" },
+      { "word": "omnia", "lemma": "omnis", "pos": "形容詞・中性主格複数（名詞化）", "meaning": "すべてのもの" }
+    ],
+    "grammar": "「名詞単数＋同名詞の属格複数」（vānitās vānitātum）はヘブライ語に由来する最上級表現（「最もむなしいもの」）です。後半は est（sunt）が省略されています。"
+  },
+  {
+    "id": 22,
+    "latin": "Homo homini lupus.",
+    "reading": "ホモ・ホミニ・ルプス",
+    "english": "Man is a wolf to man.",
+    "japanese": "人は人にとって狼である。",
+    "author": "プラウトゥス／ホッブズ",
+    "category": "愛・人間",
+    "note": "ローマの喜劇作家プラウトゥスが記し、近代ではホッブズが自然状態における人間の残酷さを表す言葉として引用した。",
+    "words": [
+      { "word": "Homo", "lemma": "homō", "pos": "名詞・男性主格単数", "meaning": "人間（は）" },
+      { "word": "homini", "lemma": "homō", "pos": "名詞・男性与格単数", "meaning": "人間にとって" },
+      { "word": "lupus", "lemma": "lupus", "pos": "名詞・男性主格単数", "meaning": "狼（である）" }
+    ],
+    "grammar": "同じ名詞 homō の主格と与格（利害・関係の与格「〜にとって」）を隣接させる修辞法（ポリュプトートン）を用い、繋辞 est を省略しています。"
+  },
+  {
+    "id": 23,
+    "latin": "Divide et impera.",
+    "reading": "ディーウィデ・エト・インペラ",
+    "english": "Divide and rule.",
+    "japanese": "分割して統治せよ。",
+    "author": "古代ローマの政治格言",
+    "category": "法・社会",
+    "note": "対立勢力を分断して団結を防ぎ、支配を容易にする統治術。マキァヴェリ以降の政治学や戦略論で広く知られる。",
+    "words": [
+      { "word": "Divide", "lemma": "dīvidō", "pos": "動詞・命令法現在2単", "meaning": "分割せよ" },
+      { "word": "et", "lemma": "et", "pos": "接続詞", "meaning": "そして" },
+      { "word": "impera", "lemma": "imperō", "pos": "動詞・命令法現在2単", "meaning": "支配せよ、命じよ" }
+    ],
+    "grammar": "第3活用 dīvidō の命令法 dīvide と第1活用 imperō の命令法 imperā を等位接続詞 et で結んだ並立命令文です。"
+  },
+  {
+    "id": 24,
+    "latin": "Panem et circenses.",
+    "reading": "パーネム・エト・キルケンセース",
+    "english": "Bread and circuses.",
+    "japanese": "パンとサーカス（見世物）。",
+    "author": "ユウェナリス",
+    "category": "法・社会",
+    "note": "食糧の配給と娯楽によって政治的関心を失った古代ローマの民衆を風刺した言葉。大衆迎合政治の比喩として使われる。",
+    "words": [
+      { "word": "Panem", "lemma": "pānis", "pos": "名詞・男性対格単数", "meaning": "パンを" },
+      { "word": "et", "lemma": "et", "pos": "接続詞", "meaning": "そして" },
+      { "word": "circenses", "lemma": "circēnsis", "pos": "形容詞・男性対格複数", "meaning": "円形競技場の（見世物を）" }
+    ],
+    "grammar": "原文で「（民衆が切望するのは）パンと競技会だけだ」の目的語として使われたため対格形になっています。circēnsēs の後ろには lūdōs（競技会）が省略されています。"
+  },
+  {
+    "id": 25,
+    "latin": "Cui bono?",
+    "reading": "クイ・ボノ",
+    "english": "To whose benefit?",
+    "japanese": "誰の利益になるのか？",
+    "author": "キケロ",
+    "category": "法・社会",
+    "note": "事件や政策の背後にある動機を見抜くため、「それによって最も得をするのは誰か」を問う法廷・推理の原則。",
+    "words": [
+      { "word": "Cui", "lemma": "quis", "pos": "疑問代名詞・与格単数", "meaning": "誰にとって" },
+      { "word": "bono", "lemma": "bonum", "pos": "名詞・中性与格単数", "meaning": "利益となるのか" }
+    ],
+    "grammar": "ラテン語特有の「二重与格（人の与格 cui＋目的・結果の与格 bonō）」に動詞 est（または fuit）が省略された表現で、「それは誰にとって利益として機能するのか」を問います。"
+  },
+  {
+    "id": 26,
+    "latin": "Pacta sunt servanda.",
+    "reading": "パクタ・スント・セルワンダ",
+    "english": "Agreements must be kept.",
+    "japanese": "合意は守られなければならない。",
+    "author": "ローマ法格言",
+    "category": "法・社会",
+    "note": "民法および国際法における最も基本的な大原則。一度結ばれた契約や条約は誠実に履行されるべきだとする法理。",
+    "words": [
+      { "word": "Pacta", "lemma": "pactum", "pos": "名詞・中性主格複数", "meaning": "合意、契約は" },
+      { "word": "sunt", "lemma": "sum (esse)", "pos": "動詞・直説法現在3複", "meaning": "〜である" },
+      { "word": "servanda", "lemma": "servō", "pos": "動形容詞・中性主格複数", "meaning": "守られるべき" }
+    ],
+    "grammar": "「動形容詞（-nd-）＋esse」による受動の義務表現（迂言法）です。主語 pacta（中性複数主格）に合わせて sunt と servanda が数・性・格を一致させています。"
+  },
+  {
+    "id": 27,
+    "latin": "Dura lex, sed lex.",
+    "reading": "ドゥーラ・レクス、セド・レクス",
+    "english": "The law is harsh, but it is the law.",
+    "japanese": "悪法（厳しい法）もまた法なり。",
+    "author": "ウルピアヌスに由来",
+    "category": "法・社会",
+    "note": "たとえ厳格で不都合に思える規定であっても、法である以上は遵守されなければならないという法治主義の格言。",
+    "words": [
+      { "word": "Dura", "lemma": "dūrus", "pos": "形容詞・女性主格単数", "meaning": "厳しい、過酷な" },
+      { "word": "lex", "lemma": "lēx", "pos": "名詞・女性主格単数", "meaning": "法、法律" },
+      { "word": "sed", "lemma": "sed", "pos": "接続詞", "meaning": "しかし" }
+    ],
+    "grammar": "繋辞 est を省き、逆接の接続詞 sed の前後で女性名詞 lēx を反復することで、法の厳格さと拘束力を端的に強調しています。"
+  },
+  {
+    "id": 28,
+    "latin": "Vox populi, vox Dei.",
+    "reading": "ウォークス・ポプリ、ウォークス・デイー",
+    "english": "The voice of the people is the voice of God.",
+    "japanese": "民の声は神の声。",
+    "author": "アルクィンに由来",
+    "category": "法・社会",
+    "note": "世論や民衆の総意が持つ強大な力と重みを表す言葉。本来は民衆の気まぐれを警戒する文脈で引用された経緯もある。",
+    "words": [
+      { "word": "Vox", "lemma": "vōx", "pos": "名詞・女性主格単数", "meaning": "声" },
+      { "word": "populi", "lemma": "populus", "pos": "名詞・男性属格単数", "meaning": "民衆の" },
+      { "word": "Dei", "lemma": "Deus", "pos": "名詞・男性属格単数", "meaning": "神の" }
+    ],
+    "grammar": "「主格 vōx＋属格」の同じ構造を対句として並べ、間の繋辞 est を省略した等値表現です。対称構造がそのまま「民の声＝神の声」という等式を示します。"
+  },
+  {
+    "id": 29,
+    "latin": "Et tu, Brute?",
+    "reading": "エト・トゥー、ブルーテ",
+    "english": "And you, Brutus?",
+    "japanese": "ブルータス、お前もか。",
+    "author": "シェイクスピア（カエサル）",
+    "category": "愛・人間",
+    "note": "暗殺されるカエサルが信頼していたブルータスを見て叫んだとされる台詞。身近な者からの裏切りを象徴する。",
+    "words": [
+      { "word": "Et", "lemma": "et", "pos": "副詞（接続詞的）", "meaning": "〜もまた" },
+      { "word": "tu", "lemma": "tū", "pos": "人称代名詞・2単主格", "meaning": "お前（あなた）" },
+      { "word": "Brute", "lemma": "Brūtus", "pos": "固有名詞・男性呼格単数", "meaning": "ブルータスよ" }
+    ],
+    "grammar": "第2変化男性名詞（-us 型）の呼びかけ形である「呼格（-e）」の代表例です。Brūtus が Brūte に変化し、驚愕のあまり後続の動詞が省略されています。"
+  },
+  {
+    "id": 30,
+    "latin": "Quo vadis?",
+    "reading": "クォ・ワーディス",
+    "english": "Where are you going?",
+    "japanese": "主よ、いずこへ行き給うか（あなたはどこへ行くのか）。",
+    "author": "新約聖書外典（ペトロ行伝）",
+    "category": "運命・哲学",
+    "note": "迫害を逃れてローマを去ろうとした聖ペトロが、道で出会ったキリストに問いかけた言葉。人生や社会の進路を問う表現。",
+    "words": [
+      { "word": "Quo", "lemma": "quō", "pos": "疑問副詞", "meaning": "どこへ（方向）" },
+      { "word": "vadis", "lemma": "vādō", "pos": "動詞・直説法現在2単", "meaning": "あなたは行く" }
+    ],
+    "grammar": "場所（どこに＝ubi）ではなく移動先（どこへ＝quō）を問う疑問副詞と、自動詞 vādō の直説法現在2人称単数から成る簡潔な疑問文です。"
+  },
+  {
+    "id": 31,
+    "latin": "Gutta cavat lapidem.",
+    "reading": "グッタ・カワト・ラピデム",
+    "english": "A drop hollows out a stone.",
+    "japanese": "点滴、石を穿つ（雨垂れ石を穿つ）。",
+    "author": "オウィディウス",
+    "category": "勇気・行動",
+    "note": "「力によってではなく、絶えず落ち続けることによって」と続き、小さな努力の継続が大きな成果を生むことを教える。",
+    "words": [
+      { "word": "Gutta", "lemma": "gutta", "pos": "名詞・女性主格単数", "meaning": "一滴のしずくが" },
+      { "word": "cavat", "lemma": "cavō", "pos": "動詞・直説法現在3単", "meaning": "うがつ、くぼませる" },
+      { "word": "lapidem", "lemma": "lapis", "pos": "名詞・男性対格単数", "meaning": "石を" }
+    ],
+    "grammar": "主語 gutta（第1変化女性主格）、他動詞 cavat（現在3単）、目的語 lapidem（第3変化男性対格）の明快な3語構造で、普遍的な真理を現在時制で表しています。"
+  },
+  {
+    "id": 32,
+    "latin": "Non scholae, sed vitae discimus.",
+    "reading": "ノーン・スコレー、セド・ウィーテー・ディスキムス",
+    "english": "We learn not for school, but for life.",
+    "japanese": "我々は学校のためではなく、人生のために学ぶ。",
+    "author": "セネカに由来",
+    "category": "知恵・学び",
+    "note": "セネカが当時の形式的な教育を嘆いた言葉を反転させ、学びの本来の目的を明確にした教育の格言。",
+    "words": [
+      { "word": "Non", "lemma": "nōn", "pos": "副詞", "meaning": "〜ではなく" },
+      { "word": "scholae", "lemma": "schola", "pos": "名詞・女性与格単数", "meaning": "学校のために" },
+      { "word": "sed", "lemma": "sed", "pos": "接続詞", "meaning": "むしろ、〜ではなく" },
+      { "word": "vitae", "lemma": "vīta", "pos": "名詞・女性与格単数", "meaning": "人生のために" },
+      { "word": "discimus", "lemma": "discō", "pos": "動詞・直説法現在1複", "meaning": "我々は学ぶ" }
+    ],
+    "grammar": "「nōn A, sed B（AではなくB）」の対比構文です。scholae と vītae はともに利益・目的を表す与格（「〜のために」）で、文末の1人称複数現在形 discimus に掛かります。"
+  },
+  {
+    "id": 33,
+    "latin": "Docendo discimus.",
+    "reading": "ドケンドー・ディスキムス",
+    "english": "By teaching, we learn.",
+    "japanese": "教えることは学ぶことである。",
+    "author": "セネカ",
+    "category": "知恵・学び",
+    "note": "セネカの『道徳書簡集』にある「人は教えながら学ぶ」に由来。他者に伝えることで自らの理解が最も深まるという真理。",
+    "words": [
+      { "word": "Docendo", "lemma": "doceō", "pos": "動名詞・奪格単数", "meaning": "教えることによって" },
+      { "word": "discimus", "lemma": "discō", "pos": "動詞・直説法現在1複", "meaning": "我々は学ぶ" }
+    ],
+    "grammar": "動詞 doceō の動名詞の奪格形 docendō が「手段の奪格（〜することによって）」として働き、動詞 discimus を修飾するわずか2語の凝縮された文です。"
+  },
+  {
+    "id": 34,
+    "latin": "Repetitio est mater studiorum.",
+    "reading": "レペティティオ・エスト・マーテル・ストゥディオールム",
+    "english": "Repetition is the mother of study.",
+    "japanese": "反復は学びの母である。",
+    "author": "古代ローマの格言",
+    "category": "知恵・学び",
+    "note": "知識や技術を確実に身につけるためには、繰り返しの訓練こそが不可欠であることを示す学習の王道。",
+    "words": [
+      { "word": "Repetitio", "lemma": "repetītiō", "pos": "名詞・女性主格単数", "meaning": "反復、繰り返し" },
+      { "word": "est", "lemma": "sum (esse)", "pos": "動詞・直説法現在3単", "meaning": "〜である" },
+      { "word": "mater", "lemma": "māter", "pos": "名詞・女性主格単数", "meaning": "母" },
+      { "word": "studiorum", "lemma": "studium", "pos": "名詞・中性属格複数", "meaning": "学問・研究の" }
+    ],
+    "grammar": "主語 repetītiō と述語名詞 māter を繋辞 est で結び、第2変化中性名詞 studium の属格複数 studiōrum が māter を修飾しています。"
+  },
+  {
+    "id": 35,
+    "latin": "Nosce te ipsum.",
+    "reading": "ノースケ・テー・イプスム",
+    "english": "Know thyself.",
+    "japanese": "汝自身を知れ。",
+    "author": "デルポイのアポロン神殿",
+    "category": "知恵・学び",
+    "note": "ギリシア語の名句のラテン語訳。ソクラテス哲学の核心であり、自分の無知や限界を自覚することから知恵が始まる。",
+    "words": [
+      { "word": "Nosce", "lemma": "nōscō", "pos": "動詞・命令法現在2単", "meaning": "知れ、認識せよ" },
+      { "word": "te", "lemma": "tū", "pos": "人称代名詞・2単対格", "meaning": "あなたを" },
+      { "word": "ipsum", "lemma": "ipse", "pos": "強意代名詞・男性対格単数", "meaning": "〜自身を" }
+    ],
+    "grammar": "動詞 nōscō（知るようになる）の命令法現在2単 nōsce が目的語 tē を取り、強意代名詞 ipsum が tē と同格（対格単数）で「あなた自身を」と強調しています。"
+  },
+  {
+    "id": 36,
+    "latin": "Scio me nihil scire.",
+    "reading": "スキオ・メー・ニヒル・スキーレ",
+    "english": "I know that I know nothing.",
+    "japanese": "私は自分が何も知らないということを知っている。",
+    "author": "ソクラテス（プラトン『弁明』）",
+    "category": "知恵・学び",
+    "note": "いわゆる「無知の知」。知っていると思い込まず、謙虚に問い続ける姿勢こそが真の哲学的知性であるとする言葉。",
+    "words": [
+      { "word": "Scio", "lemma": "sciō", "pos": "動詞・直説法現在1単", "meaning": "私は知っている" },
+      { "word": "me", "lemma": "ego", "pos": "人称代名詞・1単対格", "meaning": "私が（対格主語）" },
+      { "word": "nihil", "lemma": "nihil", "pos": "不変化名詞・中性対格", "meaning": "何もないことを" },
+      { "word": "scire", "lemma": "sciō", "pos": "動詞・不定法現在", "meaning": "知っていること" }
+    ],
+    "grammar": "ラテン語間接話法の基本である「対格＋不定法（AcI）構文」です。主節動詞 sciō の内容として、mē（対格主語）＋ nihil（目的語）＋ scīre（不定法）が名詞節を作っています。"
+  },
+  {
+    "id": 37,
+    "latin": "Dubitando ad veritatem pervenimus.",
+    "reading": "ドゥビタンドー・アド・ウェーリターテム・ペルウェニムス",
+    "english": "By doubting we arrive at the truth.",
+    "japanese": "疑うことによって、我々は真理に到達する。",
+    "author": "キケロ",
+    "category": "知恵・学び",
+    "note": "鵜呑みにせず批判的に吟味し問い直すことが、確かな真実を見出すための道筋であるという探究の精神。",
+    "words": [
+      { "word": "Dubitando", "lemma": "dubitō", "pos": "動名詞・奪格単数", "meaning": "疑うことによって" },
+      { "word": "ad", "lemma": "ad", "pos": "前置詞（+対格）", "meaning": "〜へ、〜に" },
+      { "word": "veritatem", "lemma": "vēritās", "pos": "名詞・女性対格単数", "meaning": "真理" },
+      { "word": "pervenimus", "lemma": "perveniō", "pos": "動詞・直説法現在1複", "meaning": "我々は到達する" }
+    ],
+    "grammar": "動名詞の奪格 dubitandō が手段（「疑うことで」）を表し、前置詞句 ad vēritātem（到達点）を伴って動詞 pervenīmus（per-「完全に」＋veniō「来る」）に掛かります。"
+  },
+  {
+    "id": 38,
+    "latin": "Nulla dies sine linea.",
+    "reading": "ヌッラ・ディエース・シネ・リーネアー",
+    "english": "No day without a line.",
+    "japanese": "一本の線も引かない日はない（日々たゆまず続けよ）。",
+    "author": "大プリニウス（アペレスの逸話）",
+    "category": "勇気・行動",
+    "note": "古代ギリシアの画家アペレスが毎日必ず一線は描いたという逸話から。創作や鍛錬を一日も休まず続ける規律を表す。",
+    "words": [
+      { "word": "Nulla", "lemma": "nūllus", "pos": "形容詞・女性主格単数", "meaning": "少しも〜ない" },
+      { "word": "dies", "lemma": "diēs", "pos": "名詞・女性主格単数", "meaning": "日" },
+      { "word": "sine", "lemma": "sine", "pos": "前置詞（+奪格）", "meaning": "〜なしに" },
+      { "word": "linea", "lemma": "līnea", "pos": "名詞・女性奪格単数", "meaning": "線" }
+    ],
+    "grammar": "diēs は原則男性名詞ですが、特定・抽象の「日」を指す際に女性扱いされることがあり、形容詞 nūlla が女性単数で一致しています。前置詞 sine は奪格（līneā）を支配します。"
+  },
+  {
+    "id": 39,
+    "latin": "Labor omnia vincit.",
+    "reading": "ラボール・オムニア・ウィンキト",
+    "english": "Work conquers all.",
+    "japanese": "勤勉（労苦）はすべてを克服する。",
+    "author": "ウェルギリウス",
+    "category": "勇気・行動",
+    "note": "『農耕詩』の「不屈の労苦はすべてを打ち負かす」に由来。粘り強い努力が困難を切り開く力を讃える。",
+    "words": [
+      { "word": "Labor", "lemma": "labor", "pos": "名詞・男性主格単数", "meaning": "労苦、勤勉" },
+      { "word": "omnia", "lemma": "omnis", "pos": "形容詞・中性対格複数（名詞化）", "meaning": "すべてのものを" },
+      { "word": "vincit", "lemma": "vincō", "pos": "動詞・直説法現在3単", "meaning": "打ち勝つ、克服する" }
+    ],
+    "grammar": "主語 labor、直接目的語 omnia（中性複数対格）、動詞 vincit をラテン語本来の標準語順であるSOVで配置した力強い格言です。"
+  },
+  {
+    "id": 40,
+    "latin": "Acta, non verba.",
+    "reading": "アクタ、ノーン・ウェルバ",
+    "english": "Deeds, not words.",
+    "japanese": "言葉ではなく、行動を。",
+    "author": "古代ローマの格言",
+    "category": "勇気・行動",
+    "note": "立派な発言や約束よりも、具体的な実践と結果こそが人を証明するという簡潔で力強いモットー。",
+    "words": [
+      { "word": "Acta", "lemma": "āctum", "pos": "名詞・中性主格/対格複数", "meaning": "行い、実績" },
+      { "word": "non", "lemma": "nōn", "pos": "副詞", "meaning": "〜ではなく" },
+      { "word": "verba", "lemma": "verbum", "pos": "名詞・中性主格/対格複数", "meaning": "言葉" }
+    ],
+    "grammar": "動詞 agō の完了分詞から名詞化した中性複数 ācta と、中性複数 verba を否定副詞 nōn で対比させた無動詞の名詞句です。"
+  },
+  {
+    "id": 41,
+    "latin": "Faber est suae quisque fortunae.",
+    "reading": "ファベル・エスト・スアエ・クイスクエ・フォルトゥーナエ",
+    "english": "Every person is the artisan of their own fortune.",
+    "japanese": "人はみな、自らの運命の鍛冶屋（作り手）である。",
+    "author": "アッピウス・クラウディウス",
+    "category": "運命・哲学",
+    "note": "運命は外から与えられるだけのものではなく、自分自身の選択と鍛錬によって形づくるものだという自律の思想。",
+    "words": [
+      { "word": "Faber", "lemma": "faber", "pos": "名詞・男性主格単数", "meaning": "職人、鍛冶屋" },
+      { "word": "est", "lemma": "sum (esse)", "pos": "動詞・直説法現在3単", "meaning": "〜である" },
+      { "word": "suae", "lemma": "suus", "pos": "所有形容詞・女性属格単数", "meaning": "自分自身の" },
+      { "word": "quisque", "lemma": "quisque", "pos": "不定代名詞・男性主格単数", "meaning": "各人が、誰もが" },
+      { "word": "fortunae", "lemma": "fortūna", "pos": "名詞・女性属格単数", "meaning": "運命の" }
+    ],
+    "grammar": "主語は不定代名詞 quisque（各人）で、述語名詞 faber を文頭に置いて強調しています。再帰所有形容詞 suae は慣用的に quisque の直前に置かれ、属格 fortūnae と一致します。"
+  },
+  {
+    "id": 42,
+    "latin": "Aut viam inveniam aut faciam.",
+    "reading": "アウト・ウィアム・インウェニアム・アウト・ファキアム",
+    "english": "I shall either find a way or make one.",
+    "japanese": "道を見つけるか、さもなければ自ら切り開く。",
+    "author": "ハンニバルに帰される言葉",
+    "category": "勇気・行動",
+    "note": "アルプス越えに挑んだ名将ハンニバルの気概を象徴する言葉。前例のない課題に立ち向かう開拓精神を表す。",
+    "words": [
+      { "word": "Aut ... aut", "lemma": "aut", "pos": "接続詞", "meaning": "〜か、さもなければ〜" },
+      { "word": "viam", "lemma": "via", "pos": "名詞・女性対格単数", "meaning": "道を" },
+      { "word": "inveniam", "lemma": "inveniō", "pos": "動詞・直説法未来1単", "meaning": "私は見つけ出すだろう" },
+      { "word": "faciam", "lemma": "faciō", "pos": "動詞・直説法未来1単", "meaning": "私は作り出すだろう" }
+    ],
+    "grammar": "選言接続詞 aut ... aut で2つの1人称単数未来形（inveniam / faciam）を対比させています。直接目的語 viam は両動詞に共通して掛かり、強い意志を表します。"
+  },
+  {
+    "id": 43,
+    "latin": "Si vis pacem, para bellum.",
+    "reading": "シー・ウィース・パーケム、パラ・ベッルム",
+    "english": "If you want peace, prepare for war.",
+    "japanese": "平和を望むなら、戦いに備えよ。",
+    "author": "ウェゲティウス",
+    "category": "法・社会",
+    "note": "4世紀の軍事学者ウェゲティウス『軍事論』に由来。抑止力と平時の備えの重要性を説く安全保障の古典的命題。",
+    "words": [
+      { "word": "Si", "lemma": "sī", "pos": "接続詞", "meaning": "もし〜なら" },
+      { "word": "vis", "lemma": "volō", "pos": "不規則動詞・直説法現在2単", "meaning": "あなたが望む" },
+      { "word": "pacem", "lemma": "pāx", "pos": "名詞・女性対格単数", "meaning": "平和を" },
+      { "word": "para", "lemma": "parō", "pos": "動詞・命令法現在2単", "meaning": "準備せよ" },
+      { "word": "bellum", "lemma": "bellum", "pos": "名詞・中性対格単数", "meaning": "戦いを" }
+    ],
+    "grammar": "条件接続詞 sī の節に不規則動詞 volō の2人称単数現在 vīs を用い、帰結節を命令法 parā で受ける条件命令文です。対格目的語 pācem と bellum が鮮やかに対比されます。"
+  },
+  {
+    "id": 44,
+    "latin": "Cedant arma togae.",
+    "reading": "ケーダント・アルマ・トガエ",
+    "english": "Let arms yield to the toga.",
+    "japanese": "武器をしてトガ（文民・平和）に道を譲らしめよ。",
+    "author": "キケロ",
+    "category": "法・社会",
+    "note": "トガはローマ市民の平服。武力よりも法・言論・文民統治が優越すべきであるという共和政の理念を謳う。",
+    "words": [
+      { "word": "Cedant", "lemma": "cēdō", "pos": "動詞・接続法現在3複", "meaning": "譲れ、退け" },
+      { "word": "arma", "lemma": "arma", "pos": "名詞・中性主格複数", "meaning": "武器は" },
+      { "word": "togae", "lemma": "toga", "pos": "名詞・女性与格単数", "meaning": "トガ（文民）に" }
+    ],
+    "grammar": "複数専用の中性名詞 arma を主語とし、接続法現在3人称複数 cēdant が「勧奨・命令の接続法（〜せよ）」を表します。動詞 cēdō は「〜に譲る」の対象を与格（togae）で取ります。"
+  },
+  {
+    "id": 45,
+    "latin": "Salus populi suprema lex esto.",
+    "reading": "サルース・ポプリ・スプレーマ・レクス・エストー",
+    "english": "Let the welfare of the people be the supreme law.",
+    "japanese": "民衆の福祉こそ、最高の法たるべし。",
+    "author": "キケロ",
+    "category": "法・社会",
+    "note": "キケロ『法律論』の一節。国家や法律の究極の目的は権力者の利益ではなく、市民の安全と幸福にあるとする原則。",
+    "words": [
+      { "word": "Salus", "lemma": "salūs", "pos": "名詞・女性主格単数", "meaning": "安全、福祉" },
+      { "word": "populi", "lemma": "populus", "pos": "名詞・男性属格単数", "meaning": "民衆の" },
+      { "word": "suprema", "lemma": "suprēmus", "pos": "形容詞最上級・女性主格単数", "meaning": "最高の" },
+      { "word": "lex", "lemma": "lēx", "pos": "名詞・女性主格単数", "meaning": "法" },
+      { "word": "esto", "lemma": "sum (esse)", "pos": "動詞・命令法未来3単", "meaning": "〜たるべし" }
+    ],
+    "grammar": "ローマ法の条文に特有の「命令法未来3人称単数 estō（常に〜であるべし）」が使われています。主語 salūs と述語 suprēma lēx がともに女性主格単数です。"
+  },
+  {
+    "id": 46,
+    "latin": "Audiatur et altera pars.",
+    "reading": "アウディアートゥル・エト・アルテラ・パルス",
+    "english": "Let the other side be heard as well.",
+    "japanese": "他方の言い分もまた聴かれねばならない。",
+    "author": "ローマ法格言",
+    "category": "法・社会",
+    "note": "双方審尋の原則。一方の主張だけで判断せず、必ず反対側の意見にも耳を傾けるべきだという公正の基本。",
+    "words": [
+      { "word": "Audiatur", "lemma": "audiō", "pos": "動詞・接続法現在受動3単", "meaning": "聴かれるように" },
+      { "word": "et", "lemma": "et", "pos": "副詞", "meaning": "〜もまた" },
+      { "word": "altera", "lemma": "alter", "pos": "代名詞的形容詞・女性主格単数", "meaning": "（二者の）もう一方の" },
+      { "word": "pars", "lemma": "pars", "pos": "名詞・女性主格単数", "meaning": "側、当事者" }
+    ],
+    "grammar": "動詞 audiō の接続法現在受動態3人称単数 audiātur が「勧奨・義務の接続法（聴かれるべきである）」を表します。alter は特に「2つのうちのもう片方」を指す語です。"
+  },
+  {
+    "id": 47,
+    "latin": "In dubio pro reo.",
+    "reading": "イン・ドゥビオ・プロー・レオー",
+    "english": "When in doubt, for the accused.",
+    "japanese": "疑わしきは被告人の利益に。",
+    "author": "ローマ法格言",
+    "category": "法・社会",
+    "note": "近代刑事裁判の根幹である無罪推定の原則。合理的な疑いが残る場合、有罪としてはならないという法理。",
+    "words": [
+      { "word": "In", "lemma": "in", "pos": "前置詞（+奪格）", "meaning": "〜においては" },
+      { "word": "dubio", "lemma": "dubium", "pos": "名詞・中性奪格単数", "meaning": "疑い、不確実な場合" },
+      { "word": "pro", "lemma": "prō", "pos": "前置詞（+奪格）", "meaning": "〜に有利に、〜のために" },
+      { "word": "reo", "lemma": "reus", "pos": "名詞・男性奪格単数", "meaning": "被告人" }
+    ],
+    "grammar": "いずれも奪格を支配する前置詞 in と prō の句を並べ、動詞（iūdicandum est「判断されるべき」）を省いた法学格言特有の簡潔な表現です。"
+  },
+  {
+    "id": 48,
+    "latin": "Ignorantia iuris non excusat.",
+    "reading": "イグノーランティア・ユーリス・ノーン・エクスクーサト",
+    "english": "Ignorance of the law is no excuse.",
+    "japanese": "法の不知は免責されない。",
+    "author": "ローマ法格言",
+    "category": "法・社会",
+    "note": "法律を知らなかったという理由で責任を免れることはできないという原則。市民としての法認識の重要性を説く。",
+    "words": [
+      { "word": "Ignorantia", "lemma": "ignōrantia", "pos": "名詞・女性主格単数", "meaning": "無知、知らないこと" },
+      { "word": "iuris", "lemma": "iūs", "pos": "名詞・中性属格単数", "meaning": "法の" },
+      { "word": "non", "lemma": "nōn", "pos": "副詞", "meaning": "〜ない" },
+      { "word": "excusat", "lemma": "excūsō", "pos": "動詞・直説法現在3単", "meaning": "弁明する、免責する" }
+    ],
+    "grammar": "主語 ignōrantia に目的語的属格 iūris（「法を知らないこと」）が付き、動詞 excūsat が否定副詞 nōn とともに絶対的用法（目的語省略）で使われています。"
+  },
+  {
+    "id": 49,
+    "latin": "Fiat iustitia, ruat caelum.",
+    "reading": "フィーアト・ユースティティア、ルアト・カエルム",
+    "english": "Let justice be done, though the heavens fall.",
+    "japanese": "たとえ天が崩れ落ちようとも、正義を行え。",
+    "author": "古代ローマの法格言",
+    "category": "法・社会",
+    "note": "どのような結果や困難が待ち受けていようとも、正義と法の原則は貫かれなければならないという強い信念。",
+    "words": [
+      { "word": "Fiat", "lemma": "fīō", "pos": "不規則動詞・接続法現在3単", "meaning": "なされよ、実現せよ" },
+      { "word": "iustitia", "lemma": "iūstitia", "pos": "名詞・女性主格単数", "meaning": "正義が" },
+      { "word": "ruat", "lemma": "ruō", "pos": "動詞・接続法現在3単", "meaning": "崩れ落ちようとも" },
+      { "word": "caelum", "lemma": "caelum", "pos": "名詞・中性主格単数", "meaning": "天が" }
+    ],
+    "grammar": "前半の fīat（faciō の受動相当動詞 fīō の接続法）は「勧奨・命令」、後半の ruat は接続詞なしの「譲歩の接続法（たとえ〜しようとも）」という2つの独立接続法が並んでいます。"
+  },
+  {
+    "id": 50,
+    "latin": "Quis custodiet ipsos custodes?",
+    "reading": "クイス・クストーディエト・イプソース・クストーデース",
+    "english": "Who will watch the watchmen themselves?",
+    "japanese": "見張り番自身を誰が見張るのか？",
+    "author": "ユウェナリス",
+    "category": "法・社会",
+    "note": "権力や監視者をさらに監督する仕組みの必要性を鋭く突く問い。民主主義における牽制と均衡の議論で頻出する。",
+    "words": [
+      { "word": "Quis", "lemma": "quis", "pos": "疑問代名詞・主格単数", "meaning": "誰が" },
+      { "word": "custodiet", "lemma": "custōdiō", "pos": "動詞・直説法未来3単", "meaning": "見張るだろうか" },
+      { "word": "ipsos", "lemma": "ipse", "pos": "強意代名詞・男性対格複数", "meaning": "〜自身を" },
+      { "word": "custodes", "lemma": "custōs", "pos": "名詞・男性対格複数", "meaning": "見張り番たちを" }
+    ],
+    "grammar": "第4活用動詞 custōdiō の未来3単 custōdiet（-e- が第3・4活用の未来標識）に、同語根の名詞 custōdēs を強意代名詞 ipsōs とともに目的語として組み合わせた修辞疑問です。"
+  },
+  {
+    "id": 51,
+    "latin": "Vita brevis, occasio praeceps.",
+    "reading": "ウィータ・ブレウィス、オッカーシオ・プラエケプス",
+    "english": "Life is short, opportunity fleeting.",
+    "japanese": "人生は短く、好機は瞬く間に過ぎ去る。",
+    "author": "ヒポクラテス（ラテン語訳）",
+    "category": "人生・時間",
+    "note": "『アフォリズム』冒頭の一部。絶好のタイミングは一瞬しか訪れないため、決断を先延ばしにしてはならないという戒め。",
+    "words": [
+      { "word": "Vita", "lemma": "vīta", "pos": "名詞・女性主格単数", "meaning": "人生は" },
+      { "word": "brevis", "lemma": "brevis", "pos": "形容詞・女性主格単数", "meaning": "短い" },
+      { "word": "occasio", "lemma": "occāsiō", "pos": "名詞・女性主格単数", "meaning": "好機は" },
+      { "word": "praeceps", "lemma": "praeceps", "pos": "形容詞・女性主格単数", "meaning": "急転する、つかの間の" }
+    ],
+    "grammar": "繋辞 est を省いた平行構文です。praeceps は「頭（caput）から先に（prae-）落ちる」が語源で、1語尾型の第3変化形容詞として女性主格単数 occāsiō に一致しています。"
+  },
+  {
+    "id": 52,
+    "latin": "Tempus edax rerum.",
+    "reading": "テンプス・エダークス・レールム",
+    "english": "Time, the devourer of all things.",
+    "japanese": "万物を貪り食らう時よ。",
+    "author": "オウィディウス",
+    "category": "人生・時間",
+    "note": "オウィディウス『変身物語』の一節。どれほど栄華を極めた帝国や美しさも、時の流れには抗えないという無常観。",
+    "words": [
+      { "word": "Tempus", "lemma": "tempus", "pos": "名詞・中性呼格/主格単数", "meaning": "時よ" },
+      { "word": "edax", "lemma": "edāx", "pos": "形容詞・中性呼格/主格単数", "meaning": "貪り食らう" },
+      { "word": "rerum", "lemma": "rēs", "pos": "名詞・女性属格複数", "meaning": "万物を（の）" }
+    ],
+    "grammar": "接尾辞 -āx（「〜しがちな」）を持つ形容詞 edāx は、動作の対象を表す属格（目的語的属格 rērum）を支配する特徴的な語法を取ります。"
+  },
+  {
+    "id": 53,
+    "latin": "Tempus omnia revelat.",
+    "reading": "テンプス・オムニア・レウェーラト",
+    "english": "Time reveals all things.",
+    "japanese": "時はすべてを明らかにする。",
+    "author": "アウルス・ゲッリウスに由来",
+    "category": "人生・時間",
+    "note": "一時的には隠された真実や偽りも、歳月の経過とともに必ず白日の下に晒されるという格言。",
+    "words": [
+      { "word": "Tempus", "lemma": "tempus", "pos": "名詞・中性主格単数", "meaning": "時は" },
+      { "word": "omnia", "lemma": "omnis", "pos": "形容詞・中性対格複数（名詞化）", "meaning": "すべてのことを" },
+      { "word": "revelat", "lemma": "revēlō", "pos": "動詞・直説法現在3単", "meaning": "覆いを取り払う、明らかにする" }
+    ],
+    "grammar": "主語 tempus＋目的語 omnia＋動詞 revēlat（re-「取り戻す」＋vēlum「覆い・ヴェール」）のSOV構文です。"
+  },
+  {
+    "id": 54,
+    "latin": "Tempora mutantur, nos et mutamur in illis.",
+    "reading": "テンポラ・ムータントゥル、ノース・エト・ムータームル・イン・イッリース",
+    "english": "Times change, and we change with them.",
+    "japanese": "時は移り変わり、我々もまたその時の中で変わっていく。",
+    "author": "ルネサンス期ラテン詩",
+    "category": "人生・時間",
+    "note": "時代や環境の変化に合わせて、人間自身も柔軟に変化し成長し続ける存在であることを静かに語る句。",
+    "words": [
+      { "word": "Tempora", "lemma": "tempus", "pos": "名詞・中性主格複数", "meaning": "時代は" },
+      { "word": "mutantur", "lemma": "mūtō", "pos": "動詞・直説法現在受動3複", "meaning": "変わる" },
+      { "word": "nos", "lemma": "nōs", "pos": "人称代名詞・1複主格", "meaning": "我々は" },
+      { "word": "et", "lemma": "et", "pos": "副詞", "meaning": "〜もまた" },
+      { "word": "mutamur", "lemma": "mūtō", "pos": "動詞・直説法現在受動1複", "meaning": "変えられる、変わる" },
+      { "word": "in illis", "lemma": "in + ille", "pos": "前置詞＋指示代名詞・中性奪格複数", "meaning": "それら（時代）の中で" }
+    ],
+    "grammar": "他動詞 mūtō の受動態が「変わる」という中動的・再帰的意味を表します。指示代名詞 illīs（奪格複数）は前半の複数名詞 tempora を受けています。"
+  },
+  {
+    "id": 55,
+    "latin": "Sic transit gloria mundi.",
+    "reading": "シーク・トランシト・グローリア・ムンディー",
+    "english": "Thus passes the glory of the world.",
+    "japanese": "かくしてこの世の栄光は過ぎ去る。",
+    "author": "トマス・ア・ケンピスに由来",
+    "category": "人生・時間",
+    "note": "かつてローマ教皇の戴冠式で亜麻を燃やしながら唱えられた言葉。権勢や名声の儚さを戒める。",
+    "words": [
+      { "word": "Sic", "lemma": "sīc", "pos": "副詞", "meaning": "このようにして" },
+      { "word": "transit", "lemma": "trānseō", "pos": "不規則動詞・直説法現在3単", "meaning": "過ぎ去る" },
+      { "word": "gloria", "lemma": "glōria", "pos": "名詞・女性主格単数", "meaning": "栄光が" },
+      { "word": "mundi", "lemma": "mundus", "pos": "名詞・男性属格単数", "meaning": "この世の" }
+    ],
+    "grammar": "不規則動詞 eō（行く）の合成動詞 trānseō の現在3単 trānsit が主語 glōria の前に置かれ、副詞 sīc とともに荘重な倒置語順を形成しています。"
+  },
+  {
+    "id": 56,
+    "latin": "Hodie mihi, cras tibi.",
+    "reading": "ホディエー・ミヒ、クラース・ティビ",
+    "english": "Today it is my turn, tomorrow yours.",
+    "japanese": "今日は我が身、明日は汝の身。",
+    "author": "旧約聖書外典（シラ書）",
+    "category": "人生・時間",
+    "note": "中世の墓碑銘によく刻まれた言葉。他人の不運や死を他人事とせず、謙虚に生きよという教え。",
+    "words": [
+      { "word": "Hodie", "lemma": "hodiē", "pos": "副詞", "meaning": "今日" },
+      { "word": "mihi", "lemma": "ego", "pos": "人称代名詞・1単与格", "meaning": "私に（私の番）" },
+      { "word": "cras", "lemma": "crās", "pos": "副詞", "meaning": "明日" },
+      { "word": "tibi", "lemma": "tū", "pos": "人称代名詞・2単与格", "meaning": "あなたに（あなたの番）" }
+    ],
+    "grammar": "時の副詞（hodiē / crās）と人称代名詞与格（mihi / tibi）だけを対句にした簡潔な省略構文です。背後には「（死が訪れるのは）今日は私に、明日はあなたに」という意味が込められています。"
+  },
+  {
+    "id": 57,
+    "latin": "Omnia mutantur, nihil interit.",
+    "reading": "オムニア・ムータントゥル、ニヒル・インテリト",
+    "english": "Everything changes, nothing perishes.",
+    "japanese": "万物は変化するが、何ひとつ滅びはしない。",
+    "author": "オウィディウス",
+    "category": "運命・哲学",
+    "note": "『変身物語』でピタゴラスの口を通じて語られる自然哲学。姿形は移ろっても、本質や生命の連鎖は途絶えない。",
+    "words": [
+      { "word": "Omnia", "lemma": "omnis", "pos": "形容詞・中性主格複数（名詞化）", "meaning": "すべてのものは" },
+      { "word": "mutantur", "lemma": "mūtō", "pos": "動詞・直説法現在受動3複", "meaning": "変化する" },
+      { "word": "nihil", "lemma": "nihil", "pos": "不変化名詞・中性主格", "meaning": "何ひとつ〜ない" },
+      { "word": "interit", "lemma": "intereō", "pos": "不規則動詞・直説法現在3単", "meaning": "滅びる、消え去る" }
+    ],
+    "grammar": "複数主語 omnia には3人称複数動詞 mūtantur、単数扱いの nihil には3人称単数動詞 interit が呼応し、接続詞なしの対比（アシュンデトン）で自然の法則を述べています。"
+  },
+  {
+    "id": 58,
+    "latin": "Nihil novi sub sole.",
+    "reading": "ニヒル・ノウィー・スブ・ソーレ",
+    "english": "There is nothing new under the sun.",
+    "japanese": "太陽の下に新しいものは何もない。",
+    "author": "旧約聖書（コヘレトの言葉）",
+    "category": "運命・哲学",
+    "note": "人間の営みや歴史は形を変えて繰り返されるものであり、目新しく見えることも過去の本質の反復であるという洞察。",
+    "words": [
+      { "word": "Nihil", "lemma": "nihil", "pos": "不変化名詞・中性主格", "meaning": "何も〜ない" },
+      { "word": "novi", "lemma": "novus", "pos": "形容詞・中性属格単数", "meaning": "新しいものの（うち）" },
+      { "word": "sub", "lemma": "sub", "pos": "前置詞（+奪格）", "meaning": "〜の下に" },
+      { "word": "sole", "lemma": "sōl", "pos": "名詞・男性奪格単数", "meaning": "太陽" }
+    ],
+    "grammar": "nihil に第1・2変化形容詞の中性属格単数 novī が付く「部分の属格（新しいもののうち何もない＝新しいものは何もない）」が鍵となる重要なラテン語構文です。"
+  },
+  {
+    "id": 59,
+    "latin": "Ex nihilo nihil fit.",
+    "reading": "エクス・ニヒロー・ニヒル・フィト",
+    "english": "Nothing comes from nothing.",
+    "japanese": "無からは何も生じない。",
+    "author": "ルクレティウス",
+    "category": "運命・哲学",
+    "note": "『事物の本性について』の有名な物理学的・哲学的命題。あらゆる結果には必ず原因や土台があることを示す。",
+    "words": [
+      { "word": "Ex", "lemma": "ex", "pos": "前置詞（+奪格）", "meaning": "〜から" },
+      { "word": "nihilo", "lemma": "nihilum", "pos": "名詞・中性奪格単数", "meaning": "無" },
+      { "word": "nihil", "lemma": "nihil", "pos": "不変化名詞・中性主格", "meaning": "何も〜ない" },
+      { "word": "fit", "lemma": "fīō", "pos": "不規則動詞・直説法現在3単", "meaning": "生じる、作られる" }
+    ],
+    "grammar": "前置詞 ex の後ろでは格変化形を持つ nihilum の奪格 nihilō が使われ、主語には不変化名詞 nihil が並びます。動詞 fit は faciō（作る）の受動態に相当します。"
+  },
+  {
+    "id": 60,
+    "latin": "Fata viam invenient.",
+    "reading": "ファータ・ウィアム・インウェニエント",
+    "english": "The fates will find a way.",
+    "japanese": "運命はおのずと道を見出す。",
+    "author": "ウェルギリウス",
+    "category": "運命・哲学",
+    "note": "『アエネイス』の一節。人知を超えた必然の流れは、どれほど塞がれて見えてもやがて進むべき水路を開くという諦観と信頼。",
+    "words": [
+      { "word": "Fata", "lemma": "fātum", "pos": "名詞・中性主格複数", "meaning": "運命（の定め）は" },
+      { "word": "viam", "lemma": "via", "pos": "名詞・女性対格単数", "meaning": "道を" },
+      { "word": "invenient", "lemma": "inveniō", "pos": "動詞・直説法未来3複", "meaning": "見出すだろう" }
+    ],
+    "grammar": "詩語では運命が複数形 fāta（神託・定め）で用いられることが多く、動詞も3人称複数未来 invenient で一致しています。"
+  },
+  {
+    "id": 61,
+    "latin": "Ducunt volentem fata, nolentem trahunt.",
+    "reading": "ドゥークント・ウォレンテム・ファータ、ノーレンテム・トラフント",
+    "english": "Fate leads the willing, and drags along the reluctant.",
+    "japanese": "運命は従う者を導き、逆らう者を引きずっていく。",
+    "author": "クレアンテス（セネカ訳）",
+    "category": "運命・哲学",
+    "note": "ストア派の核心を表す言葉。変えられない現実を受け入れて歩む者は穏やかであり、抗う者は苦しみながら運ばれる。",
+    "words": [
+      { "word": "Ducunt", "lemma": "dūcō", "pos": "動詞・直説法現在3複", "meaning": "導く" },
+      { "word": "volentem", "lemma": "volō", "pos": "現在分詞・男性対格単数", "meaning": "望む者（従う者）を" },
+      { "word": "fata", "lemma": "fātum", "pos": "名詞・中性主格複数", "meaning": "運命は" },
+      { "word": "nolentem", "lemma": "nōlō", "pos": "現在分詞・男性対格単数", "meaning": "望まぬ者（逆らう者）を" },
+      { "word": "trahunt", "lemma": "trahō", "pos": "動詞・直説法現在3複", "meaning": "引きずる" }
+    ],
+    "grammar": "「動詞(dūcunt)＋目的語(volentem) ： 目的語(nōlentem)＋動詞(trahunt)」という見事な交差配語法（キアスムス）です。現在分詞の対格単数名詞化が両節の対照を際立たせています。"
+  },
+  {
+    "id": 62,
+    "latin": "Fortuna caeca est.",
+    "reading": "フォルトゥーナ・カエカ・エスト",
+    "english": "Fortune is blind.",
+    "japanese": "運命の女神は盲目である。",
+    "author": "キケロ",
+    "category": "運命・哲学",
+    "note": "幸運は必ずしも徳や実力のある者にだけ訪れるわけではなく、気まぐれに配られるという現実を見据えた言葉。",
+    "words": [
+      { "word": "Fortuna", "lemma": "fortūna", "pos": "名詞・女性主格単数", "meaning": "運命、幸運の女神は" },
+      { "word": "caeca", "lemma": "caecus", "pos": "形容詞・女性主格単数", "meaning": "盲目である" },
+      { "word": "est", "lemma": "sum (esse)", "pos": "動詞・直説法現在3単", "meaning": "〜である" }
+    ],
+    "grammar": "女性主格単数 fortūna を主語とし、述語形容詞 caeca が女性主格単数で性・数・格を一致させる簡潔なSVC文です。"
+  },
+  {
+    "id": 63,
+    "latin": "Post nubila Phoebus.",
+    "reading": "ポスト・ヌービラ・ポエブス",
+    "english": "After the clouds, the sun.",
+    "japanese": "暗雲の後に太陽は昇る。",
+    "author": "中世ラテン格言",
+    "category": "運命・哲学",
+    "note": "ポエブスは太陽神アポロンの異名。どれほど苦しい逆境や悲しみの時期であっても、やがて明るい光が差し込むという励まし。",
+    "words": [
+      { "word": "Post", "lemma": "post", "pos": "前置詞（+対格）", "meaning": "〜の後に" },
+      { "word": "nubila", "lemma": "nūbilum", "pos": "名詞・中性対格複数", "meaning": "暗雲、曇天" },
+      { "word": "Phoebus", "lemma": "Phoebus", "pos": "固有名詞・男性主格単数", "meaning": "ポエブス（太陽神・太陽）" }
+    ],
+    "grammar": "対格支配の前置詞 post と中性複数対格 nūbila に主語 Phoebus を続け、動詞（venit「訪れる」など）を省略した簡潔な格言体です。"
+  },
+  {
+    "id": 64,
+    "latin": "Perfer et obdura.",
+    "reading": "ペルフェル・エト・オブドゥーラ",
+    "english": "Be patient and tough.",
+    "japanese": "耐え抜き、心を強く持て。",
+    "author": "オウィディウス",
+    "category": "勇気・行動",
+    "note": "『恋の歌』に由来。「いつかこの苦しみも君の役に立つだろう」と続き、忍耐が未来の糧になることを告げる。",
+    "words": [
+      { "word": "Perfer", "lemma": "perferō", "pos": "不規則動詞・命令法現在2単", "meaning": "耐え抜け" },
+      { "word": "et", "lemma": "et", "pos": "接続詞", "meaning": "そして" },
+      { "word": "obdura", "lemma": "obdūrō", "pos": "動詞・命令法現在2単", "meaning": "心を固く持て、耐え忍べ" }
+    ],
+    "grammar": "不規則動詞 ferō の複合語 perferō は、語尾 -e を落とす不規則命令法 perfer を取ります。第1活用の命令法 obdūrā と接続詞 et で並べています。"
+  },
+  {
+    "id": 65,
+    "latin": "Fortiter in re, suaviter in modo.",
+    "reading": "フォルティテル・イン・レー、スアーウィテル・イン・モドー",
+    "english": "Resolute in execution, gentle in manner.",
+    "japanese": "事にあたっては断固として、態度は穏やかに。",
+    "author": "クラウディオ・アクアヴィヴァ",
+    "category": "勇気・行動",
+    "note": "原則や実行においては揺るがない強さを持ちつつ、人への接し方は柔和で礼儀正しくあれというリーダーシップの理想。",
+    "words": [
+      { "word": "Fortiter", "lemma": "fortiter", "pos": "副詞", "meaning": "力強く、断固として" },
+      { "word": "in", "lemma": "in", "pos": "前置詞（+奪格）", "meaning": "〜において" },
+      { "word": "re", "lemma": "rēs", "pos": "名詞・女性奪格単数", "meaning": "事柄、実行" },
+      { "word": "suaviter", "lemma": "suāviter", "pos": "副詞", "meaning": "穏やかに、優しく" },
+      { "word": "modo", "lemma": "modus", "pos": "名詞・男性奪格単数", "meaning": "方法、態度" }
+    ],
+    "grammar": "第3変化形容詞から -iter を付けて作る副詞 fortiter と suāviter を、それぞれ前置詞句（in＋奪格）と組み合わせて対称構造を作っています。"
+  },
+  {
+    "id": 66,
+    "latin": "Audentes deus ipse iuvat.",
+    "reading": "アウデンテース・デウス・イプセ・ユワト",
+    "english": "God himself helps the daring.",
+    "japanese": "神自らも大胆な者に力を貸す。",
+    "author": "オウィディウス",
+    "category": "勇気・行動",
+    "note": "『変身物語』の一節。恐れずに一歩を踏み出す勇気ある行動こそが、思いがけない助けを引き寄せる。",
+    "words": [
+      { "word": "Audentes", "lemma": "audeō", "pos": "現在分詞・男性対格複数", "meaning": "あえて挑む者たちを" },
+      { "word": "deus", "lemma": "deus", "pos": "名詞・男性主格単数", "meaning": "神が" },
+      { "word": "ipse", "lemma": "ipse", "pos": "強意代名詞・男性主格単数", "meaning": "自ら" },
+      { "word": "iuvat", "lemma": "iuvō", "pos": "動詞・直説法現在3単", "meaning": "助ける" }
+    ],
+    "grammar": "動詞 audeō の現在分詞 audentēs を対格複数で名詞化（「挑む者たちを」）し文頭に強調しています。主語 deus には強意代名詞 ipse が一致して「神自ら」と強調されます。"
+  },
+  {
+    "id": 67,
+    "latin": "Dimidium facti, qui coepit, habet.",
+    "reading": "ディーミディウム・ファクティー、クイ・コエピト、ハベト",
+    "english": "He who has begun has the work half done.",
+    "japanese": "始めた者は、すでに仕事を半分終えている。",
+    "author": "ホラティウス",
+    "category": "勇気・行動",
+    "note": "英語の「Well begun is half done」の原典。最も難しい最初の一歩を踏み出せば、道のりの半ばは制したも同然。",
+    "words": [
+      { "word": "Dimidium", "lemma": "dīmidium", "pos": "名詞・中性対格単数", "meaning": "半分を" },
+      { "word": "facti", "lemma": "factum", "pos": "名詞・中性属格単数", "meaning": "行為・仕事の" },
+      { "word": "qui", "lemma": "quī", "pos": "関係代名詞・男性主格単数", "meaning": "〜する者（先行詞省略）" },
+      { "word": "coepit", "lemma": "coepī", "pos": "欠如動詞・直説法完了3単", "meaning": "始めた" },
+      { "word": "habet", "lemma": "habeō", "pos": "動詞・直説法現在3単", "meaning": "持っている" }
+    ],
+    "grammar": "関係代名詞 quī の先行詞 is（その人）が省略され、quī coepit で「始めた人は」という主語節を作ります。直接目的語 dīmidium factī（仕事の半分）を文頭に押し出した語順です。"
+  },
+  {
+    "id": 68,
+    "latin": "Non progredi est regredi.",
+    "reading": "ノーン・プローグレディー・エスト・レグレディー",
+    "english": "Not to advance is to go back.",
+    "japanese": "前進しないことは、後退することである。",
+    "author": "古代ローマの格言",
+    "category": "勇気・行動",
+    "note": "現状に安住して歩みを止めれば、周囲が変化する中で実質的には退歩してしまうという向上心への戒め。",
+    "words": [
+      { "word": "Non", "lemma": "nōn", "pos": "副詞", "meaning": "〜しないこと" },
+      { "word": "progredi", "lemma": "prōgredior", "pos": "形式受動態動詞・不定法現在", "meaning": "前進すること" },
+      { "word": "est", "lemma": "sum (esse)", "pos": "動詞・直説法現在3単", "meaning": "〜である" },
+      { "word": "regredi", "lemma": "regredior", "pos": "形式受動態動詞・不定法現在", "meaning": "後退すること" }
+    ],
+    "grammar": "いずれも形式受動態動詞（受動の形だが能動の意味）である prōgredior（前へ歩む）と regredior（後ろへ歩む）の不定法を、主語と補語に据えて est で結んでいます。"
+  },
+  {
+    "id": 69,
+    "latin": "Finis coronat opus.",
+    "reading": "フィーニス・コローナト・オプス",
+    "english": "The end crowns the work.",
+    "japanese": "終わりこそが仕事に冠を授ける（終わり良ければすべて良し）。",
+    "author": "オウィディウスに由来",
+    "category": "勇気・行動",
+    "note": "途中の華やかさだけでなく、最後まで責任をもってやり遂げた結末こそが作品や行為の真価を決める。",
+    "words": [
+      { "word": "Finis", "lemma": "fīnis", "pos": "名詞・男性主格単数", "meaning": "終わり、結末が" },
+      { "word": "coronat", "lemma": "corōnō", "pos": "動詞・直説法現在3単", "meaning": "冠を授ける、飾る" },
+      { "word": "opus", "lemma": "opus", "pos": "名詞・中性対格単数", "meaning": "仕事・作品を" }
+    ],
+    "grammar": "主語 fīnis、他動詞 corōnat、目的語 opus（第3変化中性名詞なので主格と対格が同形）から成るSVO型の明晰な文です。"
+  },
+  {
+    "id": 70,
+    "latin": "Respice finem.",
+    "reading": "レスピケ・フィーネム",
+    "english": "Look to the end.",
+    "japanese": "結末を見据えよ。",
+    "author": "中世ラテン格言",
+    "category": "知恵・学び",
+    "note": "目先の感情や利益にとらわれず、その行動が最終的にどのような結果をもたらすかを考えて選択せよという思慮の教え。",
+    "words": [
+      { "word": "Respice", "lemma": "respiciō", "pos": "動詞・命令法現在2単", "meaning": "振り返って見よ、考慮せよ" },
+      { "word": "finem", "lemma": "fīnis", "pos": "名詞・男性対格単数", "meaning": "結末・目的を" }
+    ],
+    "grammar": "第3活用 -iō 型動詞 respiciō の命令法現在2人称単数 respice が、直接目的語である対格 fīnem を支配する命令文です。"
+  },
+  {
+    "id": 71,
+    "latin": "Homo sum, humani nihil a me alienum puto.",
+    "reading": "ホモ・スム、フーマーニー・ニヒル・アー・メー・アリエーヌム・プト",
+    "english": "I am human, and I consider nothing human alien to me.",
+    "japanese": "私は人間だ。人間に関わることで私に無縁なものはない。",
+    "author": "テレンティウス",
+    "category": "愛・人間",
+    "note": "ローマの喜劇作家テレンティウスの名句。他者の喜びも弱さも、同じ人間として共感し理解しようとするヒューマニズムの宣言。",
+    "words": [
+      { "word": "Homo sum", "lemma": "homō + sum", "pos": "名詞主格＋動詞現在1単", "meaning": "私は人間である" },
+      { "word": "humani", "lemma": "hūmānus", "pos": "形容詞・中性属格単数", "meaning": "人間的なものの（うち）" },
+      { "word": "nihil", "lemma": "nihil", "pos": "不変化名詞・中性対格", "meaning": "何も〜ない" },
+      { "word": "a me", "lemma": "ā + ego", "pos": "前置詞＋1単奪格", "meaning": "私から（無縁な）" },
+      { "word": "alienum", "lemma": "aliēnus", "pos": "形容詞・中性対格単数", "meaning": "無関係な、よそよそしい" },
+      { "word": "puto", "lemma": "putō", "pos": "動詞・直説法現在1単", "meaning": "私は考える、みなす" }
+    ],
+    "grammar": "hūmānī nihil が「部分の属格」（人間的な事柄の何ひとつ）を成し、動詞 putō が二重対格（目的語 nihil＋補語 aliēnum）を取ります。aliēnus は分離を表す「ā＋奪格（ā mē）」を伴います。"
+  },
+  {
+    "id": 72,
+    "latin": "Amicus certus in re incerta cernitur.",
+    "reading": "アミーカス・ケルトゥス・イン・レー・インケルター・ケルニトゥル",
+    "english": "A sure friend is known in an unsure matter.",
+    "japanese": "真の友は、逆境のときにこそ見分けられる。",
+    "author": "エンニウス（キケロ引用）",
+    "category": "愛・人間",
+    "note": "順調なときに集まる人ではなく、困難や危機に陥ったときに傍らに立ち続けてくれる人こそが本物の友人である。",
+    "words": [
+      { "word": "Amicus", "lemma": "amīcus", "pos": "名詞・男性主格単数", "meaning": "友は" },
+      { "word": "certus", "lemma": "certus", "pos": "形容詞・男性主格単数", "meaning": "確かな" },
+      { "word": "in re incerta", "lemma": "in + rēs + incertus", "pos": "前置詞＋女性奪格単数", "meaning": "不確かな事態（逆境）において" },
+      { "word": "cernitur", "lemma": "cernō", "pos": "動詞・直説法現在受動3単", "meaning": "見分けられる" }
+    ],
+    "grammar": "同語源の certus（確かな）・incertā（不確かな）・cernitur（見分けるの受動態）を重ねた見事な語呂合わせ（パロノマシア）です。"
+  },
+  {
+    "id": 73,
+    "latin": "Si vis amari, ama.",
+    "reading": "シー・ウィース・アマーリー、アマ",
+    "english": "If you wish to be loved, love.",
+    "japanese": "愛されたいと願うなら、まず自ら愛せよ。",
+    "author": "セネカ",
+    "category": "愛・人間",
+    "note": "セネカが哲学者ヘカトンの言葉として紹介した「薬草も呪文もいらない惚れ薬」。愛情はまず自分から差し出すことで返ってくる。",
+    "words": [
+      { "word": "Si", "lemma": "sī", "pos": "接続詞", "meaning": "もし〜なら" },
+      { "word": "vis", "lemma": "volō", "pos": "不規則動詞・直説法現在2単", "meaning": "あなたが望む" },
+      { "word": "amari", "lemma": "amō", "pos": "動詞・不定法現在受動", "meaning": "愛されること" },
+      { "word": "ama", "lemma": "amō", "pos": "動詞・命令法現在2単", "meaning": "愛せよ" }
+    ],
+    "grammar": "動詞 amō の不定法現在受動態 amārī（「愛されること」）を vīs の目的語とし、帰結節で能動の命令法 amā（「愛せよ」）を対置した簡潔な条件文です。"
+  },
+  {
+    "id": 74,
+    "latin": "Ubi concordia, ibi victoria.",
+    "reading": "ウビ・コンコルディア、イビ・ウィクトーリア",
+    "english": "Where there is unity, there is victory.",
+    "japanese": "調和（団結）のあるところに、勝利あり。",
+    "author": "プブリリウス・シュルス",
+    "category": "愛・人間",
+    "note": "個々の才能以上に、仲間同士の信頼と一致団結こそが大きな成功をもたらすという格言。",
+    "words": [
+      { "word": "Ubi", "lemma": "ubi", "pos": "関係副詞", "meaning": "〜あるところに" },
+      { "word": "concordia", "lemma": "concordia", "pos": "名詞・女性主格単数", "meaning": "調和、団結" },
+      { "word": "ibi", "lemma": "ibi", "pos": "指示副詞", "meaning": "そこに" },
+      { "word": "victoria", "lemma": "victōria", "pos": "名詞・女性主格単数", "meaning": "勝利" }
+    ],
+    "grammar": "相関副詞「ubi ... ibi ...（〜するところに、そこに〜）」を用い、存在動詞 est を両節で省略した典型的なラテン語格言の型です。concordia は con-（共に）＋ cor（心）に由来します。"
+  },
+  {
+    "id": 75,
+    "latin": "Similis simili gaudet.",
+    "reading": "シミリス・シミリ・ガウデト",
+    "english": "Like rejoices in like.",
+    "japanese": "似た者同士は互いに喜び合う（類は友を呼ぶ）。",
+    "author": "キケロに由来",
+    "category": "愛・人間",
+    "note": "価値観や気質の似た人々が自然と惹かれ合い、友情や共同体を築くという人間関係の普遍的な傾向。",
+    "words": [
+      { "word": "Similis", "lemma": "similis", "pos": "形容詞・男性主格単数（名詞化）", "meaning": "似た者は" },
+      { "word": "simili", "lemma": "similis", "pos": "形容詞・男性奪格単数（名詞化）", "meaning": "似た者によって（を）" },
+      { "word": "gaudet", "lemma": "gaudeō", "pos": "半形式受動態動詞・直説法現在3単", "meaning": "喜ぶ" }
+    ],
+    "grammar": "動詞 gaudeō（〜を喜ぶ）は喜びの原因を奪格で取ります。第3変化 i語幹形容詞 similis の単数奪格形 similī が原因の奪格として機能しています。"
+  },
+  {
+    "id": 76,
+    "latin": "Manus manum lavat.",
+    "reading": "マヌス・マヌム・ラワト",
+    "english": "One hand washes the other.",
+    "japanese": "片方の手がもう一方の手を洗う（持ちつ持たれつ）。",
+    "author": "ペトロニウス／セネカ",
+    "category": "愛・人間",
+    "note": "互いに助け合うことで双方が清められ益を得るという互恵関係。ときに利権の馴れ合いを皮肉る文脈でも使われる。",
+    "words": [
+      { "word": "Manus", "lemma": "manus", "pos": "名詞・女性主格単数", "meaning": "手が" },
+      { "word": "manum", "lemma": "manus", "pos": "名詞・女性対格単数", "meaning": "手を" },
+      { "word": "lavat", "lemma": "lavō", "pos": "動詞・直説法現在3単", "meaning": "洗う" }
+    ],
+    "grammar": "第4変化ながら例外的に女性名詞である manus の主格単数と対格単数を連続させ、相互行為（お互いに）を表現するラテン語慣用手法です。"
+  },
+  {
+    "id": 77,
+    "latin": "De gustibus non est disputandum.",
+    "reading": "デー・グスティブス・ノーン・エスト・ディスプタンドゥム",
+    "english": "In matters of taste, there can be no disputes.",
+    "japanese": "趣味（好み）について議論してはならない。",
+    "author": "中世スコラ哲学の格言",
+    "category": "愛・人間",
+    "note": "「蓼食う虫も好き好き」。個人の美意識や味覚に絶対的な優劣はなく、互いの感性の違いを尊重すべきだという知恵。",
+    "words": [
+      { "word": "De", "lemma": "dē", "pos": "前置詞（+奪格）", "meaning": "〜について" },
+      { "word": "gustibus", "lemma": "gustus", "pos": "名詞・男性奪格複数", "meaning": "好み、趣味" },
+      { "word": "non", "lemma": "nōn", "pos": "副詞", "meaning": "〜ない" },
+      { "word": "est disputandum", "lemma": "disputō", "pos": "非人称動形容詞迂言法", "meaning": "議論されるべきである" }
+    ],
+    "grammar": "自動詞的用法の動形容詞中性単数＋est（est disputandum）による非人称の義務表現です。否定の nōn を伴い「議論してはならない」という一般的禁止を表します。"
+  },
+  {
+    "id": 78,
+    "latin": "Barba non facit philosophum.",
+    "reading": "バルバ・ノーン・ファキト・ピロソプム",
+    "english": "A beard does not make a philosopher.",
+    "japanese": "髭が哲学者を作るわけではない。",
+    "author": "アウルス・ゲッリウス",
+    "category": "知恵・学び",
+    "note": "外見や肩書き、形式的な装いだけを整えても、内実の知性や品格が伴わなければ本物とは言えないという風刺。",
+    "words": [
+      { "word": "Barba", "lemma": "barba", "pos": "名詞・女性主格単数", "meaning": "髭が" },
+      { "word": "non", "lemma": "nōn", "pos": "副詞", "meaning": "〜ない" },
+      { "word": "facit", "lemma": "faciō", "pos": "動詞・直説法現在3単", "meaning": "作る" },
+      { "word": "philosophum", "lemma": "philosophus", "pos": "名詞・男性対格単数", "meaning": "哲学者を" }
+    ],
+    "grammar": "主語 barba、否定副詞 nōn＋他動詞 facit、直接目的語 philosophum（ギリシア語借用の第2変化男性名詞）による明快な否定平叙文です。"
+  },
+  {
+    "id": 79,
+    "latin": "Verba volant, scripta manent.",
+    "reading": "ウェルバ・ウォラント、スクリプタ・マネント",
+    "english": "Spoken words fly away, written words remain.",
+    "japanese": "語られた言葉は飛び去り、書かれた言葉は残る。",
+    "author": "古代ローマの格言",
+    "category": "知恵・学び",
+    "note": "口約束は曖昧に消えてしまうが、記録として書き記された言葉は時代を超えて残り続ける。文書化の重要性を示す。",
+    "words": [
+      { "word": "Verba", "lemma": "verbum", "pos": "名詞・中性主格複数", "meaning": "（話された）言葉は" },
+      { "word": "volant", "lemma": "volō", "pos": "動詞・直説法現在3複", "meaning": "飛び去る" },
+      { "word": "scripta", "lemma": "scrīptum", "pos": "名詞・中性主格複数", "meaning": "書かれたものは" },
+      { "word": "manent", "lemma": "maneō", "pos": "動詞・直説法現在3複", "meaning": "留まる、残る" }
+    ],
+    "grammar": "ともに中性主格複数（-a）を主語とし、3人称複数現在形（volant / manent）で受けた完全な対句です。なお volō（飛ぶ・第1活用）は「望む」の不規則動詞 volō とは別語です。"
+  },
+  {
+    "id": 80,
+    "latin": "Habent sua fata libelli.",
+    "reading": "ハベント・スア・ファータ・リベッリー",
+    "english": "Books have their own destinies.",
+    "japanese": "書物にはそれぞれの運命がある。",
+    "author": "テレンティアヌス・マウルス",
+    "category": "知恵・学び",
+    "note": "本来は「読者の理解力に応じて、書物はそれぞれの運命をたどる」という一節。名著も読まれ方次第で命運が変わる。",
+    "words": [
+      { "word": "Habent", "lemma": "habeō", "pos": "動詞・直説法現在3複", "meaning": "持っている" },
+      { "word": "sua", "lemma": "suus", "pos": "再帰所有形容詞・中性対格複数", "meaning": "それぞれ自身の" },
+      { "word": "fata", "lemma": "fātum", "pos": "名詞・中性対格複数", "meaning": "運命を" },
+      { "word": "libelli", "lemma": "libellus", "pos": "名詞・男性主格複数", "meaning": "小冊子・書物は" }
+    ],
+    "grammar": "詩の韻律に合わせ「動詞(habent)＋目的語(sua fāta)＋主語(libellī)」という倒置語順を取っています。libellus は liber（本）に指小辞が付いた語です。"
+  },
+  {
+    "id": 81,
+    "latin": "Caveat emptor.",
+    "reading": "カウェアト・エンプトル",
+    "english": "Let the buyer beware.",
+    "japanese": "買い手よ注意せよ。",
+    "author": "ローマ商取引の格言",
+    "category": "法・社会",
+    "note": "購入前に品物の品質や条件を自らよく確認する責任が買い手にあるという原則。契約や投資における自己責任を戒める。",
+    "words": [
+      { "word": "Caveat", "lemma": "caveō", "pos": "動詞・接続法現在3単", "meaning": "用心せよ、注意すべし" },
+      { "word": "emptor", "lemma": "ēmptor", "pos": "名詞・男性主格単数", "meaning": "買い手は" }
+    ],
+    "grammar": "動詞 caveō の接続法現在3人称単数 caveat が「勧奨・命令の接続法（〜すべし）」を表します。英語の名詞 caveat（警告・ただし書き）の直接の語源です。"
+  },
+  {
+    "id": 82,
+    "latin": "Pecunia non olet.",
+    "reading": "ペクーニア・ノーン・オレト",
+    "english": "Money does not stink.",
+    "japanese": "金に臭いはない。",
+    "author": "ウェスパシアヌス帝",
+    "category": "法・社会",
+    "note": "公衆便所に課税した皇帝が、息子の批判に対し硬貨を鼻に近づけて言い返した逸話。資金の出所に関わらず価値は同じという皮肉。",
+    "words": [
+      { "word": "Pecunia", "lemma": "pecūnia", "pos": "名詞・女性主格単数", "meaning": "金銭は" },
+      { "word": "non", "lemma": "nōn", "pos": "副詞", "meaning": "〜ない" },
+      { "word": "olet", "lemma": "oleō", "pos": "動詞・直説法現在3単", "meaning": "臭う、匂いを発する" }
+    ],
+    "grammar": "主語 pecūnia（語源は家畜 pecus に由来）と自動詞 oleō の現在3単 olet を否定副詞 nōn で打ち消した簡潔な平叙文です。"
+  },
+  {
+    "id": 83,
+    "latin": "Do ut des.",
+    "reading": "ドー・ウト・デース",
+    "english": "I give so that you may give.",
+    "japanese": "汝が与えるために、我は与える（ギブ・アンド・テイク）。",
+    "author": "ローマ法格言",
+    "category": "法・社会",
+    "note": "双務契約や外交交渉における相互主義の基本形。見返りや均衡を前提とした交換関係を簡潔に表す。",
+    "words": [
+      { "word": "Do", "lemma": "dō", "pos": "動詞・直説法現在1単", "meaning": "私は与える" },
+      { "word": "ut", "lemma": "ut", "pos": "接続詞（+接続法）", "meaning": "〜するために" },
+      { "word": "des", "lemma": "dō", "pos": "動詞・接続法現在2単", "meaning": "あなたが与えるように" }
+    ],
+    "grammar": "目的節を導く接続詞 ut の後ろでは動詞が接続法になります。主節の直説法 dō（1単）に対し、従属節で接続法現在 dēs（2単）が用いられています。"
+  },
+  {
+    "id": 84,
+    "latin": "Ubi societas, ibi ius.",
+    "reading": "ウビ・ソキエタース、イビ・ユース",
+    "english": "Where there is society, there is law.",
+    "japanese": "社会あるところに法あり。",
+    "author": "ローマ法格言",
+    "category": "法・社会",
+    "note": "人が集まり共同体を営む以上、必ず秩序を保つためのルールが生まれるという法社会学の基本命題。",
+    "words": [
+      { "word": "Ubi", "lemma": "ubi", "pos": "関係副詞", "meaning": "〜あるところに" },
+      { "word": "societas", "lemma": "societās", "pos": "名詞・女性主格単数", "meaning": "社会、共同体" },
+      { "word": "ibi", "lemma": "ibi", "pos": "指示副詞", "meaning": "そこに" },
+      { "word": "ius", "lemma": "iūs", "pos": "名詞・中性主格単数", "meaning": "法、正義" }
+    ],
+    "grammar": "相関副詞 ubi ... ibi ... の対句構文で、両節の存在動詞 est を省略しています。societās（仲間 socius の結合）と iūs（法秩序）の必然的結びつきを示します。"
+  },
+  {
+    "id": 85,
+    "latin": "Summum ius, summa iniuria.",
+    "reading": "スムムム・ユース、スムマ・インユーリア",
+    "english": "Extreme law is extreme injustice.",
+    "japanese": "極端な法（の厳格適用）は、極端な不正を生む。",
+    "author": "キケロ",
+    "category": "法・社会",
+    "note": "条文の文字面だけを機械的かつ過剰に適用すれば、かえって本来の正義や衡平を損なうことがあるという深い洞察。",
+    "words": [
+      { "word": "Summum", "lemma": "summus", "pos": "形容詞最上級・中性主格単数", "meaning": "最高の、極端な" },
+      { "word": "ius", "lemma": "iūs", "pos": "名詞・中性主格単数", "meaning": "法" },
+      { "word": "summa", "lemma": "summus", "pos": "形容詞最上級・女性主格単数", "meaning": "最大の、極端な" },
+      { "word": "iniuria", "lemma": "iniūria", "pos": "名詞・女性主格単数", "meaning": "不正、不法" }
+    ],
+    "grammar": "中性名詞 iūs には中性形 summum、女性名詞 iniūria（否定接頭辞 in-＋iūs）には女性形 summa が一致しています。繋辞 est を省いた等置構文です。"
+  },
+  {
+    "id": 86,
+    "latin": "O tempora, o mores!",
+    "reading": "オー・テンポラ、オー・モーレース",
+    "english": "Oh, the times! Oh, the morals!",
+    "japanese": "ああ、なんという時代、なんという道徳（風紀）か！",
+    "author": "キケロ",
+    "category": "法・社会",
+    "note": "カティリナ弾劾演説での有名な嘆き。時代の退廃や社会のモラル低下を憂えるときに好んで引用される。",
+    "words": [
+      { "word": "O", "lemma": "ō", "pos": "間投詞", "meaning": "ああ" },
+      { "word": "tempora", "lemma": "tempus", "pos": "名詞・中性対格複数", "meaning": "時代よ" },
+      { "word": "mores", "lemma": "mōs", "pos": "名詞・男性対格複数", "meaning": "風紀・道徳よ" }
+    ],
+    "grammar": "強い詠嘆や嘆きを表す「感嘆の対格」の古典的名例です。mōs は単数で「習慣」ですが、複数 mōrēs で「風紀・道徳・人柄」を意味します。"
+  },
+  {
+    "id": 87,
+    "latin": "Aequam memento rebus in arduis servare mentem.",
+    "reading": "アエクアム・メメントー・レーブス・イン・アルドゥイース・セルワーレ・メンテム",
+    "english": "Remember to keep an even mind in difficult times.",
+    "japanese": "困難なときこそ、平静な心を保つことを忘れるな。",
+    "author": "ホラティウス",
+    "category": "運命・哲学",
+    "note": "『頌歌』の一節。逆境で取り乱さず、逆に幸運のときも浮かれすぎない不動の心の均衡を説く。",
+    "words": [
+      { "word": "Aequam", "lemma": "aequus", "pos": "形容詞・女性対格単数", "meaning": "平静な、等しい" },
+      { "word": "memento", "lemma": "meminī", "pos": "欠如動詞・命令法未来2単", "meaning": "忘れるな、覚えておけ" },
+      { "word": "rebus in arduis", "lemma": "rēs + in + arduus", "pos": "女性奪格複数＋前置詞", "meaning": "困難な状況において" },
+      { "word": "servare", "lemma": "servō", "pos": "動詞・不定法現在", "meaning": "保つこと" },
+      { "word": "mentem", "lemma": "mēns", "pos": "名詞・女性対格単数", "meaning": "心を" }
+    ],
+    "grammar": "詩語らしい語順配置（ヒュペルバトン）により、形容詞 aequam と名詞 mentem が文頭と文末に離れて配置されています。前置詞 in が名詞 rēbus と形容詞 arduīs の間に挟まれている点も詩的表現です。"
+  },
+  {
+    "id": 88,
+    "latin": "Vivere est cogitare.",
+    "reading": "ウィーウェレ・エスト・コギターレ",
+    "english": "To live is to think.",
+    "japanese": "生きるとは、考えることである。",
+    "author": "キケロ",
+    "category": "運命・哲学",
+    "note": "『トゥスクルム荘対談集』より。ただ呼吸するだけでなく、理性を働かせて思索することこそが人間らしい生の証し。",
+    "words": [
+      { "word": "Vivere", "lemma": "vīvō", "pos": "動詞・不定法現在", "meaning": "生きること" },
+      { "word": "est", "lemma": "sum (esse)", "pos": "動詞・直説法現在3単", "meaning": "〜である" },
+      { "word": "cogitare", "lemma": "cōgitō", "pos": "動詞・不定法現在", "meaning": "考えること" }
+    ],
+    "grammar": "2つの不定法現在（vīvere / cōgitāre）を主語と述語補語に置き、繋辞動詞 est で等号のように結んだ簡明な定義構文です。"
+  },
+  {
+    "id": 89,
+    "latin": "Natura non facit saltus.",
+    "reading": "ナートゥーラ・ノーン・ファキト・サルトゥス",
+    "english": "Nature does not make jumps.",
+    "japanese": "自然は飛躍しない。",
+    "author": "ライプニッツ／リンネ",
+    "category": "知恵・学び",
+    "note": "自然界のあらゆる変化や進化は段階的・連続的に起こるという科学哲学の原則。ダーウィン『種の起源』でも引用された。",
+    "words": [
+      { "word": "Natura", "lemma": "nātūra", "pos": "名詞・女性主格単数", "meaning": "自然は" },
+      { "word": "non", "lemma": "nōn", "pos": "副詞", "meaning": "〜ない" },
+      { "word": "facit", "lemma": "faciō", "pos": "動詞・直説法現在3単", "meaning": "作る、行う" },
+      { "word": "saltus", "lemma": "saltus", "pos": "名詞・男性対格複数", "meaning": "跳躍・飛躍を" }
+    ],
+    "grammar": "saltūs は第4変化男性名詞の対格複数（長母音 -ūs）で、「不連続な飛躍の数々を行わない」と述べています。"
+  },
+  {
+    "id": 90,
+    "latin": "Amat victoria curam.",
+    "reading": "アマト・ウィクトーリア・クーラム",
+    "english": "Victory loves careful preparation.",
+    "japanese": "勝利は周到な準備を愛する。",
+    "author": "カトゥッルス",
+    "category": "勇気・行動",
+    "note": "偶然の幸運に頼るのではなく、細部まで行き届いた準備と注意深さこそが勝利を引き寄せるという格言。",
+    "words": [
+      { "word": "Amat", "lemma": "amō", "pos": "動詞・直説法現在3単", "meaning": "愛する、好む" },
+      { "word": "victoria", "lemma": "victōria", "pos": "名詞・女性主格単数", "meaning": "勝利は" },
+      { "word": "curam", "lemma": "cūra", "pos": "名詞・女性対格単数", "meaning": "配慮・入念な準備を" }
+    ],
+    "grammar": "動詞 amat を文頭に置いた倒置語順（VSO）ですが、victōria（主格 -a）と cūram（対格 -am）の格語尾によって主語と目的語が明確に区別されます。"
+  },
+  {
+    "id": 91,
+    "latin": "Citius, altius, fortius.",
+    "reading": "キティウス、アルティウス、フォルティウス",
+    "english": "Faster, higher, stronger.",
+    "japanese": "より速く、より高く、より強く。",
+    "author": "アンリ・ディドン（オリンピック標語）",
+    "category": "勇気・行動",
+    "note": "近代オリンピックのモットーとしてクーベルタン男爵が採用。2021年には「Communiter（共に）」が加えられた。",
+    "words": [
+      { "word": "Citius", "lemma": "cito", "pos": "副詞・比較級", "meaning": "より速く" },
+      { "word": "altius", "lemma": "altē", "pos": "副詞・比較級", "meaning": "より高く" },
+      { "word": "fortius", "lemma": "fortiter", "pos": "副詞・比較級", "meaning": "より強く" }
+    ],
+    "grammar": "ラテン語の副詞比較級は形容詞比較級の中性単数形（-ius）と同形になります。3つの副詞比較級を接続詞なしで並べて上昇感を生み出しています。"
+  },
+  {
+    "id": 92,
+    "latin": "E pluribus unum.",
+    "reading": "エー・プルーリブス・ウーヌム",
+    "english": "Out of many, one.",
+    "japanese": "多数からひとつへ。",
+    "author": "ウェルギリウスに帰される詩に由来",
+    "category": "法・社会",
+    "note": "多様な背景を持つ人々や集団が結びつき、ひとつの統一された共同体を築く理念。アメリカ合衆国の国章に刻まれている。",
+    "words": [
+      { "word": "E", "lemma": "ex (ē)", "pos": "前置詞（+奪格）", "meaning": "〜の中から" },
+      { "word": "pluribus", "lemma": "plūs", "pos": "形容詞比較級・中性奪格複数", "meaning": "多くのもの" },
+      { "word": "unum", "lemma": "ūnus", "pos": "数詞・中性主格単数", "meaning": "ひとつのもの" }
+    ],
+    "grammar": "前置詞 ex は子音の前で ē となることがあり、奪格複数 plūribus を支配します。複数（plūribus）と単数（ūnum）を直結させた対比表現です。"
+  },
+  {
+    "id": 93,
+    "latin": "Nil desperandum.",
+    "reading": "ニール・デースペランドゥム",
+    "english": "Never despair.",
+    "japanese": "決して絶望するな。",
+    "author": "ホラティウス",
+    "category": "運命・哲学",
+    "note": "『頌歌』の中で英雄テウクロスが仲間を鼓舞した言葉。どのような窮地にあっても希望の火を消してはならない。",
+    "words": [
+      { "word": "Nil", "lemma": "nihil (nīl)", "pos": "不変化名詞・副詞的対格", "meaning": "決して〜ない" },
+      { "word": "desperandum", "lemma": "dēspērō", "pos": "非人称動形容詞・中性主格単数", "meaning": "絶望されるべき（est省略）" }
+    ],
+    "grammar": "nīl は nihil の縮約形で、ここでは強い否定を表す副詞的対格として働きます。dēspērandum (est) は非人称動形容詞による義務・禁止表現です。"
+  },
+  {
+    "id": 94,
+    "latin": "Vivat, crescat, floreat!",
+    "reading": "ウィーワト、クレースカト、フローレアト",
+    "english": "May it live, grow, and flourish!",
+    "japanese": "生きよ、育めよ、花開けよ！",
+    "author": "欧州の伝統的祝辞",
+    "category": "人生・時間",
+    "note": "大学や団体、人の門出を祝う際に贈られる伝統的な祝福の言葉。健やかな発展と繁栄を祈る表現。",
+    "words": [
+      { "word": "Vivat", "lemma": "vīvō", "pos": "動詞・接続法現在3単", "meaning": "生きよ、栄えよ" },
+      { "word": "crescat", "lemma": "crēscō", "pos": "動詞・接続法現在3単", "meaning": "成長せよ" },
+      { "word": "floreat", "lemma": "flōreō", "pos": "動詞・接続法現在3単", "meaning": "花開け、繁栄せよ" }
+    ],
+    "grammar": "3つの自動詞の接続法現在3人称単数が、いずれも実現可能な願いを込める「祈願の接続法（〜しますように）」として漸層法（クライマックス）で並んでいます。"
+  },
+  {
+    "id": 95,
+    "latin": "Quod me nutrit me destruit.",
+    "reading": "クオド・メー・ヌートリト・メー・デーストルイト",
+    "english": "What nourishes me destroys me.",
+    "japanese": "私を養うものが、私を滅ぼす。",
+    "author": "ルネサンス期紋章銘",
+    "category": "愛・人間",
+    "note": "情熱や愛、野心など、人を生かす原動力となるものほど、度を越せば自らを焼き尽くす両義性を持つという警句。",
+    "words": [
+      { "word": "Quod", "lemma": "quī", "pos": "関係代名詞・中性主格単数", "meaning": "〜するものは（先行詞省略）" },
+      { "word": "me", "lemma": "ego", "pos": "人称代名詞・1単対格", "meaning": "私を" },
+      { "word": "nutrit", "lemma": "nūtriō", "pos": "動詞・直説法現在3単", "meaning": "養う、育てる" },
+      { "word": "destruit", "lemma": "dēstruō", "pos": "動詞・直説法現在3単", "meaning": "破壊する、滅ぼす" }
+    ],
+    "grammar": "中性単数の関係代名詞 quod（先行詞 id 省略）が導く関係節 quod mē nūtrit がそのまま文全体の主語となり、主節動詞 dēstruit に繋がっています。"
+  },
+  {
+    "id": 96,
+    "latin": "Odi et amo.",
+    "reading": "オーディー・エト・アモー",
+    "english": "I hate and I love.",
+    "japanese": "私は憎み、そして愛する。",
+    "author": "カトゥッルス",
+    "category": "愛・人間",
+    "note": "ローマの叙情詩人カトゥッルス第85歌の冒頭。「なぜかと君は問うかもしれない。私にもわからないが、そう感じて苦しむのだ」と続く愛憎の極致。",
+    "words": [
+      { "word": "Odi", "lemma": "ōdī", "pos": "欠如動詞・完了形（現在意味）1単", "meaning": "私は憎んでいる" },
+      { "word": "et", "lemma": "et", "pos": "接続詞", "meaning": "そして" },
+      { "word": "amo", "lemma": "amō", "pos": "動詞・直説法現在1単", "meaning": "私は愛している" }
+    ],
+    "grammar": "ōdī は meminī と同じく完了形しか持たない欠如動詞で、形態は完了でも意味は現在（「憎んでいる」）を表します。正反対の2動詞を並立接続詞 et で直結させています。"
+  },
+  {
+    "id": 97,
+    "latin": "In medio stat virtus.",
+    "reading": "イン・メディオー・スタト・ウィルトゥース",
+    "english": "Virtue stands in the middle.",
+    "japanese": "美徳は中庸に宿る。",
+    "author": "アリストテレスに由来",
+    "category": "運命・哲学",
+    "note": "臆病と無謀のあいだに勇気があるように、優れた人格や判断は両極端の中央に位置するという倫理学の要諦。",
+    "words": [
+      { "word": "In", "lemma": "in", "pos": "前置詞（+奪格）", "meaning": "〜の中に" },
+      { "word": "medio", "lemma": "medium", "pos": "名詞・中性奪格単数", "meaning": "中央、中庸" },
+      { "word": "stat", "lemma": "stō", "pos": "動詞・直説法現在3単", "meaning": "立つ、存する" },
+      { "word": "virtus", "lemma": "virtūs", "pos": "名詞・女性主格単数", "meaning": "美徳、徳が" }
+    ],
+    "grammar": "場所の前置詞句 in mediō（in＋奪格）を文頭に置いて焦点化し、自動詞 stat と文末の主語 virtūs（vir「人」に由来する抽象名詞）で引き締めています。"
+  },
+  {
+    "id": 98,
+    "latin": "Solvitur ambulando.",
+    "reading": "ソルウィトゥル・アンブランドー",
+    "english": "It is solved by walking.",
+    "japanese": "歩くことによって解決される。",
+    "author": "ディオゲネスの逸話に由来",
+    "category": "知恵・学び",
+    "note": "机上の空論や難問に悩み続けるよりも、実際に体を動かし実践してみることで道が開けるというプラグマティックな知恵。",
+    "words": [
+      { "word": "Solvitur", "lemma": "solvō", "pos": "動詞・直説法現在受動3単", "meaning": "（それは）解決される" },
+      { "word": "ambulando", "lemma": "ambulō", "pos": "動名詞・奪格単数", "meaning": "歩くことによって" }
+    ],
+    "grammar": "受動態3人称単数 solvitur（問題が解かれる）に、動詞 ambulō の動名詞奪格 ambulandō（手段の奪格）を組み合わせた、わずか2語の鮮やかな表現です。"
+  },
+  {
+    "id": 99,
+    "latin": "Memento vivere.",
+    "reading": "メメント・ウィーウェレ",
+    "english": "Remember to live.",
+    "japanese": "生きることを忘れるな。",
+    "author": "古代・近代の格言",
+    "category": "人生・時間",
+    "note": "「メメント・モリ（死を思え）」と対をなす言葉。死を意識するだけでなく、今与えられている生を存分に味わい尽くせという呼びかけ。",
+    "words": [
+      { "word": "Memento", "lemma": "meminī", "pos": "欠如動詞・命令法未来2単", "meaning": "覚えておけ、忘れるな" },
+      { "word": "vivere", "lemma": "vīvō", "pos": "動詞・不定法現在", "meaning": "生きること" }
+    ],
+    "grammar": "Memento mori と同じ「mementō＋不定法現在」の構文で、不定法だけを morī（死ぬこと）から vīvere（生きること）へ置き換えた対句的表現です。"
+  },
+  {
+    "id": 100,
+    "latin": "Ad maiora.",
+    "reading": "アド・マヨーラ",
+    "english": "Towards greater things.",
+    "japanese": "さらなる高みへ。",
+    "author": "古代ローマの祝辞",
+    "category": "人生・時間",
+    "note": "相手の未来の成功や飛躍を願って乾杯や門出に交わされる簡潔で美しい言葉。100の格言の締めくくりにふさわしい前向きな一歩。",
+    "words": [
+      { "word": "Ad", "lemma": "ad", "pos": "前置詞（+対格）", "meaning": "〜へ、〜に向かって" },
+      { "word": "maiora", "lemma": "maior (magnus の比較級)", "pos": "形容詞比較級・中性対格複数（名詞化）", "meaning": "より大きなもの（高み）" }
+    ],
+    "grammar": "形容詞 magnus（大きい）の不規則比較級 maior の中性対格複数 maiōra が名詞化（「より大きな事柄」）され、方向を示す前置詞 ad に支配された祝辞表現です。"
+  }
+]

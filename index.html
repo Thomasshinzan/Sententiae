@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Sententiae — ラテン語格言100選</title>
+    <meta
+      name="description"
+      content="ラテン語の格言や有名なフレーズ100個を、原文・読み・英訳・日本語訳・解説付きで快適に閲覧できるアーカイブアプリ。"
+    />
+    <meta property="og:title" content="Sententiae — ラテン語格言100選" />
+    <meta
+      property="og:description"
+      content="ラテン語の格言や有名なフレーズ100個を、原文・読み・英訳・日本語訳・解説付きで快適に閲覧できるアーカイブアプリ。"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#FAF9F6" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body id="top">
+    <!-- Top Navigation Bar (Strict 3-Zone Contract) -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#top" class="brand-mark" id="brand-reset">Sententiae</a>
+
+        <nav class="desktop-nav" aria-label="メインナビゲーション">
+          <button type="button" class="nav-link is-active" data-nav="list">一覧</button>
+          <button type="button" class="nav-link" data-nav="card">カード閲覧</button>
+          <button type="button" class="nav-link" data-nav="favorites">お気に入り</button>
+          <button type="button" class="nav-link" data-nav="backup">バックアップ</button>
+        </nav>
+
+        <div class="header-action">
+          <button type="button" class="btn-primary" id="header-random-btn">ランダム</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-shell">
+      <!-- Featured Hero: Daily Epigraph -->
+      <section class="daily-hero" id="daily-epigraph" aria-labelledby="daily-latin">
+        <div class="daily-meta">
+          <span>今日の一句</span>
+          <span aria-hidden="true">·</span>
+          <span class="mono-num" id="daily-index">No. 001</span>
+          <span aria-hidden="true">·</span>
+          <span id="daily-category">人生・時間</span>
+          <span aria-hidden="true">·</span>
+          <span id="daily-author">ホラティウス</span>
+        </div>
+
+        <h1 class="daily-latin" id="daily-latin">Carpe diem.</h1>
+        <p class="daily-reading" id="daily-reading">カルペ・ディエム</p>
+
+        <div class="hairline" aria-hidden="true"></div>
+
+        <div class="daily-translations">
+          <p class="daily-english" id="daily-english">Seize the day.</p>
+          <p class="daily-japanese" id="daily-japanese">その日を摘め（今この瞬間を大切にせよ）。</p>
+        </div>
+
+        <div class="daily-actions">
+          <button type="button" class="btn-secondary" id="daily-detail-btn">解説を読む</button>
+          <button type="button" class="btn-ghost" id="daily-shuffle-btn">別の格言を引く</button>
+        </div>
+      </section>
+
+      <!-- Workspace Toolbar: Search, Categories, Reading Controls -->
+      <section class="toolbar-section" aria-label="検索と表示設定">
+        <div class="search-row">
+          <div class="search-field">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="M20 20l-3.5-3.5" stroke-linecap="round"></path>
+            </svg>
+            <input
+              type="search"
+              id="search-input"
+              class="search-input"
+              placeholder="ラテン語・読み・英訳・日本語・出典で検索..."
+              autocomplete="off"
+              aria-label="格言を検索"
+            />
+            <button
+              type="button"
+              id="search-clear-btn"
+              class="search-clear-btn"
+              aria-label="検索をクリア"
+              hidden
+            >
+              ×
+            </button>
+          </div>
+          <p class="result-count" id="result-count" aria-live="polite">100件を表示</p>
+        </div>
+
+        <div class="category-bar" id="category-bar" role="tablist" aria-label="テーマ別絞り込み">
+          <!-- Populated dynamically by script.js -->
+        </div>
+
+        <div class="controls-strip">
+          <div class="segmented-group" role="group" aria-label="表示形式">
+            <button type="button" class="seg-btn is-active" id="mode-list-btn" data-mode="list">一覧</button>
+            <button type="button" class="seg-btn" id="mode-card-btn" data-mode="card">カード</button>
+          </div>
+
+          <div class="display-toggles" role="group" aria-label="表示項目">
+            <button type="button" class="toggle-btn is-active" data-toggle="reading" aria-pressed="true">読み</button>
+            <button type="button" class="toggle-btn is-active" data-toggle="english" aria-pressed="true">英訳</button>
+            <button type="button" class="toggle-btn is-active" data-toggle="japanese" aria-pressed="true">和訳</button>
+            <button type="button" class="toggle-btn is-active" data-toggle="linguistics" aria-pressed="true">単語・文法</button>
+          </div>
+
+          <div class="utility-controls">
+            <label class="sr-only" for="sort-select">並び順</label>
+            <select id="sort-select" class="sort-select" aria-label="並び順">
+              <option value="id">番号順</option>
+              <option value="alpha">A–Z順</option>
+              <option value="shuffle">シャッフル</option>
+            </select>
+
+            <button
+              type="button"
+              id="theme-toggle-btn"
+              class="theme-btn"
+              aria-label="外観テーマを切り替え"
+              aria-pressed="false"
+            >
+              暗色
+            </button>
+
+            <button
+              type="button"
+              id="toolbar-backup-btn"
+              class="theme-btn"
+              aria-label="Google ドライブへバックアップ"
+            >
+              Drive保存
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Loading State -->
+      <section class="state-panel" id="loading-state" aria-live="polite">
+        <p class="state-title">100の格言を読み込んでいます…</p>
+        <p class="state-desc">古典ラテン語アーカイブを準備しています。</p>
+      </section>
+
+      <!-- Error State -->
+      <section class="state-panel" id="error-state" hidden aria-live="assertive">
+        <p class="state-title">データの読み込みに失敗しました</p>
+        <p class="state-desc" id="error-message">data.json を取得できませんでした。通信環境を確認して再試行してください。</p>
+        <button type="button" class="btn-secondary" id="retry-btn">再読み込み</button>
+      </section>
+
+      <!-- Empty State -->
+      <section class="state-panel" id="empty-state" hidden aria-live="polite">
+        <p class="state-title" id="empty-title">一致する格言が見つかりませんでした</p>
+        <p class="state-desc" id="empty-desc">検索キーワードやカテゴリを変更してお試しください。</p>
+        <button type="button" class="btn-secondary" id="reset-filters-btn">絞り込みを解除</button>
+      </section>
+
+      <!-- Archive Grid View -->
+      <section class="archive-grid" id="archive-grid" aria-label="ラテン語格言一覧" hidden></section>
+
+      <!-- Single-Card Swipe Study View -->
+      <section class="card-stage" id="card-stage" aria-label="カード集中閲覧" hidden>
+        <div class="card-stage-top">
+          <span class="mono-num card-progress" id="card-progress">001 / 100</span>
+          <button type="button" class="toggle-btn" id="quiz-toggle-btn" aria-pressed="false">翻訳を隠す</button>
+        </div>
+
+        <article class="study-card" id="study-card" tabindex="0" aria-live="polite">
+          <div class="card-meta" id="study-meta"></div>
+          <h2 class="study-latin" id="study-latin"></h2>
+          <p class="study-reading" id="study-reading"></p>
+
+          <div class="hairline" aria-hidden="true"></div>
+
+          <div class="study-translations" id="study-translations">
+            <div class="translation-block" data-lang="english">
+              <span class="lang-label">English</span>
+              <p class="study-english" id="study-english"></p>
+            </div>
+            <div class="translation-block" data-lang="japanese">
+              <span class="lang-label">日本語</span>
+              <p class="study-japanese" id="study-japanese"></p>
+            </div>
+            <div class="linguistics-section" data-lang="linguistics">
+              <div class="linguistics-block">
+                <span class="lang-label">単語の意味</span>
+                <ul class="word-list" id="study-words"></ul>
+              </div>
+              <div class="linguistics-block">
+                <span class="lang-label">文法的解説</span>
+                <p class="grammar-text" id="study-grammar"></p>
+              </div>
+            </div>
+            <p class="study-note" id="study-note"></p>
+          </div>
+
+          <button type="button" class="reveal-cover" id="reveal-cover" hidden>
+            タップして英訳・日本語訳を表示
+          </button>
+
+          <div class="study-card-actions">
+            <button type="button" class="icon-action-btn" id="study-copy-btn">コピー</button>
+            <button type="button" class="icon-action-btn" id="study-fav-btn" aria-pressed="false">保存</button>
+          </div>
+        </article>
+
+        <p class="swipe-hint">左右スワイプ または キーボードの ← → で切り替え</p>
+
+        <div class="card-nav-controls">
+          <button type="button" class="btn-secondary card-nav-btn" id="card-prev-btn">前へ</button>
+          <button type="button" class="btn-ghost card-nav-btn" id="card-random-btn">ランダム</button>
+          <button type="button" class="btn-primary card-nav-btn" id="card-next-btn">次へ</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Quiet Colophon Footer -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p class="footer-copy">Sententiae · ラテン語格言100選アーカイブ</p>
+        <div class="footer-links">
+          <button type="button" class="footer-top-link" id="footer-backup-btn">Google ドライブにバックアップ</button>
+          <a href="#top" class="footer-top-link">先頭へ戻る</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Mobile Fixed Bottom Navigation (Thumb-Zone Ergonomics) -->
+    <nav class="mobile-bottom-nav" aria-label="モバイルナビゲーション">
+      <button type="button" class="mobile-tab is-active" data-mobile-nav="list">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h10" stroke-linecap="round"></path>
+        </svg>
+        <span>一覧</span>
+      </button>
+      <button type="button" class="mobile-tab" data-mobile-nav="card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <rect x="4" y="5" width="16" height="14" rx="2"></rect>
+          <path d="M8 10h8M8 14h5" stroke-linecap="round"></path>
+        </svg>
+        <span>カード</span>
+      </button>
+      <button type="button" class="mobile-tab" data-mobile-nav="random">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M16 4h4v4M4 20l16-16M20 16v4h-4M4 4l5 5M15 15l5 5" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        <span>ランダム</span>
+      </button>
+      <button type="button" class="mobile-tab" data-mobile-nav="favorites">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M6 4h12v16l-6-4-6 4V4z" stroke-linejoin="round"></path>
+        </svg>
+        <span id="mobile-fav-label">保存</span>
+      </button>
+    </nav>
+
+    <!-- Detail Dialog (Desktop Modal / Mobile Bottom Sheet) -->
+    <div class="modal-backdrop" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-latin" hidden>
+      <div class="modal-sheet" id="modal-sheet">
+        <div class="sheet-handle" aria-hidden="true"></div>
+        <div class="modal-header">
+          <div class="card-meta" id="modal-meta"></div>
+          <button type="button" class="modal-close-btn" id="modal-close-btn" aria-label="閉じる">×</button>
+        </div>
+
+        <div class="modal-body">
+          <h2 class="modal-latin" id="modal-latin"></h2>
+          <p class="modal-reading" id="modal-reading"></p>
+
+          <div class="hairline" aria-hidden="true"></div>
+
+          <dl class="modal-dl">
+            <div class="modal-dl-row">
+              <dt>英訳</dt>
+              <dd id="modal-english"></dd>
+            </div>
+            <div class="modal-dl-row">
+              <dt>日本語訳</dt>
+              <dd id="modal-japanese"></dd>
+            </div>
+            <div class="modal-dl-row">
+              <dt>単語の意味</dt>
+              <dd>
+                <ul class="word-list" id="modal-words"></ul>
+              </dd>
+            </div>
+            <div class="modal-dl-row">
+              <dt>文法的解説</dt>
+              <dd id="modal-grammar"></dd>
+            </div>
+            <div class="modal-dl-row">
+              <dt>出典・背景</dt>
+              <dd id="modal-note"></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="modal-footer">
+          <div class="modal-footer-group">
+            <button type="button" class="icon-action-btn" id="modal-copy-btn">コピー</button>
+            <button type="button" class="icon-action-btn" id="modal-fav-btn" aria-pressed="false">保存</button>
+          </div>
+          <div class="modal-footer-group">
+            <button type="button" class="btn-ghost" id="modal-prev-btn">前へ</button>
+            <button type="button" class="btn-secondary" id="modal-next-btn">次へ</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Google Drive Backup Modal (Mobile Bottom Sheet -> Desktop Dialog) -->
+    <div class="modal-backdrop" id="drive-modal" role="dialog" aria-modal="true" aria-labelledby="drive-modal-title" hidden>
+      <div class="modal-sheet drive-sheet">
+        <div class="sheet-handle" aria-hidden="true"></div>
+        <div class="modal-header">
+          <div class="drive-title-group">
+            <h2 class="drive-modal-title" id="drive-modal-title">Google ドライブ バックアップ</h2>
+          </div>
+          <button type="button" class="modal-close-btn" id="drive-close-btn" aria-label="閉じる">×</button>
+        </div>
+
+        <div class="modal-body drive-body">
+          <!-- Unauthenticated Panel -->
+          <section class="drive-auth-panel" id="drive-auth-panel">
+            <p class="drive-lead">
+              このアプリを構成する4つのファイル（<code>index.html</code>・<code>style.css</code>・<code>data.json</code>・<code>script.js</code>）と、お気に入り・表示設定を Google ドライブの専用フォルダへ安全にバックアップできます。
+            </p>
+            <p class="drive-subnote">
+              アクセス権限はこのアプリが作成したバックアップファイルのみに限定されます。
+            </p>
+            <div class="gsi-wrap">
+              <button type="button" class="gsi-material-button" id="google-signin-btn">
+                <div class="gsi-material-button-state"></div>
+                <div class="gsi-material-button-content-wrapper">
+                  <div class="gsi-material-button-icon">
+                    <svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" xmlns:xlink="http://www.w3.org/1999/xlink" style="display: block;">
+                      <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"></path>
+                      <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"></path>
+                      <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"></path>
+                      <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l7.98 6.19C6.51 42.62 14.62 48 24 48z"></path>
+                      <path fill="none" d="M0 0h48v48H0z"></path>
+                    </svg>
+                  </div>
+                  <span class="gsi-material-button-contents">Sign in with Google</span>
+                  <span style="display: none;">Sign in with Google</span>
+                </div>
+              </button>
+            </div>
+            <p class="drive-error-inline" id="drive-auth-error" hidden></p>
+          </section>
+
+          <!-- Authenticated Panel -->
+          <section class="drive-connected-panel" id="drive-connected-panel" hidden>
+            <div class="drive-account-bar">
+              <div class="drive-account-meta">
+                <span id="drive-user-name">Google アカウント</span>
+                <span aria-hidden="true">·</span>
+                <span id="drive-user-email"></span>
+              </div>
+              <button type="button" class="btn-ghost drive-signout-btn" id="google-signout-btn">ログアウト</button>
+            </div>
+
+            <div class="drive-section">
+              <h3 class="drive-section-heading">バックアップ対象ファイル</h3>
+              <div class="drive-file-checks" id="drive-file-checks">
+                <label class="drive-check-row">
+                  <input type="checkbox" name="backup-file" value="index.html" checked />
+                  <span class="drive-check-name mono-num">index.html</span>
+                  <span class="drive-check-desc">アプリ本体HTML</span>
+                </label>
+                <label class="drive-check-row">
+                  <input type="checkbox" name="backup-file" value="style.css" checked />
+                  <span class="drive-check-name mono-num">style.css</span>
+                  <span class="drive-check-desc">スタイルシート</span>
+                </label>
+                <label class="drive-check-row">
+                  <input type="checkbox" name="backup-file" value="data.json" checked />
+                  <span class="drive-check-name mono-num">data.json</span>
+                  <span class="drive-check-desc">格言100選（単語・文法付き）</span>
+                </label>
+                <label class="drive-check-row">
+                  <input type="checkbox" name="backup-file" value="script.js" checked />
+                  <span class="drive-check-name mono-num">script.js</span>
+                  <span class="drive-check-desc">アプリ動作スクリプト</span>
+                </label>
+                <label class="drive-check-row">
+                  <input type="checkbox" name="backup-file" value="sententiae-bookmarks.json" checked />
+                  <span class="drive-check-name mono-num">sententiae-bookmarks.json</span>
+                  <span class="drive-check-desc">お気に入り・表示設定</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="drive-section">
+              <label class="drive-mode-label" for="drive-mode-select">保存方法</label>
+              <select id="drive-mode-select" class="drive-mode-select">
+                <option value="overwrite">「Sententiae Backup」フォルダ内を上書き更新</option>
+                <option value="timestamped">日時付きフォルダを新規作成して保存</option>
+              </select>
+            </div>
+
+            <div class="drive-action-row">
+              <button type="button" class="btn-primary drive-run-btn" id="drive-backup-run-btn">
+                Google ドライブにバックアップ
+              </button>
+            </div>
+
+            <div class="drive-status-box" id="drive-status-box" hidden aria-live="polite">
+              <p class="drive-status-text" id="drive-status-text"></p>
+              <a
+                class="drive-folder-link"
+                id="drive-folder-link"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                hidden
+              >
+                Google ドライブでフォルダを開く
+              </a>
+            </div>
+
+            <div class="hairline" aria-hidden="true"></div>
+
+            <div class="drive-section">
+              <div class="drive-list-head">
+                <h3 class="drive-section-heading">保存済みバックアップ一覧</h3>
+                <button type="button" class="icon-action-btn" id="drive-refresh-btn">更新</button>
+              </div>
+              <p class="drive-list-state" id="drive-list-state" hidden></p>
+              <ul class="drive-backup-list" id="drive-backup-list"></ul>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <!-- Explicit Confirmation Dialog for Mutating / Destructive Drive Actions -->
+    <div class="modal-backdrop confirm-backdrop" id="confirm-modal" role="alertdialog" aria-modal="true" aria-labelledby="confirm-title" aria-describedby="confirm-desc" hidden>
+      <div class="confirm-dialog">
+        <h2 class="confirm-title" id="confirm-title">操作の確認</h2>
+        <p class="confirm-desc" id="confirm-desc"></p>
+        <ul class="confirm-item-list" id="confirm-item-list" hidden></ul>
+        <div class="confirm-actions">
+          <button type="button" class="btn-secondary" id="confirm-cancel-btn">キャンセル</button>
+          <button type="button" class="btn-primary" id="confirm-ok-btn">実行する</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Subtle Status Toast -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
