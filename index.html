@@ -35,7 +35,6 @@
           <button type="button" class="nav-link is-active" data-nav="list">一覧</button>
           <button type="button" class="nav-link" data-nav="card">カード閲覧</button>
           <button type="button" class="nav-link" data-nav="favorites">お気に入り</button>
-          <button type="button" class="nav-link" data-nav="backup">バックアップ</button>
         </nav>
 
         <div class="header-action">
@@ -137,14 +136,6 @@
               暗色
             </button>
 
-            <button
-              type="button"
-              id="toolbar-backup-btn"
-              class="theme-btn"
-              aria-label="Google ドライブへバックアップ"
-            >
-              Drive保存
-            </button>
           </div>
         </div>
       </section>
@@ -233,7 +224,6 @@
       <div class="footer-inner">
         <p class="footer-copy">Sententiae · ラテン語格言100選アーカイブ</p>
         <div class="footer-links">
-          <button type="button" class="footer-top-link" id="footer-backup-btn">Google ドライブにバックアップ</button>
           <a href="#top" class="footer-top-link">先頭へ戻る</a>
         </div>
       </div>
@@ -322,144 +312,7 @@
       </div>
     </div>
 
-    <!-- Google Drive Backup Modal (Mobile Bottom Sheet -> Desktop Dialog) -->
-    <div class="modal-backdrop" id="drive-modal" role="dialog" aria-modal="true" aria-labelledby="drive-modal-title" hidden>
-      <div class="modal-sheet drive-sheet">
-        <div class="sheet-handle" aria-hidden="true"></div>
-        <div class="modal-header">
-          <div class="drive-title-group">
-            <h2 class="drive-modal-title" id="drive-modal-title">Google ドライブ バックアップ</h2>
-          </div>
-          <button type="button" class="modal-close-btn" id="drive-close-btn" aria-label="閉じる">×</button>
-        </div>
 
-        <div class="modal-body drive-body">
-          <!-- Unauthenticated Panel -->
-          <section class="drive-auth-panel" id="drive-auth-panel">
-            <p class="drive-lead">
-              このアプリを構成する4つのファイル（<code>index.html</code>・<code>style.css</code>・<code>data.json</code>・<code>script.js</code>）と、お気に入り・表示設定を Google ドライブの専用フォルダへ安全にバックアップできます。
-            </p>
-            <p class="drive-subnote">
-              アクセス権限はこのアプリが作成したバックアップファイルのみに限定されます。
-            </p>
-            <div class="gsi-wrap">
-              <button type="button" class="gsi-material-button" id="google-signin-btn">
-                <div class="gsi-material-button-state"></div>
-                <div class="gsi-material-button-content-wrapper">
-                  <div class="gsi-material-button-icon">
-                    <svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" xmlns:xlink="http://www.w3.org/1999/xlink" style="display: block;">
-                      <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"></path>
-                      <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"></path>
-                      <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"></path>
-                      <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l7.98 6.19C6.51 42.62 14.62 48 24 48z"></path>
-                      <path fill="none" d="M0 0h48v48H0z"></path>
-                    </svg>
-                  </div>
-                  <span class="gsi-material-button-contents">Sign in with Google</span>
-                  <span style="display: none;">Sign in with Google</span>
-                </div>
-              </button>
-            </div>
-            <p class="drive-error-inline" id="drive-auth-error" hidden></p>
-          </section>
-
-          <!-- Authenticated Panel -->
-          <section class="drive-connected-panel" id="drive-connected-panel" hidden>
-            <div class="drive-account-bar">
-              <div class="drive-account-meta">
-                <span id="drive-user-name">Google アカウント</span>
-                <span aria-hidden="true">·</span>
-                <span id="drive-user-email"></span>
-              </div>
-              <button type="button" class="btn-ghost drive-signout-btn" id="google-signout-btn">ログアウト</button>
-            </div>
-
-            <div class="drive-section">
-              <h3 class="drive-section-heading">バックアップ対象ファイル</h3>
-              <div class="drive-file-checks" id="drive-file-checks">
-                <label class="drive-check-row">
-                  <input type="checkbox" name="backup-file" value="index.html" checked />
-                  <span class="drive-check-name mono-num">index.html</span>
-                  <span class="drive-check-desc">アプリ本体HTML</span>
-                </label>
-                <label class="drive-check-row">
-                  <input type="checkbox" name="backup-file" value="style.css" checked />
-                  <span class="drive-check-name mono-num">style.css</span>
-                  <span class="drive-check-desc">スタイルシート</span>
-                </label>
-                <label class="drive-check-row">
-                  <input type="checkbox" name="backup-file" value="data.json" checked />
-                  <span class="drive-check-name mono-num">data.json</span>
-                  <span class="drive-check-desc">格言100選（単語・文法付き）</span>
-                </label>
-                <label class="drive-check-row">
-                  <input type="checkbox" name="backup-file" value="script.js" checked />
-                  <span class="drive-check-name mono-num">script.js</span>
-                  <span class="drive-check-desc">アプリ動作スクリプト</span>
-                </label>
-                <label class="drive-check-row">
-                  <input type="checkbox" name="backup-file" value="sententiae-bookmarks.json" checked />
-                  <span class="drive-check-name mono-num">sententiae-bookmarks.json</span>
-                  <span class="drive-check-desc">お気に入り・表示設定</span>
-                </label>
-              </div>
-            </div>
-
-            <div class="drive-section">
-              <label class="drive-mode-label" for="drive-mode-select">保存方法</label>
-              <select id="drive-mode-select" class="drive-mode-select">
-                <option value="overwrite">「Sententiae Backup」フォルダ内を上書き更新</option>
-                <option value="timestamped">日時付きフォルダを新規作成して保存</option>
-              </select>
-            </div>
-
-            <div class="drive-action-row">
-              <button type="button" class="btn-primary drive-run-btn" id="drive-backup-run-btn">
-                Google ドライブにバックアップ
-              </button>
-            </div>
-
-            <div class="drive-status-box" id="drive-status-box" hidden aria-live="polite">
-              <p class="drive-status-text" id="drive-status-text"></p>
-              <a
-                class="drive-folder-link"
-                id="drive-folder-link"
-                href="#"
-                target="_blank"
-                rel="noopener noreferrer"
-                hidden
-              >
-                Google ドライブでフォルダを開く
-              </a>
-            </div>
-
-            <div class="hairline" aria-hidden="true"></div>
-
-            <div class="drive-section">
-              <div class="drive-list-head">
-                <h3 class="drive-section-heading">保存済みバックアップ一覧</h3>
-                <button type="button" class="icon-action-btn" id="drive-refresh-btn">更新</button>
-              </div>
-              <p class="drive-list-state" id="drive-list-state" hidden></p>
-              <ul class="drive-backup-list" id="drive-backup-list"></ul>
-            </div>
-          </section>
-        </div>
-      </div>
-    </div>
-
-    <!-- Explicit Confirmation Dialog for Mutating / Destructive Drive Actions -->
-    <div class="modal-backdrop confirm-backdrop" id="confirm-modal" role="alertdialog" aria-modal="true" aria-labelledby="confirm-title" aria-describedby="confirm-desc" hidden>
-      <div class="confirm-dialog">
-        <h2 class="confirm-title" id="confirm-title">操作の確認</h2>
-        <p class="confirm-desc" id="confirm-desc"></p>
-        <ul class="confirm-item-list" id="confirm-item-list" hidden></ul>
-        <div class="confirm-actions">
-          <button type="button" class="btn-secondary" id="confirm-cancel-btn">キャンセル</button>
-          <button type="button" class="btn-primary" id="confirm-ok-btn">実行する</button>
-        </div>
-      </div>
-    </div>
 
     <!-- Subtle Status Toast -->
     <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
