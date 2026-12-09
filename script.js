@@ -355,7 +355,7 @@ function goToPhraseId(id) {
   state.currentIndex = idx;
   persistCurrentPageId(id);
   switchView('reader');
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+  document.querySelector('.reader-shell')?.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 function jumpToLexiconLemma(lemma) {
@@ -365,7 +365,7 @@ function jumpToLexiconLemma(lemma) {
   el.lexiconSearchInput.value = lemma;
   el.lexiconSearchClear.hidden = false;
   switchView('lexicon');
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+  document.querySelector('.reader-shell')?.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 function stepPage(delta) {
@@ -784,13 +784,13 @@ function bindEvents() {
   el.brandReset.addEventListener('click', (e) => {
     e.preventDefault();
     switchView('reader');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    document.querySelector('.reader-shell')?.scrollTo({ top: 0, behavior: 'smooth' });
   });
 
   el.viewButtons.forEach((btn) => {
     btn.addEventListener('click', () => {
       switchView(btn.dataset.view);
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      document.querySelector('.reader-shell')?.scrollTo({ top: 0, behavior: 'smooth' });
     });
   });
 
@@ -841,7 +841,7 @@ function bindEvents() {
   el.nextPageBtn.addEventListener('click', () => stepPage(1));
   el.openTocBtn.addEventListener('click', () => {
     switchView('toc');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    document.querySelector('.reader-shell')?.scrollTo({ top: 0, behavior: 'smooth' });
   });
 
   // TOC search

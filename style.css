@@ -77,7 +77,13 @@ body {
   font-size: 15px;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
-  padding-bottom: calc(var(--mobile-nav-h) + env(safe-area-inset-bottom) + 12px);
+  /* アプリシェル：画面全体は固定し、中身（.reader-shell）だけがスクロールする */
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  overscroll-behavior: none;
+  display: flex;
+  flex-direction: column;
 }
 
 h1,
@@ -134,6 +140,7 @@ a {
   position: sticky;
   top: 0;
   z-index: 30;
+  flex-shrink: 0;
   background-color: var(--bg-canvas);
   border-bottom: 1px solid var(--border-hairline);
 }
@@ -244,6 +251,13 @@ a {
   max-width: var(--reader-max);
   margin: 0 auto;
   padding: 12px 14px 24px;
+  /* 唯一のスクロール領域。末尾は固定ボトムナビに隠れないよう余白を確保 */
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: calc(var(--mobile-nav-h) + env(safe-area-inset-bottom) + 24px);
 }
 
 .state-panel {
@@ -920,7 +934,7 @@ body.hide-linguistics [data-lang='linguistics'] {
 
 @media (min-width: 768px) {
   body {
-    padding-bottom: 24px;
+    padding-bottom: 0;
   }
 
   .header-inner {
