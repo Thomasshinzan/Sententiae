@@ -1,17 +1,16 @@
 /**
  * Sententiae — ラテン語格言100選
- * Pure vanilla ES module powering search, filtering, swipeable study cards,
- * bookmarks, copy-to-clipboard, detail bottom-sheet/modal.
+ * Compact E-Book Reader (1 Sententia per page), Table of Contents, and Lexicon (words.json).
  */
-
 
 const STORAGE_KEYS = {
   bookmarks: 'sententiae_bookmarks_v1',
   theme: 'sententiae_theme_v1',
   prefs: 'sententiae_prefs_v1',
+  lastPageId: 'sententiae_last_page_v1',
 };
 
-const CATEGORIES = [
+const TOC_CATEGORIES = [
   'すべて',
   '人生・時間',
   '知恵・学び',
@@ -19,21 +18,17 @@ const CATEGORIES = [
   '愛・人間',
   '運命・哲学',
   '法・社会',
-  'お気に入り',
+  '栞（保存済）',
 ];
 
+const POS_FILTERS = ['すべて', '名詞', '動詞', '形容詞', '副詞', '前置詞', '代名詞', '接続詞・他'];
+
 const state = {
-  allPhrases: [],
-  filteredPhrases: [],
-  activeCategory: 'すべて',
-  searchQuery: '',
-  sortOrder: 'id', // 'id' | 'alpha' | 'shuffle'
-  shuffledIds: [],
-  viewMode: 'list', // 'list' | 'card'
-  studyIndex: 0,
+  phrases: [],
+  words: [],
+  currentIndex: 0, // 0 .. phrases.length - 1
+  activeView: 'reader', // 'reader' | 'toc' | 'lexicon'
   quizHidden: false,
-  dailyPhraseId: 1,
-  modalPhraseId: null,
   bookmarks: new Set(),
   displayPrefs: {
     reading: true,
@@ -41,93 +36,75 @@ const state = {
     japanese: true,
     linguistics: true,
   },
+  tocCategory: 'すべて',
+  tocQuery: '',
+  lexiconPos: 'すべて',
+  lexiconQuery: '',
+  highlightedLemma: null,
   toastTimer: null,
 };
 
 const el = {
-  // Header & Nav
   brandReset: document.getElementById('brand-reset'),
-  desktopNavLinks: document.querySelectorAll('[data-nav]'),
+  viewButtons: document.querySelectorAll('[data-view]'),
   headerRandomBtn: document.getElementById('header-random-btn'),
-  mobileTabs: document.querySelectorAll('[data-mobile-nav]'),
-  mobileFavLabel: document.getElementById('mobile-fav-label'),
-
-  // Daily Hero
-  dailyIndex: document.getElementById('daily-index'),
-  dailyCategory: document.getElementById('daily-category'),
-  dailyAuthor: document.getElementById('daily-author'),
-  dailyLatin: document.getElementById('daily-latin'),
-  dailyReading: document.getElementById('daily-reading'),
-  dailyEnglish: document.getElementById('daily-english'),
-  dailyJapanese: document.getElementById('daily-japanese'),
-  dailyDetailBtn: document.getElementById('daily-detail-btn'),
-  dailyShuffleBtn: document.getElementById('daily-shuffle-btn'),
-
-  // Toolbar
-  searchInput: document.getElementById('search-input'),
-  searchClearBtn: document.getElementById('search-clear-btn'),
-  resultCount: document.getElementById('result-count'),
-  categoryBar: document.getElementById('category-bar'),
-  modeButtons: document.querySelectorAll('[data-mode]'),
-  displayToggleButtons: document.querySelectorAll('[data-toggle]'),
-  sortSelect: document.getElementById('sort-select'),
   themeToggleBtn: document.getElementById('theme-toggle-btn'),
+  mobileTocLabel: document.getElementById('mobile-toc-label'),
 
-  // States & Stages
+  // Loading / Error
   loadingState: document.getElementById('loading-state'),
   errorState: document.getElementById('error-state'),
   errorMessage: document.getElementById('error-message'),
   retryBtn: document.getElementById('retry-btn'),
-  emptyState: document.getElementById('empty-state'),
-  emptyTitle: document.getElementById('empty-title'),
-  emptyDesc: document.getElementById('empty-desc'),
-  resetFiltersBtn: document.getElementById('reset-filters-btn'),
-  archiveGrid: document.getElementById('archive-grid'),
 
-  // Study Card Stage
-  cardStage: document.getElementById('card-stage'),
-  cardProgress: document.getElementById('card-progress'),
+  // Reader View
+  readerView: document.getElementById('reader-view'),
+  pageIndicator: document.getElementById('page-indicator'),
+  readerCategory: document.getElementById('reader-category'),
+  displayToggleButtons: document.querySelectorAll('[data-toggle]'),
+  bookPage: document.getElementById('book-page'),
+  pageAuthor: document.getElementById('page-author'),
   quizToggleBtn: document.getElementById('quiz-toggle-btn'),
-  studyCard: document.getElementById('study-card'),
-  studyMeta: document.getElementById('study-meta'),
-  studyLatin: document.getElementById('study-latin'),
-  studyReading: document.getElementById('study-reading'),
-  studyTranslations: document.getElementById('study-translations'),
-  studyEnglish: document.getElementById('study-english'),
-  studyJapanese: document.getElementById('study-japanese'),
-  studyWords: document.getElementById('study-words'),
-  studyGrammar: document.getElementById('study-grammar'),
-  studyNote: document.getElementById('study-note'),
+  pageCopyBtn: document.getElementById('page-copy-btn'),
+  pageFavBtn: document.getElementById('page-fav-btn'),
+  pageLatin: document.getElementById('page-latin'),
+  pageReading: document.getElementById('page-reading'),
   revealCover: document.getElementById('reveal-cover'),
-  studyCopyBtn: document.getElementById('study-copy-btn'),
-  studyFavBtn: document.getElementById('study-fav-btn'),
-  cardPrevBtn: document.getElementById('card-prev-btn'),
-  cardRandomBtn: document.getElementById('card-random-btn'),
-  cardNextBtn: document.getElementById('card-next-btn'),
+  pageBody: document.getElementById('page-body'),
+  pageEnglish: document.getElementById('page-english'),
+  pageJapanese: document.getElementById('page-japanese'),
+  pageWords: document.getElementById('page-words'),
+  pageGrammar: document.getElementById('page-grammar'),
+  pageNote: document.getElementById('page-note'),
+  prevPageBtn: document.getElementById('prev-page-btn'),
+  openTocBtn: document.getElementById('open-toc-btn'),
+  nextPageBtn: document.getElementById('next-page-btn'),
 
-  // Modal / Bottom Sheet
-  detailModal: document.getElementById('detail-modal'),
-  modalSheet: document.getElementById('modal-sheet'),
-  modalMeta: document.getElementById('modal-meta'),
-  modalCloseBtn: document.getElementById('modal-close-btn'),
-  modalLatin: document.getElementById('modal-latin'),
-  modalReading: document.getElementById('modal-reading'),
-  modalEnglish: document.getElementById('modal-english'),
-  modalJapanese: document.getElementById('modal-japanese'),
-  modalWords: document.getElementById('modal-words'),
-  modalGrammar: document.getElementById('modal-grammar'),
-  modalNote: document.getElementById('modal-note'),
-  modalCopyBtn: document.getElementById('modal-copy-btn'),
-  modalFavBtn: document.getElementById('modal-fav-btn'),
-  modalPrevBtn: document.getElementById('modal-prev-btn'),
-  modalNextBtn: document.getElementById('modal-next-btn'),
+  // TOC View
+  tocView: document.getElementById('toc-view'),
+  tocCount: document.getElementById('toc-count'),
+  tocSearchInput: document.getElementById('toc-search-input'),
+  tocSearchClear: document.getElementById('toc-search-clear'),
+  tocCategoryBar: document.getElementById('toc-category-bar'),
+  tocList: document.getElementById('toc-list'),
+  tocEmpty: document.getElementById('toc-empty'),
+  tocResetBtn: document.getElementById('toc-reset-btn'),
 
-  // Toast
+  // Lexicon View
+  lexiconView: document.getElementById('lexicon-view'),
+  lexiconCount: document.getElementById('lexicon-count'),
+  lexiconSearchInput: document.getElementById('lexicon-search-input'),
+  lexiconSearchClear: document.getElementById('lexicon-search-clear'),
+  lexiconPosBar: document.getElementById('lexicon-pos-bar'),
+  lexiconList: document.getElementById('lexicon-list'),
+  lexiconEmpty: document.getElementById('lexicon-empty'),
+  lexiconResetBtn: document.getElementById('lexicon-reset-btn'),
+
   toast: document.getElementById('toast'),
 };
 
 /* ==========================================================================
-   Persistence Helpers
+   Persistence & Theme
    ========================================================================== */
 
 function loadSavedState() {
@@ -173,13 +150,21 @@ function persistBookmarks() {
   try {
     localStorage.setItem(STORAGE_KEYS.bookmarks, JSON.stringify([...state.bookmarks]));
   } catch {
-    // Ignore storage quota errors
+    // Ignore storage errors
   }
 }
 
 function persistDisplayPrefs() {
   try {
     localStorage.setItem(STORAGE_KEYS.prefs, JSON.stringify(state.displayPrefs));
+  } catch {
+    // Ignore storage errors
+  }
+}
+
+function persistCurrentPageId(id) {
+  try {
+    localStorage.setItem(STORAGE_KEYS.lastPageId, String(id));
   } catch {
     // Ignore storage errors
   }
@@ -218,7 +203,7 @@ function applyDisplayPrefs() {
 }
 
 /* ==========================================================================
-   Utility Functions
+   Utilities
    ========================================================================== */
 
 function formatIndex(id) {
@@ -228,81 +213,21 @@ function formatIndex(id) {
 function normalizeSearch(text) {
   return String(text || '')
     .toLowerCase()
-    .normalize('NFKC')
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
     .replace(/[.,!?;:'"()「」（）・]/g, '')
     .trim();
 }
 
-function buildMetaFragment(phrase) {
-  const frag = document.createDocumentFragment();
-
-  const numSpan = document.createElement('span');
-  numSpan.className = 'mono-num';
-  numSpan.textContent = `No. ${formatIndex(phrase.id)}`;
-  frag.appendChild(numSpan);
-
-  const sep1 = document.createElement('span');
-  sep1.setAttribute('aria-hidden', 'true');
-  sep1.textContent = '·';
-  frag.appendChild(sep1);
-
-  const catSpan = document.createElement('span');
-  catSpan.textContent = phrase.category;
-  frag.appendChild(catSpan);
-
-  const sep2 = document.createElement('span');
-  sep2.setAttribute('aria-hidden', 'true');
-  sep2.textContent = '·';
-  frag.appendChild(sep2);
-
-  const authorSpan = document.createElement('span');
-  authorSpan.textContent = phrase.author;
-  frag.appendChild(authorSpan);
-
-  return frag;
-}
-
-function buildWordListFragment(words) {
-  const frag = document.createDocumentFragment();
-  if (!Array.isArray(words)) return frag;
-
-  words.forEach((entry) => {
-    const li = document.createElement('li');
-    li.className = 'word-item';
-
-    const head = document.createElement('div');
-    head.className = 'word-head';
-
-    const term = document.createElement('span');
-    term.className = 'word-term';
-    term.textContent = entry.word;
-    head.appendChild(term);
-
-    const meta = document.createElement('span');
-    meta.className = 'word-meta';
-    const metaParts = [];
-    if (entry.lemma && entry.lemma !== entry.word) {
-      metaParts.push(entry.lemma);
-    }
-    if (entry.pos) {
-      metaParts.push(entry.pos);
-    }
-    meta.textContent = metaParts.join(' · ');
-    if (meta.textContent) {
-      head.appendChild(meta);
-    }
-
-    li.appendChild(head);
-
-    const meaning = document.createElement('span');
-    meaning.className = 'word-meaning';
-    meaning.textContent = entry.meaning;
-    li.appendChild(meaning);
-
-    frag.appendChild(li);
-  });
-
-  return frag;
+function classifyPos(posText) {
+  const s = String(posText || '');
+  if (s.includes('代名詞')) return '代名詞';
+  if (s.includes('名詞') && !s.includes('動名詞')) return '名詞';
+  if (s.includes('動詞') || s.includes('動名詞') || s.includes('分詞') || s.includes('動形容詞')) return '動詞';
+  if (s.includes('形容詞') || s.includes('数詞')) return '形容詞';
+  if (s.includes('副詞')) return '副詞';
+  if (s.includes('前置詞')) return '前置詞';
+  return '接続詞・他';
 }
 
 function showToast(message) {
@@ -313,7 +238,7 @@ function showToast(message) {
   el.toast.hidden = false;
   state.toastTimer = window.setTimeout(() => {
     el.toast.hidden = true;
-  }, 2200);
+  }, 2000);
 }
 
 async function copyPhrase(phrase) {
@@ -321,13 +246,12 @@ async function copyPhrase(phrase) {
   try {
     if (navigator.clipboard && navigator.clipboard.writeText) {
       await navigator.clipboard.writeText(formatted);
-      showToast('原文・英訳・日本語訳をコピーしました');
+      showToast('原文と訳をコピーしました');
       return;
     }
   } catch {
-    // Fall through to execCommand fallback
+    // Fallback below
   }
-
   const textarea = document.createElement('textarea');
   textarea.value = formatted;
   textarea.setAttribute('readonly', '');
@@ -337,7 +261,7 @@ async function copyPhrase(phrase) {
   textarea.select();
   try {
     document.execCommand('copy');
-    showToast('原文・英訳・日本語訳をコピーしました');
+    showToast('原文と訳をコピーしました');
   } catch {
     showToast('コピーに失敗しました');
   } finally {
@@ -345,509 +269,464 @@ async function copyPhrase(phrase) {
   }
 }
 
-function shuffleArray(list) {
-  const arr = [...list];
-  for (let i = arr.length - 1; i > 0; i -= 1) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [arr[i], arr[j]] = [arr[j], arr[i]];
-  }
-  return arr;
-}
-
-function getDailyPhraseIndex(total) {
-  const now = new Date();
-  const seed = now.getFullYear() * 10000 + (now.getMonth() + 1) * 100 + now.getDate();
-  return seed % total;
-}
-
 /* ==========================================================================
-   Data Fetching
+   Data Loading (data.json + words.json)
    ========================================================================== */
 
 async function loadData() {
   el.loadingState.hidden = false;
   el.errorState.hidden = true;
-  el.emptyState.hidden = true;
-  el.archiveGrid.hidden = true;
-  el.cardStage.hidden = true;
+  el.readerView.hidden = true;
+  el.tocView.hidden = true;
+  el.lexiconView.hidden = true;
 
   try {
-    const response = await fetch('./data.json', { cache: 'no-cache' });
-    if (!response.ok) {
-      throw new Error(`HTTP ${response.status}`);
+    const [phrasesRes, wordsRes] = await Promise.all([
+      fetch('./data.json', { cache: 'no-cache' }),
+      fetch('./words.json', { cache: 'no-cache' }),
+    ]);
+
+    if (!phrasesRes.ok) throw new Error(`data.json HTTP ${phrasesRes.status}`);
+    if (!wordsRes.ok) throw new Error(`words.json HTTP ${wordsRes.status}`);
+
+    const phrasesData = await phrasesRes.json();
+    const wordsData = await wordsRes.json();
+
+    if (!Array.isArray(phrasesData) || phrasesData.length === 0) {
+      throw new Error('data.json が空です');
     }
-    const data = await response.json();
-    if (!Array.isArray(data) || data.length === 0) {
-      throw new Error('データが空です');
+    if (!Array.isArray(wordsData)) {
+      throw new Error('words.json の形式が不正です');
     }
 
-    state.allPhrases = data;
-    state.shuffledIds = shuffleArray(data.map((item) => item.id));
+    state.phrases = phrasesData;
+    state.words = wordsData;
 
-    const dailyPhrase = data[getDailyPhraseIndex(data.length)];
-    state.dailyPhraseId = dailyPhrase.id;
-    renderDailyHero(dailyPhrase);
+    // Restore last read page if available
+    try {
+      const savedId = Number(localStorage.getItem(STORAGE_KEYS.lastPageId));
+      const foundIdx = state.phrases.findIndex((p) => p.id === savedId);
+      if (foundIdx !== -1) {
+        state.currentIndex = foundIdx;
+      }
+    } catch {
+      // Start at page 1
+    }
 
     el.loadingState.hidden = true;
-    updateAllViews();
+    switchView('reader');
   } catch (err) {
     el.loadingState.hidden = true;
-    el.errorMessage.textContent = `data.json の読み込みに失敗しました (${err.message})。`;
+    el.errorMessage.textContent = `データの読み込みに失敗しました (${err.message})。`;
     el.errorState.hidden = false;
   }
 }
 
 /* ==========================================================================
-   Filtering, Sorting & State Synchronization
+   Navigation & View Switching
    ========================================================================== */
 
-function computeFilteredPhrases() {
-  const query = normalizeSearch(state.searchQuery);
+function switchView(viewName) {
+  state.activeView = viewName;
 
-  let items = state.allPhrases.filter((phrase) => {
-    if (state.activeCategory === 'お気に入り') {
-      if (!state.bookmarks.has(phrase.id)) return false;
-    } else if (state.activeCategory !== 'すべて') {
-      if (phrase.category !== state.activeCategory) return false;
-    }
-
-    if (!query) return true;
-
-    const numericId = String(phrase.id);
-    const paddedId = formatIndex(phrase.id);
-    const wordTexts = Array.isArray(phrase.words)
-      ? phrase.words.flatMap((w) => [w.word, w.lemma, w.pos, w.meaning])
-      : [];
-    const haystack = [
-      phrase.latin,
-      phrase.reading,
-      phrase.english,
-      phrase.japanese,
-      phrase.author,
-      phrase.category,
-      phrase.note,
-      phrase.grammar,
-      ...wordTexts,
-      numericId,
-      paddedId,
-    ]
-      .map(normalizeSearch)
-      .join(' ');
-
-    return haystack.includes(query);
+  el.viewButtons.forEach((btn) => {
+    btn.classList.toggle('is-active', btn.dataset.view === viewName);
   });
 
-  if (state.sortOrder === 'alpha') {
-    items = [...items].sort((a, b) => a.latin.localeCompare(b.latin, 'en'));
-  } else if (state.sortOrder === 'shuffle') {
-    const rank = new Map(state.shuffledIds.map((id, idx) => [id, idx]));
-    items = [...items].sort((a, b) => (rank.get(a.id) ?? 0) - (rank.get(b.id) ?? 0));
-  } else {
-    items = [...items].sort((a, b) => a.id - b.id);
-  }
-
-  state.filteredPhrases = items;
-  if (state.studyIndex >= items.length) {
-    state.studyIndex = 0;
-  }
-}
-
-function updateAllViews() {
-  computeFilteredPhrases();
-  renderCategoryTabs();
-  updateNavActiveStates();
-  updateResultCount();
-
-  if (state.filteredPhrases.length === 0) {
-    el.archiveGrid.hidden = true;
-    el.cardStage.hidden = true;
-    renderEmptyState();
-    return;
-  }
-
-  el.emptyState.hidden = true;
-
-  if (state.viewMode === 'list') {
-    el.cardStage.hidden = true;
-    el.archiveGrid.hidden = false;
-    renderArchiveGrid();
-  } else {
-    el.archiveGrid.hidden = true;
-    el.cardStage.hidden = false;
-    renderStudyCard();
-  }
-}
-
-function updateResultCount() {
-  const total = state.allPhrases.length;
-  const shown = state.filteredPhrases.length;
-  el.resultCount.textContent = shown === total
-    ? `全 ${total}件を表示`
-    : `${total}件中 ${shown}件を表示`;
-}
-
-function updateNavActiveStates() {
-  const isFav = state.activeCategory === 'お気に入り';
   const favCount = state.bookmarks.size;
+  el.mobileTocLabel.textContent = favCount > 0 ? `目次(${favCount})` : '目次';
 
-  el.mobileFavLabel.textContent = favCount > 0 ? `保存(${favCount})` : '保存';
+  el.readerView.hidden = viewName !== 'reader';
+  el.tocView.hidden = viewName !== 'toc';
+  el.lexiconView.hidden = viewName !== 'lexicon';
 
-  el.desktopNavLinks.forEach((link) => {
-    const nav = link.dataset.nav;
-    const active =
-      (nav === 'favorites' && isFav) ||
-      (nav === 'list' && !isFav && state.viewMode === 'list') ||
-      (nav === 'card' && !isFav && state.viewMode === 'card');
-    link.classList.toggle('is-active', active);
-  });
+  if (viewName === 'reader') {
+    renderReaderPage();
+  } else if (viewName === 'toc') {
+    renderTocView();
+  } else if (viewName === 'lexicon') {
+    renderLexiconView();
+  }
+}
 
-  el.mobileTabs.forEach((tab) => {
-    const nav = tab.dataset.mobileNav;
-    const active =
-      (nav === 'favorites' && isFav) ||
-      (nav === 'list' && !isFav && state.viewMode === 'list') ||
-      (nav === 'card' && !isFav && state.viewMode === 'card');
-    tab.classList.toggle('is-active', active);
-  });
+function goToPhraseId(id) {
+  const idx = state.phrases.findIndex((p) => p.id === id);
+  if (idx === -1) return;
+  state.currentIndex = idx;
+  persistCurrentPageId(id);
+  switchView('reader');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
 
-  el.modeButtons.forEach((btn) => {
-    btn.classList.toggle('is-active', btn.dataset.mode === state.viewMode);
-  });
+function jumpToLexiconLemma(lemma) {
+  state.lexiconPos = 'すべて';
+  state.lexiconQuery = lemma;
+  state.highlightedLemma = lemma;
+  el.lexiconSearchInput.value = lemma;
+  el.lexiconSearchClear.hidden = false;
+  switchView('lexicon');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function stepPage(delta) {
+  const len = state.phrases.length;
+  if (!len) return;
+  state.currentIndex = (state.currentIndex + delta + len) % len;
+  persistCurrentPageId(state.phrases[state.currentIndex].id);
+  if (el.quizToggleBtn.getAttribute('aria-pressed') === 'true') {
+    state.quizHidden = true;
+  }
+  renderReaderPage();
+}
+
+function openRandomPage() {
+  const len = state.phrases.length;
+  if (!len) return;
+  let nextIdx = Math.floor(Math.random() * len);
+  if (len > 1 && nextIdx === state.currentIndex) {
+    nextIdx = (nextIdx + 1) % len;
+  }
+  state.currentIndex = nextIdx;
+  persistCurrentPageId(state.phrases[state.currentIndex].id);
+  if (el.quizToggleBtn.getAttribute('aria-pressed') === 'true') {
+    state.quizHidden = true;
+  }
+  switchView('reader');
 }
 
 /* ==========================================================================
-   Renderers
+   VIEW 1: Reader Rendering
    ========================================================================== */
 
-function renderDailyHero(phrase) {
+function renderReaderPage() {
+  const phrase = state.phrases[state.currentIndex];
   if (!phrase) return;
-  el.dailyIndex.textContent = `No. ${formatIndex(phrase.id)}`;
-  el.dailyCategory.textContent = phrase.category;
-  el.dailyAuthor.textContent = phrase.author;
-  el.dailyLatin.textContent = phrase.latin;
-  el.dailyReading.textContent = phrase.reading;
-  el.dailyEnglish.textContent = phrase.english;
-  el.dailyJapanese.textContent = phrase.japanese;
-}
 
-function renderCategoryTabs() {
-  const counts = {
-    'すべて': state.allPhrases.length,
-    'お気に入り': state.bookmarks.size,
-  };
-  for (const phrase of state.allPhrases) {
-    counts[phrase.category] = (counts[phrase.category] || 0) + 1;
-  }
-
-  el.categoryBar.innerHTML = '';
-  const frag = document.createDocumentFragment();
-
-  CATEGORIES.forEach((category) => {
-    const btn = document.createElement('button');
-    btn.type = 'button';
-    btn.className = 'cat-tab';
-    btn.setAttribute('role', 'tab');
-    const isActive = state.activeCategory === category;
-    btn.classList.toggle('is-active', isActive);
-    btn.setAttribute('aria-selected', String(isActive));
-
-    const labelNode = document.createTextNode(category);
-    btn.appendChild(labelNode);
-
-    const countSpan = document.createElement('span');
-    countSpan.className = 'cat-count';
-    countSpan.textContent = String(counts[category] || 0);
-    btn.appendChild(countSpan);
-
-    btn.addEventListener('click', () => {
-      state.activeCategory = category;
-      state.studyIndex = 0;
-      updateAllViews();
-    });
-
-    frag.appendChild(btn);
-  });
-
-  el.categoryBar.appendChild(frag);
-}
-
-function renderEmptyState() {
-  if (state.activeCategory === 'お気に入り' && state.bookmarks.size === 0) {
-    el.emptyTitle.textContent = 'お気に入りに保存された格言はありません';
-    el.emptyDesc.textContent = '気になるフレーズの「保存」ボタンを押すと、ここからすぐに読み返せます。';
-  } else {
-    el.emptyTitle.textContent = '一致する格言が見つかりませんでした';
-    el.emptyDesc.textContent = '別のキーワードで検索するか、カテゴリ絞り込みを解除してください。';
-  }
-  el.emptyState.hidden = false;
-}
-
-function renderArchiveGrid() {
-  el.archiveGrid.innerHTML = '';
-  const frag = document.createDocumentFragment();
-
-  state.filteredPhrases.forEach((phrase) => {
-    const isSaved = state.bookmarks.has(phrase.id);
-
-    const card = document.createElement('article');
-    card.className = 'phrase-card';
-    card.dataset.id = String(phrase.id);
-
-    const meta = document.createElement('div');
-    meta.className = 'card-meta';
-    meta.appendChild(buildMetaFragment(phrase));
-    card.appendChild(meta);
-
-    const bodyTrigger = document.createElement('button');
-    bodyTrigger.type = 'button';
-    bodyTrigger.className = 'card-body-trigger';
-    bodyTrigger.setAttribute('aria-label', `${phrase.latin} の詳細を開く`);
-
-    const latinEl = document.createElement('h2');
-    latinEl.className = 'card-latin';
-    latinEl.textContent = phrase.latin;
-    bodyTrigger.appendChild(latinEl);
-
-    const readingEl = document.createElement('p');
-    readingEl.className = 'card-reading';
-    readingEl.textContent = phrase.reading;
-    bodyTrigger.appendChild(readingEl);
-
-    const translations = document.createElement('div');
-    translations.className = 'card-translations';
-
-    const englishEl = document.createElement('p');
-    englishEl.className = 'card-english';
-    englishEl.textContent = phrase.english;
-    translations.appendChild(englishEl);
-
-    const japaneseEl = document.createElement('p');
-    japaneseEl.className = 'card-japanese';
-    japaneseEl.textContent = phrase.japanese;
-    translations.appendChild(japaneseEl);
-
-    bodyTrigger.appendChild(translations);
-    bodyTrigger.addEventListener('click', () => openDetailModal(phrase.id));
-    card.appendChild(bodyTrigger);
-
-    if ((Array.isArray(phrase.words) && phrase.words.length > 0) || phrase.grammar) {
-      const linguistics = document.createElement('div');
-      linguistics.className = 'card-linguistics';
-
-      if (Array.isArray(phrase.words) && phrase.words.length > 0) {
-        const wordsWrap = document.createElement('div');
-        wordsWrap.className = 'linguistics-block';
-
-        const wordsLabel = document.createElement('span');
-        wordsLabel.className = 'card-section-label';
-        wordsLabel.textContent = '単語の意味';
-        wordsWrap.appendChild(wordsLabel);
-
-        const wordsUl = document.createElement('ul');
-        wordsUl.className = 'word-list';
-        wordsUl.appendChild(buildWordListFragment(phrase.words));
-        wordsWrap.appendChild(wordsUl);
-
-        linguistics.appendChild(wordsWrap);
-      }
-
-      if (phrase.grammar) {
-        const grammarWrap = document.createElement('div');
-        grammarWrap.className = 'linguistics-block';
-
-        const grammarLabel = document.createElement('span');
-        grammarLabel.className = 'card-section-label';
-        grammarLabel.textContent = '文法的解説';
-        grammarWrap.appendChild(grammarLabel);
-
-        const grammarP = document.createElement('p');
-        grammarP.className = 'grammar-text';
-        grammarP.textContent = phrase.grammar;
-        grammarWrap.appendChild(grammarP);
-
-        linguistics.appendChild(grammarWrap);
-      }
-
-      card.appendChild(linguistics);
-    }
-
-    const footer = document.createElement('div');
-    footer.className = 'card-footer';
-
-    const detailBtn = document.createElement('button');
-    detailBtn.type = 'button';
-    detailBtn.className = 'card-detail-link';
-    detailBtn.textContent = '背景・解説を見る';
-    detailBtn.addEventListener('click', () => openDetailModal(phrase.id));
-    footer.appendChild(detailBtn);
-
-    const actions = document.createElement('div');
-    actions.className = 'card-actions';
-
-    const copyBtn = document.createElement('button');
-    copyBtn.type = 'button';
-    copyBtn.className = 'icon-action-btn';
-    copyBtn.textContent = 'コピー';
-    copyBtn.addEventListener('click', () => copyPhrase(phrase));
-    actions.appendChild(copyBtn);
-
-    const favBtn = document.createElement('button');
-    favBtn.type = 'button';
-    favBtn.className = `icon-action-btn${isSaved ? ' is-saved' : ''}`;
-    favBtn.setAttribute('aria-pressed', String(isSaved));
-    favBtn.textContent = isSaved ? '保存済' : '保存';
-    favBtn.addEventListener('click', () => toggleBookmark(phrase.id));
-    actions.appendChild(favBtn);
-
-    footer.appendChild(actions);
-    card.appendChild(footer);
-    frag.appendChild(card);
-  });
-
-  el.archiveGrid.appendChild(frag);
-}
-
-function renderStudyCard() {
-  const list = state.filteredPhrases;
-  if (!list.length) return;
-
-  const phrase = list[state.studyIndex] || list[0];
   const isSaved = state.bookmarks.has(phrase.id);
+  el.pageIndicator.textContent = `${formatIndex(state.currentIndex + 1)} / ${formatIndex(state.phrases.length)}`;
+  el.readerCategory.textContent = phrase.category;
+  el.pageAuthor.textContent = phrase.author;
 
-  el.cardProgress.textContent = `${formatIndex(state.studyIndex + 1)} / ${formatIndex(list.length)}`;
-  el.studyMeta.innerHTML = '';
-  el.studyMeta.appendChild(buildMetaFragment(phrase));
+  el.pageLatin.textContent = phrase.latin;
+  el.pageReading.textContent = phrase.reading;
+  el.pageEnglish.textContent = phrase.english;
+  el.pageJapanese.textContent = phrase.japanese;
+  el.pageGrammar.textContent = phrase.grammar || '';
+  el.pageNote.textContent = phrase.note || '';
 
-  el.studyLatin.textContent = phrase.latin;
-  el.studyReading.textContent = phrase.reading;
-  el.studyEnglish.textContent = phrase.english;
-  el.studyJapanese.textContent = phrase.japanese;
-  el.studyWords.innerHTML = '';
-  el.studyWords.appendChild(buildWordListFragment(phrase.words));
-  el.studyGrammar.textContent = phrase.grammar || '';
-  el.studyNote.textContent = phrase.note;
+  // Render clickable words that link directly to Lexicon
+  el.pageWords.innerHTML = '';
+  const frag = document.createDocumentFragment();
+  if (Array.isArray(phrase.words)) {
+    phrase.words.forEach((entry) => {
+      const li = document.createElement('li');
+      li.className = 'word-item';
 
-  el.studyFavBtn.classList.toggle('is-saved', isSaved);
-  el.studyFavBtn.setAttribute('aria-pressed', String(isSaved));
-  el.studyFavBtn.textContent = isSaved ? '保存済' : '保存';
+      const head = document.createElement('div');
+      head.className = 'word-head';
 
-  el.studyTranslations.hidden = state.quizHidden;
+      const termBtn = document.createElement('button');
+      termBtn.type = 'button';
+      termBtn.className = 'word-term-link';
+      termBtn.textContent = entry.word;
+      termBtn.title = `単語集で「${entry.lemma}」を見る`;
+      termBtn.addEventListener('click', () => jumpToLexiconLemma(entry.lemma));
+      head.appendChild(termBtn);
+
+      const meta = document.createElement('span');
+      meta.className = 'word-meta';
+      const parts = [];
+      if (entry.lemma && entry.lemma !== entry.word) parts.push(entry.lemma);
+      if (entry.pos) parts.push(entry.pos);
+      meta.textContent = parts.join(' · ');
+      if (meta.textContent) head.appendChild(meta);
+
+      li.appendChild(head);
+
+      const meaning = document.createElement('span');
+      meaning.className = 'word-meaning';
+      meaning.textContent = entry.meaning;
+      li.appendChild(meaning);
+
+      frag.appendChild(li);
+    });
+  }
+  el.pageWords.appendChild(frag);
+
+  el.pageFavBtn.classList.toggle('is-saved', isSaved);
+  el.pageFavBtn.setAttribute('aria-pressed', String(isSaved));
+  el.pageFavBtn.textContent = isSaved ? '栞済' : '栞';
+
+  el.pageBody.hidden = state.quizHidden;
   el.revealCover.hidden = !state.quizHidden;
 }
-
-/* ==========================================================================
-   Bookmarks & Random Selection
-   ========================================================================== */
 
 function toggleBookmark(id) {
   if (state.bookmarks.has(id)) {
     state.bookmarks.delete(id);
-    showToast('お気に入りから解除しました');
+    showToast('栞を解除しました');
   } else {
     state.bookmarks.add(id);
-    showToast('お気に入りに保存しました');
+    showToast('栞を挟みました');
   }
   persistBookmarks();
-  updateAllViews();
+  const favCount = state.bookmarks.size;
+  el.mobileTocLabel.textContent = favCount > 0 ? `目次(${favCount})` : '目次';
 
-  if (state.modalPhraseId === id) {
-    renderModalContent(id);
+  if (state.activeView === 'reader') {
+    renderReaderPage();
+  } else if (state.activeView === 'toc') {
+    renderTocView();
   }
 }
 
-function openRandomPhrase() {
-  const pool = state.filteredPhrases.length > 0 ? state.filteredPhrases : state.allPhrases;
-  if (!pool.length) return;
+/* ==========================================================================
+   VIEW 2: Table of Contents Rendering
+   ========================================================================== */
 
-  if (state.viewMode === 'card') {
-    let nextIdx = Math.floor(Math.random() * pool.length);
-    if (pool.length > 1 && nextIdx === state.studyIndex) {
-      nextIdx = (nextIdx + 1) % pool.length;
+function renderTocView() {
+  const counts = {
+    'すべて': state.phrases.length,
+    '栞（保存済）': state.bookmarks.size,
+  };
+  state.phrases.forEach((p) => {
+    counts[p.category] = (counts[p.category] || 0) + 1;
+  });
+
+  el.tocCategoryBar.innerHTML = '';
+  const tabFrag = document.createDocumentFragment();
+  TOC_CATEGORIES.forEach((cat) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'cat-tab';
+    const active = state.tocCategory === cat;
+    btn.classList.toggle('is-active', active);
+    btn.setAttribute('aria-selected', String(active));
+    btn.appendChild(document.createTextNode(cat));
+
+    const span = document.createElement('span');
+    span.className = 'cat-count';
+    span.textContent = String(counts[cat] || 0);
+    btn.appendChild(span);
+
+    btn.addEventListener('click', () => {
+      state.tocCategory = cat;
+      renderTocView();
+    });
+    tabFrag.appendChild(btn);
+  });
+  el.tocCategoryBar.appendChild(tabFrag);
+
+  const q = normalizeSearch(state.tocQuery);
+  const filtered = state.phrases.filter((p) => {
+    if (state.tocCategory === '栞（保存済）') {
+      if (!state.bookmarks.has(p.id)) return false;
+    } else if (state.tocCategory !== 'すべて') {
+      if (p.category !== state.tocCategory) return false;
     }
-    state.studyIndex = nextIdx;
-    renderStudyCard();
+
+    if (!q) return true;
+    const hay = [p.latin, p.reading, p.japanese, p.english, p.author, String(p.id), formatIndex(p.id)]
+      .map(normalizeSearch)
+      .join(' ');
+    return hay.includes(q);
+  });
+
+  el.tocCount.textContent =
+    filtered.length === state.phrases.length
+      ? `全 ${state.phrases.length} 句`
+      : `${state.phrases.length} 句中 ${filtered.length} 句を表示`;
+
+  el.tocList.innerHTML = '';
+  if (filtered.length === 0) {
+    el.tocList.hidden = true;
+    el.tocEmpty.hidden = false;
     return;
   }
 
-  let candidate = pool[Math.floor(Math.random() * pool.length)];
-  if (pool.length > 1 && candidate.id === state.modalPhraseId) {
-    candidate = pool[(pool.indexOf(candidate) + 1) % pool.length];
-  }
-  openDetailModal(candidate.id);
-}
+  el.tocList.hidden = false;
+  el.tocEmpty.hidden = true;
 
-function shuffleDailyHero() {
-  if (state.allPhrases.length < 2) return;
-  let next = state.allPhrases[Math.floor(Math.random() * state.allPhrases.length)];
-  if (next.id === state.dailyPhraseId) {
-    next = state.allPhrases[(state.allPhrases.indexOf(next) + 1) % state.allPhrases.length];
-  }
-  state.dailyPhraseId = next.id;
-  renderDailyHero(next);
-}
+  const currentPhrase = state.phrases[state.currentIndex];
+  const rowFrag = document.createDocumentFragment();
 
-/* ==========================================================================
-   Detail Modal / Mobile Bottom Sheet
-   ========================================================================== */
+  filtered.forEach((phrase) => {
+    const row = document.createElement('button');
+    row.type = 'button';
+    row.className = 'toc-row';
+    if (currentPhrase && currentPhrase.id === phrase.id) {
+      row.classList.add('is-current');
+    }
 
-function openDetailModal(id) {
-  state.modalPhraseId = id;
-  renderModalContent(id);
-  el.detailModal.hidden = false;
-  document.body.style.overflow = 'hidden';
-  el.modalCloseBtn.focus();
-}
+    const main = document.createElement('div');
+    main.className = 'toc-row-main';
 
-function closeDetailModal() {
-  el.detailModal.hidden = true;
-  document.body.style.overflow = '';
-  state.modalPhraseId = null;
-}
+    const top = document.createElement('div');
+    top.className = 'toc-row-top';
 
-function renderModalContent(id) {
-  const phrase = state.allPhrases.find((item) => item.id === id);
-  if (!phrase) return;
+    const num = document.createElement('span');
+    num.className = 'toc-num';
+    num.textContent = formatIndex(phrase.id);
+    top.appendChild(num);
 
-  const isSaved = state.bookmarks.has(phrase.id);
-  el.modalMeta.innerHTML = '';
-  el.modalMeta.appendChild(buildMetaFragment(phrase));
-  el.modalLatin.textContent = phrase.latin;
-  el.modalReading.textContent = phrase.reading;
-  el.modalEnglish.textContent = phrase.english;
-  el.modalJapanese.textContent = phrase.japanese;
-  el.modalWords.innerHTML = '';
-  el.modalWords.appendChild(buildWordListFragment(phrase.words));
-  el.modalGrammar.textContent = phrase.grammar || '';
-  el.modalNote.textContent = phrase.note;
+    const latin = document.createElement('span');
+    latin.className = 'toc-latin';
+    latin.textContent = phrase.latin;
+    top.appendChild(latin);
 
-  el.modalFavBtn.classList.toggle('is-saved', isSaved);
-  el.modalFavBtn.setAttribute('aria-pressed', String(isSaved));
-  el.modalFavBtn.textContent = isSaved ? '保存済' : '保存';
-}
+    main.appendChild(top);
 
-function stepModalPhrase(delta) {
-  const pool = state.filteredPhrases.length > 0 ? state.filteredPhrases : state.allPhrases;
-  if (!pool.length || state.modalPhraseId === null) return;
+    const jp = document.createElement('div');
+    jp.className = 'toc-japanese';
+    jp.textContent = phrase.japanese;
+    main.appendChild(jp);
 
-  const idx = pool.findIndex((item) => item.id === state.modalPhraseId);
-  const nextIdx = idx === -1 ? 0 : (idx + delta + pool.length) % pool.length;
-  state.modalPhraseId = pool[nextIdx].id;
-  renderModalContent(state.modalPhraseId);
+    row.appendChild(main);
+
+    const side = document.createElement('div');
+    side.className = 'toc-row-side';
+    if (state.bookmarks.has(phrase.id)) {
+      const bm = document.createElement('span');
+      bm.className = 'toc-bookmark-mark';
+      bm.textContent = '栞';
+      side.appendChild(bm);
+    }
+    const catSpan = document.createElement('span');
+    catSpan.textContent = phrase.category;
+    side.appendChild(catSpan);
+
+    row.appendChild(side);
+    row.addEventListener('click', () => goToPhraseId(phrase.id));
+    rowFrag.appendChild(row);
+  });
+
+  el.tocList.appendChild(rowFrag);
 }
 
 /* ==========================================================================
-   Study Card Navigation & Touch Swipe Gesture
+   VIEW 3: Lexicon Rendering (words.json)
    ========================================================================== */
 
-function stepStudyCard(delta) {
-  const len = state.filteredPhrases.length;
-  if (!len) return;
-  state.studyIndex = (state.studyIndex + delta + len) % len;
-  if (el.quizToggleBtn.getAttribute('aria-pressed') === 'true') {
-    state.quizHidden = true;
+function renderLexiconView() {
+  const posCounts = { 'すべて': state.words.length };
+  POS_FILTERS.slice(1).forEach((k) => {
+    posCounts[k] = 0;
+  });
+
+  state.words.forEach((w) => {
+    const group = classifyPos(w.pos);
+    posCounts[group] = (posCounts[group] || 0) + 1;
+  });
+
+  el.lexiconPosBar.innerHTML = '';
+  const posFrag = document.createDocumentFragment();
+  POS_FILTERS.forEach((pos) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'cat-tab';
+    const active = state.lexiconPos === pos;
+    btn.classList.toggle('is-active', active);
+    btn.setAttribute('aria-selected', String(active));
+    btn.appendChild(document.createTextNode(pos));
+
+    const span = document.createElement('span');
+    span.className = 'cat-count';
+    span.textContent = String(posCounts[pos] || 0);
+    btn.appendChild(span);
+
+    btn.addEventListener('click', () => {
+      state.lexiconPos = pos;
+      state.highlightedLemma = null;
+      renderLexiconView();
+    });
+    posFrag.appendChild(btn);
+  });
+  el.lexiconPosBar.appendChild(posFrag);
+
+  const q = normalizeSearch(state.lexiconQuery);
+  const filtered = state.words.filter((entry) => {
+    if (state.lexiconPos !== 'すべて') {
+      if (classifyPos(entry.pos) !== state.lexiconPos) return false;
+    }
+    if (!q) return true;
+
+    const forms = Array.isArray(entry.occurrences) ? entry.occurrences.map((o) => o.form) : [];
+    const hay = [entry.lemma, entry.pos, ...(entry.meanings || []), ...forms]
+      .map(normalizeSearch)
+      .join(' ');
+    return hay.includes(q);
+  });
+
+  el.lexiconCount.textContent =
+    filtered.length === state.words.length
+      ? `全 ${state.words.length} 語（基本形見出し）`
+      : `${state.words.length} 語中 ${filtered.length} 語を表示`;
+
+  el.lexiconList.innerHTML = '';
+  if (filtered.length === 0) {
+    el.lexiconList.hidden = true;
+    el.lexiconEmpty.hidden = false;
+    return;
   }
-  renderStudyCard();
+
+  el.lexiconList.hidden = false;
+  el.lexiconEmpty.hidden = true;
+
+  const listFrag = document.createDocumentFragment();
+
+  filtered.forEach((entry) => {
+    const item = document.createElement('article');
+    item.className = 'lexicon-entry';
+    if (state.highlightedLemma && entry.lemma === state.highlightedLemma) {
+      item.classList.add('is-highlighted');
+    }
+
+    const head = document.createElement('div');
+    head.className = 'lexicon-head';
+
+    const lemmaEl = document.createElement('h2');
+    lemmaEl.className = 'lexicon-lemma';
+    lemmaEl.textContent = entry.lemma;
+    head.appendChild(lemmaEl);
+
+    const posEl = document.createElement('span');
+    posEl.className = 'lexicon-pos';
+    posEl.textContent = entry.pos;
+    head.appendChild(posEl);
+
+    item.appendChild(head);
+
+    const meaningsEl = document.createElement('p');
+    meaningsEl.className = 'lexicon-meanings';
+    meaningsEl.textContent = Array.isArray(entry.meanings) ? entry.meanings.join(' ／ ') : '';
+    item.appendChild(meaningsEl);
+
+    if (Array.isArray(entry.occurrences) && entry.occurrences.length > 0) {
+      const refs = document.createElement('div');
+      refs.className = 'lexicon-refs';
+
+      entry.occurrences.forEach((occ) => {
+        const jumpBtn = document.createElement('button');
+        jumpBtn.type = 'button';
+        jumpBtn.className = 'ref-jump-btn';
+        jumpBtn.innerHTML = `<span class="mono-num">No.${formatIndex(occ.sententiaId)}</span> ${occ.form}`;
+        jumpBtn.title = `${occ.latin} を本文で開く`;
+        jumpBtn.addEventListener('click', () => goToPhraseId(occ.sententiaId));
+        refs.appendChild(jumpBtn);
+      });
+
+      item.appendChild(refs);
+    }
+
+    listFrag.appendChild(item);
+  });
+
+  el.lexiconList.appendChild(listFrag);
 }
+
+/* ==========================================================================
+   Swipe & Event Wiring
+   ========================================================================== */
 
 function bindSwipeGestures() {
   let startX = 0;
@@ -855,7 +734,7 @@ function bindSwipeGestures() {
   let deltaX = 0;
   let isTracking = false;
 
-  el.studyCard.addEventListener(
+  el.bookPage.addEventListener(
     'touchstart',
     (e) => {
       if (e.touches.length !== 1) return;
@@ -867,7 +746,7 @@ function bindSwipeGestures() {
     { passive: true },
   );
 
-  el.studyCard.addEventListener(
+  el.bookPage.addEventListener(
     'touchmove',
     (e) => {
       if (!isTracking || e.touches.length !== 1) return;
@@ -875,12 +754,12 @@ function bindSwipeGestures() {
       const dy = e.touches[0].clientY - startY;
       if (Math.abs(dy) > Math.abs(dx) && Math.abs(deltaX) < 12) {
         isTracking = false;
-        el.studyCard.style.transform = '';
+        el.bookPage.style.transform = '';
         return;
       }
       deltaX = dx;
-      const clamped = Math.max(-72, Math.min(72, dx * 0.45));
-      el.studyCard.style.transform = `translateX(${clamped}px)`;
+      const clamped = Math.max(-64, Math.min(64, dx * 0.42));
+      el.bookPage.style.transform = `translateX(${clamped}px)`;
     },
     { passive: true },
   );
@@ -888,111 +767,43 @@ function bindSwipeGestures() {
   const endSwipe = () => {
     if (!isTracking) return;
     isTracking = false;
-    el.studyCard.style.transform = '';
+    el.bookPage.style.transform = '';
     if (deltaX <= -48) {
-      stepStudyCard(1);
+      stepPage(1);
     } else if (deltaX >= 48) {
-      stepStudyCard(-1);
+      stepPage(-1);
     }
     deltaX = 0;
   };
 
-  el.studyCard.addEventListener('touchend', endSwipe, { passive: true });
-  el.studyCard.addEventListener('touchcancel', endSwipe, { passive: true });
+  el.bookPage.addEventListener('touchend', endSwipe, { passive: true });
+  el.bookPage.addEventListener('touchcancel', endSwipe, { passive: true });
 }
 
-/* ==========================================================================
-   Event Wiring
-   ========================================================================== */
-
 function bindEvents() {
-  // Brand reset
   el.brandReset.addEventListener('click', (e) => {
     e.preventDefault();
-    state.activeCategory = 'すべて';
-    state.searchQuery = '';
-    state.viewMode = 'list';
-    el.searchInput.value = '';
-    el.searchClearBtn.hidden = true;
-    updateAllViews();
+    switchView('reader');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 
-  // Desktop nav
-  el.desktopNavLinks.forEach((link) => {
-    link.addEventListener('click', (e) => {
-      const target = link.dataset.nav;
-      e.preventDefault();
-      if (target === 'favorites') {
-        state.activeCategory = 'お気に入り';
-        state.viewMode = 'list';
-      } else if (target === 'card') {
-        if (state.activeCategory === 'お気に入り') state.activeCategory = 'すべて';
-        state.viewMode = 'card';
-      } else {
-        if (state.activeCategory === 'お気に入り') state.activeCategory = 'すべて';
-        state.viewMode = 'list';
-      }
-      updateAllViews();
-    });
-  });
-
-  // Mobile bottom nav
-  el.mobileTabs.forEach((tab) => {
-    tab.addEventListener('click', () => {
-      const target = tab.dataset.mobileNav;
-      if (target === 'random') {
-        openRandomPhrase();
-        return;
-      }
-      if (target === 'favorites') {
-        state.activeCategory = 'お気に入り';
-        state.viewMode = 'list';
-      } else if (target === 'card') {
-        if (state.activeCategory === 'お気に入り') state.activeCategory = 'すべて';
-        state.viewMode = 'card';
-      } else {
-        if (state.activeCategory === 'お気に入り') state.activeCategory = 'すべて';
-        state.viewMode = 'list';
-      }
-      updateAllViews();
+  el.viewButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      switchView(btn.dataset.view);
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
   });
 
-  // Header Random CTA
-  el.headerRandomBtn.addEventListener('click', openRandomPhrase);
+  el.headerRandomBtn.addEventListener('click', openRandomPage);
 
-  // Daily Hero actions
-  el.dailyDetailBtn.addEventListener('click', () => openDetailModal(state.dailyPhraseId));
-  el.dailyShuffleBtn.addEventListener('click', shuffleDailyHero);
-
-  // Search
-  el.searchInput.addEventListener('input', (e) => {
-    state.searchQuery = e.target.value;
-    el.searchClearBtn.hidden = state.searchQuery.length === 0;
-    state.studyIndex = 0;
-    updateAllViews();
+  el.themeToggleBtn.addEventListener('click', () => {
+    const current = document.documentElement.getAttribute('data-theme');
+    applyTheme(current === 'dark' ? 'light' : 'dark', true);
   });
 
-  el.searchClearBtn.addEventListener('click', () => {
-    state.searchQuery = '';
-    el.searchInput.value = '';
-    el.searchClearBtn.hidden = true;
-    state.studyIndex = 0;
-    updateAllViews();
-    el.searchInput.focus();
-  });
+  el.retryBtn.addEventListener('click', loadData);
 
-  // View mode segmented buttons
-  el.modeButtons.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      state.viewMode = btn.dataset.mode;
-      updateAllViews();
-    });
-  });
-
-  // Display preference toggles (Reading / English / Japanese)
+  // Reader toggles & actions
   el.displayToggleButtons.forEach((btn) => {
     btn.addEventListener('click', () => {
       const key = btn.dataset.toggle;
@@ -1002,103 +813,97 @@ function bindEvents() {
     });
   });
 
-  // Sort select
-  el.sortSelect.addEventListener('change', (e) => {
-    state.sortOrder = e.target.value;
-    if (state.sortOrder === 'shuffle') {
-      state.shuffledIds = shuffleArray(state.allPhrases.map((item) => item.id));
-    }
-    state.studyIndex = 0;
-    updateAllViews();
-  });
-
-  // Theme toggle
-  el.themeToggleBtn.addEventListener('click', () => {
-    const current = document.documentElement.getAttribute('data-theme');
-    applyTheme(current === 'dark' ? 'light' : 'dark', true);
-  });
-
-  // Retry & Reset Filters
-  el.retryBtn.addEventListener('click', loadData);
-  el.resetFiltersBtn.addEventListener('click', () => {
-    state.activeCategory = 'すべて';
-    state.searchQuery = '';
-    el.searchInput.value = '';
-    el.searchClearBtn.hidden = true;
-    updateAllViews();
-  });
-
-  // Study card controls
   el.quizToggleBtn.addEventListener('click', () => {
     const next = el.quizToggleBtn.getAttribute('aria-pressed') !== 'true';
     el.quizToggleBtn.setAttribute('aria-pressed', String(next));
     el.quizToggleBtn.classList.toggle('is-active', next);
     state.quizHidden = next;
-    renderStudyCard();
+    renderReaderPage();
   });
 
   el.revealCover.addEventListener('click', () => {
     state.quizHidden = false;
-    el.studyTranslations.hidden = false;
+    el.pageBody.hidden = false;
     el.revealCover.hidden = true;
   });
 
-  el.studyCopyBtn.addEventListener('click', () => {
-    const phrase = state.filteredPhrases[state.studyIndex];
+  el.pageCopyBtn.addEventListener('click', () => {
+    const phrase = state.phrases[state.currentIndex];
     if (phrase) copyPhrase(phrase);
   });
 
-  el.studyFavBtn.addEventListener('click', () => {
-    const phrase = state.filteredPhrases[state.studyIndex];
+  el.pageFavBtn.addEventListener('click', () => {
+    const phrase = state.phrases[state.currentIndex];
     if (phrase) toggleBookmark(phrase.id);
   });
 
-  el.cardPrevBtn.addEventListener('click', () => stepStudyCard(-1));
-  el.cardNextBtn.addEventListener('click', () => stepStudyCard(1));
-  el.cardRandomBtn.addEventListener('click', openRandomPhrase);
-
-  // Modal controls
-  el.modalCloseBtn.addEventListener('click', closeDetailModal);
-  el.detailModal.addEventListener('click', (e) => {
-    if (e.target === el.detailModal) {
-      closeDetailModal();
-    }
+  el.prevPageBtn.addEventListener('click', () => stepPage(-1));
+  el.nextPageBtn.addEventListener('click', () => stepPage(1));
+  el.openTocBtn.addEventListener('click', () => {
+    switchView('toc');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   });
-  el.modalCopyBtn.addEventListener('click', () => {
-    const phrase = state.allPhrases.find((item) => item.id === state.modalPhraseId);
-    if (phrase) copyPhrase(phrase);
+
+  // TOC search
+  el.tocSearchInput.addEventListener('input', (e) => {
+    state.tocQuery = e.target.value;
+    el.tocSearchClear.hidden = state.tocQuery.length === 0;
+    renderTocView();
   });
-  el.modalFavBtn.addEventListener('click', () => {
-    if (state.modalPhraseId !== null) toggleBookmark(state.modalPhraseId);
+
+  el.tocSearchClear.addEventListener('click', () => {
+    state.tocQuery = '';
+    el.tocSearchInput.value = '';
+    el.tocSearchClear.hidden = true;
+    renderTocView();
+    el.tocSearchInput.focus();
   });
-  el.modalPrevBtn.addEventListener('click', () => stepModalPhrase(-1));
-  el.modalNextBtn.addEventListener('click', () => stepModalPhrase(1));
 
+  el.tocResetBtn.addEventListener('click', () => {
+    state.tocCategory = 'すべて';
+    state.tocQuery = '';
+    el.tocSearchInput.value = '';
+    el.tocSearchClear.hidden = true;
+    renderTocView();
+  });
 
+  // Lexicon search
+  el.lexiconSearchInput.addEventListener('input', (e) => {
+    state.lexiconQuery = e.target.value;
+    state.highlightedLemma = null;
+    el.lexiconSearchClear.hidden = state.lexiconQuery.length === 0;
+    renderLexiconView();
+  });
 
-  // Keyboard shortcuts
+  el.lexiconSearchClear.addEventListener('click', () => {
+    state.lexiconQuery = '';
+    state.highlightedLemma = null;
+    el.lexiconSearchInput.value = '';
+    el.lexiconSearchClear.hidden = true;
+    renderLexiconView();
+    el.lexiconSearchInput.focus();
+  });
+
+  el.lexiconResetBtn.addEventListener('click', () => {
+    state.lexiconPos = 'すべて';
+    state.lexiconQuery = '';
+    state.highlightedLemma = null;
+    el.lexiconSearchInput.value = '';
+    el.lexiconSearchClear.hidden = true;
+    renderLexiconView();
+  });
+
+  // Keyboard navigation
   document.addEventListener('keydown', (e) => {
-    if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement) {
-      return;
-    }
-    if (!el.detailModal.hidden) {
-      if (e.key === 'Escape') closeDetailModal();
-      if (e.key === 'ArrowLeft') stepModalPhrase(-1);
-      if (e.key === 'ArrowRight') stepModalPhrase(1);
-      return;
-    }
-    if (state.viewMode === 'card' && state.filteredPhrases.length > 0) {
-      if (e.key === 'ArrowLeft') stepStudyCard(-1);
-      if (e.key === 'ArrowRight') stepStudyCard(1);
+    if (e.target instanceof HTMLInputElement) return;
+    if (state.activeView === 'reader' && state.phrases.length > 0) {
+      if (e.key === 'ArrowLeft') stepPage(-1);
+      if (e.key === 'ArrowRight') stepPage(1);
     }
   });
 
   bindSwipeGestures();
 }
-
-/* ==========================================================================
-   Bootstrap
-   ========================================================================== */
 
 loadSavedState();
 bindEvents();

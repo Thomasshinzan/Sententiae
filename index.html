@@ -6,15 +6,8 @@
     <title>Sententiae — ラテン語格言100選</title>
     <meta
       name="description"
-      content="ラテン語の格言や有名なフレーズ100個を、原文・読み・英訳・日本語訳・解説付きで快適に閲覧できるアーカイブアプリ。"
+      content="ラテン語の格言100選を電子書籍のように1句ずつめくりながら読み、目次や収録単語集から縦横に参照できる古典アーカイブ。"
     />
-    <meta property="og:title" content="Sententiae — ラテン語格言100選" />
-    <meta
-      property="og:description"
-      content="ラテン語の格言や有名なフレーズ100個を、原文・読み・英訳・日本語訳・解説付きで快適に閲覧できるアーカイブアプリ。"
-    />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#FAF9F6" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -26,295 +19,224 @@
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body id="top">
-    <!-- Top Navigation Bar (Strict 3-Zone Contract) -->
+    <!-- Compact Top Header -->
     <header class="site-header">
       <div class="header-inner">
         <a href="#top" class="brand-mark" id="brand-reset">Sententiae</a>
 
         <nav class="desktop-nav" aria-label="メインナビゲーション">
-          <button type="button" class="nav-link is-active" data-nav="list">一覧</button>
-          <button type="button" class="nav-link" data-nav="card">カード閲覧</button>
-          <button type="button" class="nav-link" data-nav="favorites">お気に入り</button>
+          <button type="button" class="nav-link is-active" data-view="reader">本文</button>
+          <button type="button" class="nav-link" data-view="toc">目次</button>
+          <button type="button" class="nav-link" data-view="lexicon">単語集</button>
         </nav>
 
         <div class="header-action">
-          <button type="button" class="btn-primary" id="header-random-btn">ランダム</button>
+          <button type="button" class="icon-action-btn" id="header-random-btn" title="ランダムな格言へ移動">
+            乱数頁
+          </button>
+          <button
+            type="button"
+            id="theme-toggle-btn"
+            class="icon-action-btn"
+            aria-label="外観テーマを切り替え"
+            aria-pressed="false"
+          >
+            暗色
+          </button>
         </div>
       </div>
     </header>
 
-    <main class="main-shell">
-      <!-- Featured Hero: Daily Epigraph -->
-      <section class="daily-hero" id="daily-epigraph" aria-labelledby="daily-latin">
-        <div class="daily-meta">
-          <span>今日の一句</span>
-          <span aria-hidden="true">·</span>
-          <span class="mono-num" id="daily-index">No. 001</span>
-          <span aria-hidden="true">·</span>
-          <span id="daily-category">人生・時間</span>
-          <span aria-hidden="true">·</span>
-          <span id="daily-author">ホラティウス</span>
-        </div>
-
-        <h1 class="daily-latin" id="daily-latin">Carpe diem.</h1>
-        <p class="daily-reading" id="daily-reading">カルペ・ディエム</p>
-
-        <div class="hairline" aria-hidden="true"></div>
-
-        <div class="daily-translations">
-          <p class="daily-english" id="daily-english">Seize the day.</p>
-          <p class="daily-japanese" id="daily-japanese">その日を摘め（今この瞬間を大切にせよ）。</p>
-        </div>
-
-        <div class="daily-actions">
-          <button type="button" class="btn-secondary" id="daily-detail-btn">解説を読む</button>
-          <button type="button" class="btn-ghost" id="daily-shuffle-btn">別の格言を引く</button>
-        </div>
+    <main class="reader-shell">
+      <!-- Loading / Error States -->
+      <section class="state-panel" id="loading-state" aria-live="polite">
+        <p class="state-title">書物を読み込んでいます…</p>
+        <p class="state-desc">ラテン語格言100選と単語集を準備しています。</p>
       </section>
 
-      <!-- Workspace Toolbar: Search, Categories, Reading Controls -->
-      <section class="toolbar-section" aria-label="検索と表示設定">
-        <div class="search-row">
-          <div class="search-field">
-            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-              <circle cx="11" cy="11" r="7"></circle>
-              <path d="M20 20l-3.5-3.5" stroke-linecap="round"></path>
-            </svg>
-            <input
-              type="search"
-              id="search-input"
-              class="search-input"
-              placeholder="ラテン語・読み・英訳・日本語・出典で検索..."
-              autocomplete="off"
-              aria-label="格言を検索"
-            />
-            <button
-              type="button"
-              id="search-clear-btn"
-              class="search-clear-btn"
-              aria-label="検索をクリア"
-              hidden
-            >
-              ×
-            </button>
-          </div>
-          <p class="result-count" id="result-count" aria-live="polite">100件を表示</p>
-        </div>
+      <section class="state-panel" id="error-state" hidden aria-live="assertive">
+        <p class="state-title">データの読み込みに失敗しました</p>
+        <p class="state-desc" id="error-message">data.json または words.json を取得できませんでした。</p>
+        <button type="button" class="btn-secondary" id="retry-btn">再読み込み</button>
+      </section>
 
-        <div class="category-bar" id="category-bar" role="tablist" aria-label="テーマ別絞り込み">
-          <!-- Populated dynamically by script.js -->
-        </div>
-
-        <div class="controls-strip">
-          <div class="segmented-group" role="group" aria-label="表示形式">
-            <button type="button" class="seg-btn is-active" id="mode-list-btn" data-mode="list">一覧</button>
-            <button type="button" class="seg-btn" id="mode-card-btn" data-mode="card">カード</button>
+      <!-- ===================================================================
+           VIEW 1: E-Book Single-Sententia Reader
+           =================================================================== -->
+      <section class="reader-view" id="reader-view" aria-label="格言リーダー" hidden>
+        <!-- Compact Reading Bar -->
+        <div class="reader-topbar">
+          <div class="reader-chapter-info">
+            <span class="mono-num page-indicator" id="page-indicator">001 / 100</span>
+            <span aria-hidden="true">·</span>
+            <span class="chapter-badge" id="reader-category">人生・時間</span>
           </div>
 
           <div class="display-toggles" role="group" aria-label="表示項目">
             <button type="button" class="toggle-btn is-active" data-toggle="reading" aria-pressed="true">読み</button>
             <button type="button" class="toggle-btn is-active" data-toggle="english" aria-pressed="true">英訳</button>
             <button type="button" class="toggle-btn is-active" data-toggle="japanese" aria-pressed="true">和訳</button>
-            <button type="button" class="toggle-btn is-active" data-toggle="linguistics" aria-pressed="true">単語・文法</button>
-          </div>
-
-          <div class="utility-controls">
-            <label class="sr-only" for="sort-select">並び順</label>
-            <select id="sort-select" class="sort-select" aria-label="並び順">
-              <option value="id">番号順</option>
-              <option value="alpha">A–Z順</option>
-              <option value="shuffle">シャッフル</option>
-            </select>
-
-            <button
-              type="button"
-              id="theme-toggle-btn"
-              class="theme-btn"
-              aria-label="外観テーマを切り替え"
-              aria-pressed="false"
-            >
-              暗色
-            </button>
-
+            <button type="button" class="toggle-btn is-active" data-toggle="linguistics" aria-pressed="true">解説</button>
           </div>
         </div>
-      </section>
 
-      <!-- Loading State -->
-      <section class="state-panel" id="loading-state" aria-live="polite">
-        <p class="state-title">100の格言を読み込んでいます…</p>
-        <p class="state-desc">古典ラテン語アーカイブを準備しています。</p>
-      </section>
+        <!-- Book Page Article -->
+        <article class="book-page" id="book-page" tabindex="0" aria-live="polite">
+          <header class="page-head">
+            <p class="page-author" id="page-author">ホラティウス</p>
+            <div class="page-head-actions">
+              <button type="button" class="mini-btn" id="quiz-toggle-btn" aria-pressed="false">訳を隠す</button>
+              <button type="button" class="mini-btn" id="page-copy-btn">複写</button>
+              <button type="button" class="mini-btn" id="page-fav-btn" aria-pressed="false">栞</button>
+            </div>
+          </header>
 
-      <!-- Error State -->
-      <section class="state-panel" id="error-state" hidden aria-live="assertive">
-        <p class="state-title">データの読み込みに失敗しました</p>
-        <p class="state-desc" id="error-message">data.json を取得できませんでした。通信環境を確認して再試行してください。</p>
-        <button type="button" class="btn-secondary" id="retry-btn">再読み込み</button>
-      </section>
-
-      <!-- Empty State -->
-      <section class="state-panel" id="empty-state" hidden aria-live="polite">
-        <p class="state-title" id="empty-title">一致する格言が見つかりませんでした</p>
-        <p class="state-desc" id="empty-desc">検索キーワードやカテゴリを変更してお試しください。</p>
-        <button type="button" class="btn-secondary" id="reset-filters-btn">絞り込みを解除</button>
-      </section>
-
-      <!-- Archive Grid View -->
-      <section class="archive-grid" id="archive-grid" aria-label="ラテン語格言一覧" hidden></section>
-
-      <!-- Single-Card Swipe Study View -->
-      <section class="card-stage" id="card-stage" aria-label="カード集中閲覧" hidden>
-        <div class="card-stage-top">
-          <span class="mono-num card-progress" id="card-progress">001 / 100</span>
-          <button type="button" class="toggle-btn" id="quiz-toggle-btn" aria-pressed="false">翻訳を隠す</button>
-        </div>
-
-        <article class="study-card" id="study-card" tabindex="0" aria-live="polite">
-          <div class="card-meta" id="study-meta"></div>
-          <h2 class="study-latin" id="study-latin"></h2>
-          <p class="study-reading" id="study-reading"></p>
+          <div class="page-epigraph">
+            <h1 class="page-latin" id="page-latin">Carpe diem.</h1>
+            <p class="page-reading" id="page-reading">カルペ・ディエム</p>
+          </div>
 
           <div class="hairline" aria-hidden="true"></div>
 
-          <div class="study-translations" id="study-translations">
-            <div class="translation-block" data-lang="english">
-              <span class="lang-label">English</span>
-              <p class="study-english" id="study-english"></p>
-            </div>
-            <div class="translation-block" data-lang="japanese">
-              <span class="lang-label">日本語</span>
-              <p class="study-japanese" id="study-japanese"></p>
-            </div>
-            <div class="linguistics-section" data-lang="linguistics">
-              <div class="linguistics-block">
-                <span class="lang-label">単語の意味</span>
-                <ul class="word-list" id="study-words"></ul>
-              </div>
-              <div class="linguistics-block">
-                <span class="lang-label">文法的解説</span>
-                <p class="grammar-text" id="study-grammar"></p>
-              </div>
-            </div>
-            <p class="study-note" id="study-note"></p>
-          </div>
-
           <button type="button" class="reveal-cover" id="reveal-cover" hidden>
-            タップして英訳・日本語訳を表示
+            タップして翻訳と文法解説を開く
           </button>
 
-          <div class="study-card-actions">
-            <button type="button" class="icon-action-btn" id="study-copy-btn">コピー</button>
-            <button type="button" class="icon-action-btn" id="study-fav-btn" aria-pressed="false">保存</button>
+          <div class="page-body" id="page-body">
+            <div class="translation-group">
+              <p class="page-english" id="page-english">Seize the day.</p>
+              <p class="page-japanese" id="page-japanese">その日を摘め（今この瞬間を大切にせよ）。</p>
+            </div>
+
+            <div class="linguistics-group" data-lang="linguistics">
+              <section class="book-section">
+                <h2 class="section-label">単語</h2>
+                <ul class="word-list" id="page-words"></ul>
+              </section>
+
+              <section class="book-section">
+                <h2 class="section-label">文法</h2>
+                <p class="grammar-text" id="page-grammar"></p>
+              </section>
+
+              <section class="book-section">
+                <h2 class="section-label">出典・背景</h2>
+                <p class="note-text" id="page-note"></p>
+              </section>
+            </div>
           </div>
         </article>
 
-        <p class="swipe-hint">左右スワイプ または キーボードの ← → で切り替え</p>
+        <!-- Page Turn Footer Controls -->
+        <div class="page-turn-bar">
+          <button type="button" class="turn-btn" id="prev-page-btn" aria-label="前の格言へ">
+            ← 前へ
+          </button>
+          <button type="button" class="turn-btn turn-toc-btn" id="open-toc-btn">
+            目次一覧
+          </button>
+          <button type="button" class="turn-btn turn-next-btn" id="next-page-btn" aria-label="次の格言へ">
+            次へ →
+          </button>
+        </div>
+      </section>
 
-        <div class="card-nav-controls">
-          <button type="button" class="btn-secondary card-nav-btn" id="card-prev-btn">前へ</button>
-          <button type="button" class="btn-ghost card-nav-btn" id="card-random-btn">ランダム</button>
-          <button type="button" class="btn-primary card-nav-btn" id="card-next-btn">次へ</button>
+      <!-- ===================================================================
+           VIEW 2: Table of Contents (目次)
+           =================================================================== -->
+      <section class="toc-view" id="toc-view" aria-label="目次" hidden>
+        <div class="view-header">
+          <div>
+            <h1 class="view-title">目次 — Index Sententiarum</h1>
+            <p class="view-subtitle" id="toc-count">全 100 句</p>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <div class="search-field">
+            <input
+              type="search"
+              id="toc-search-input"
+              class="search-input"
+              placeholder="目次を検索（ラテン語・和訳・出典・番号）..."
+              autocomplete="off"
+              aria-label="目次を検索"
+            />
+            <button type="button" id="toc-search-clear" class="search-clear-btn" aria-label="検索をクリア" hidden>×</button>
+          </div>
+
+          <div class="category-bar" id="toc-category-bar" role="tablist" aria-label="章・テーマ別目次"></div>
+        </div>
+
+        <div class="toc-list" id="toc-list"></div>
+
+        <div class="empty-inline" id="toc-empty" hidden>
+          <p>該当する格言が見つかりませんでした。</p>
+          <button type="button" class="btn-secondary" id="toc-reset-btn">絞り込みを解除</button>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           VIEW 3: Lexicon (収録単語集 — words.json)
+           =================================================================== -->
+      <section class="lexicon-view" id="lexicon-view" aria-label="収録単語集" hidden>
+        <div class="view-header">
+          <div>
+            <h1 class="view-title">収録単語集 — Lexicon</h1>
+            <p class="view-subtitle" id="lexicon-count">見出し語を読み込み中…</p>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <div class="search-field">
+            <input
+              type="search"
+              id="lexicon-search-input"
+              class="search-input"
+              placeholder="見出し語・活用形・品詞・日本語の意味で検索..."
+              autocomplete="off"
+              aria-label="単語集を検索"
+            />
+            <button type="button" id="lexicon-search-clear" class="search-clear-btn" aria-label="検索をクリア" hidden>×</button>
+          </div>
+
+          <div class="category-bar" id="lexicon-pos-bar" role="tablist" aria-label="品詞別絞り込み"></div>
+        </div>
+
+        <div class="lexicon-list" id="lexicon-list"></div>
+
+        <div class="empty-inline" id="lexicon-empty" hidden>
+          <p>該当する単語が見つかりませんでした。</p>
+          <button type="button" class="btn-secondary" id="lexicon-reset-btn">絞り込みを解除</button>
         </div>
       </section>
     </main>
 
-    <!-- Quiet Colophon Footer -->
-    <footer class="site-footer">
-      <div class="footer-inner">
-        <p class="footer-copy">Sententiae · ラテン語格言100選アーカイブ</p>
-        <div class="footer-links">
-          <a href="#top" class="footer-top-link">先頭へ戻る</a>
-        </div>
-      </div>
-    </footer>
-
-    <!-- Mobile Fixed Bottom Navigation (Thumb-Zone Ergonomics) -->
+    <!-- Mobile Fixed Bottom Navigation -->
     <nav class="mobile-bottom-nav" aria-label="モバイルナビゲーション">
-      <button type="button" class="mobile-tab is-active" data-mobile-nav="list">
+      <button type="button" class="mobile-tab is-active" data-view="reader">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-          <path d="M4 7h16M4 12h16M4 17h10" stroke-linecap="round"></path>
+          <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 22V5.5Z" />
+          <path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5A2.5 2.5 0 0 1 20 22V5.5Z" />
         </svg>
-        <span>一覧</span>
+        <span>本文</span>
       </button>
-      <button type="button" class="mobile-tab" data-mobile-nav="card">
+      <button type="button" class="mobile-tab" data-view="toc">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-          <rect x="4" y="5" width="16" height="14" rx="2"></rect>
-          <path d="M8 10h8M8 14h5" stroke-linecap="round"></path>
+          <path d="M4 7h16M4 12h16M4 17h11" stroke-linecap="round" />
         </svg>
-        <span>カード</span>
+        <span id="mobile-toc-label">目次</span>
       </button>
-      <button type="button" class="mobile-tab" data-mobile-nav="random">
+      <button type="button" class="mobile-tab" data-view="lexicon">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-          <path d="M16 4h4v4M4 20l16-16M20 16v4h-4M4 4l5 5M15 15l5 5" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M6 4h11a2 2 0 0 1 2 2v14H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z" />
+          <path d="M8 8h7M8 12h5" stroke-linecap="round" />
         </svg>
-        <span>ランダム</span>
-      </button>
-      <button type="button" class="mobile-tab" data-mobile-nav="favorites">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-          <path d="M6 4h12v16l-6-4-6 4V4z" stroke-linejoin="round"></path>
-        </svg>
-        <span id="mobile-fav-label">保存</span>
+        <span>単語集</span>
       </button>
     </nav>
 
-    <!-- Detail Dialog (Desktop Modal / Mobile Bottom Sheet) -->
-    <div class="modal-backdrop" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-latin" hidden>
-      <div class="modal-sheet" id="modal-sheet">
-        <div class="sheet-handle" aria-hidden="true"></div>
-        <div class="modal-header">
-          <div class="card-meta" id="modal-meta"></div>
-          <button type="button" class="modal-close-btn" id="modal-close-btn" aria-label="閉じる">×</button>
-        </div>
-
-        <div class="modal-body">
-          <h2 class="modal-latin" id="modal-latin"></h2>
-          <p class="modal-reading" id="modal-reading"></p>
-
-          <div class="hairline" aria-hidden="true"></div>
-
-          <dl class="modal-dl">
-            <div class="modal-dl-row">
-              <dt>英訳</dt>
-              <dd id="modal-english"></dd>
-            </div>
-            <div class="modal-dl-row">
-              <dt>日本語訳</dt>
-              <dd id="modal-japanese"></dd>
-            </div>
-            <div class="modal-dl-row">
-              <dt>単語の意味</dt>
-              <dd>
-                <ul class="word-list" id="modal-words"></ul>
-              </dd>
-            </div>
-            <div class="modal-dl-row">
-              <dt>文法的解説</dt>
-              <dd id="modal-grammar"></dd>
-            </div>
-            <div class="modal-dl-row">
-              <dt>出典・背景</dt>
-              <dd id="modal-note"></dd>
-            </div>
-          </dl>
-        </div>
-
-        <div class="modal-footer">
-          <div class="modal-footer-group">
-            <button type="button" class="icon-action-btn" id="modal-copy-btn">コピー</button>
-            <button type="button" class="icon-action-btn" id="modal-fav-btn" aria-pressed="false">保存</button>
-          </div>
-          <div class="modal-footer-group">
-            <button type="button" class="btn-ghost" id="modal-prev-btn">前へ</button>
-            <button type="button" class="btn-secondary" id="modal-next-btn">次へ</button>
-          </div>
-        </div>
-      </div>
-    </div>
-
-
-
-    <!-- Subtle Status Toast -->
+    <!-- Status Toast -->
     <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
     <script type="module" src="./script.js"></script>

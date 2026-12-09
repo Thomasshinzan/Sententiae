@@ -1,0 +1,4177 @@
+[
+  {
+    "lemma": "ā + ego",
+    "pos": "前置詞＋1単奪格",
+    "meanings": [
+      "私から（無縁な）"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 71,
+        "latin": "Homo sum, humani nihil a me alienum puto.",
+        "form": "a me",
+        "meaning": "私から（無縁な）"
+      }
+    ]
+  },
+  {
+    "lemma": "ad",
+    "pos": "前置詞（+対格）",
+    "meanings": [
+      "〜へ、〜に向かって",
+      "〜へ、〜に"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 8,
+        "latin": "Per aspera ad astra.",
+        "form": "ad",
+        "meaning": "〜へ、〜に向かって"
+      },
+      {
+        "sententiaId": 37,
+        "latin": "Dubitando ad veritatem pervenimus.",
+        "form": "ad",
+        "meaning": "〜へ、〜に"
+      },
+      {
+        "sententiaId": 100,
+        "latin": "Ad maiora.",
+        "form": "Ad",
+        "meaning": "〜へ、〜に向かって"
+      }
+    ]
+  },
+  {
+    "lemma": "aequus",
+    "pos": "形容詞",
+    "meanings": [
+      "平静な、等しい"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 87,
+        "latin": "Aequam memento rebus in arduis servare mentem.",
+        "form": "Aequam",
+        "meaning": "平静な、等しい"
+      }
+    ]
+  },
+  {
+    "lemma": "ālea",
+    "pos": "名詞・女性",
+    "meanings": [
+      "賽（さいころ）、賭け"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 7,
+        "latin": "Alea iacta est.",
+        "form": "Alea",
+        "meaning": "賽（さいころ）、賭け"
+      }
+    ]
+  },
+  {
+    "lemma": "aliēnus",
+    "pos": "形容詞",
+    "meanings": [
+      "無関係な、よそよそしい"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 71,
+        "latin": "Homo sum, humani nihil a me alienum puto.",
+        "form": "alienum",
+        "meaning": "無関係な、よそよそしい"
+      }
+    ]
+  },
+  {
+    "lemma": "altē",
+    "pos": "副詞",
+    "meanings": [
+      "より高く"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 91,
+        "latin": "Citius, altius, fortius.",
+        "form": "altius",
+        "meaning": "より高く"
+      }
+    ]
+  },
+  {
+    "lemma": "alter",
+    "pos": "代名詞的形容詞",
+    "meanings": [
+      "（二者の）もう一方の"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 46,
+        "latin": "Audiatur et altera pars.",
+        "form": "altera",
+        "meaning": "（二者の）もう一方の"
+      }
+    ]
+  },
+  {
+    "lemma": "ambulō",
+    "pos": "動詞",
+    "meanings": [
+      "歩くことによって"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 98,
+        "latin": "Solvitur ambulando.",
+        "form": "ambulando",
+        "meaning": "歩くことによって"
+      }
+    ]
+  },
+  {
+    "lemma": "amīcus",
+    "pos": "名詞・男性",
+    "meanings": [
+      "友は"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 72,
+        "latin": "Amicus certus in re incerta cernitur.",
+        "form": "Amicus",
+        "meaning": "友は"
+      }
+    ]
+  },
+  {
+    "lemma": "amō",
+    "pos": "動詞",
+    "meanings": [
+      "愛されること",
+      "愛せよ",
+      "愛する、好む",
+      "私は愛している"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 73,
+        "latin": "Si vis amari, ama.",
+        "form": "amari",
+        "meaning": "愛されること"
+      },
+      {
+        "sententiaId": 73,
+        "latin": "Si vis amari, ama.",
+        "form": "ama",
+        "meaning": "愛せよ"
+      },
+      {
+        "sententiaId": 90,
+        "latin": "Amat victoria curam.",
+        "form": "Amat",
+        "meaning": "愛する、好む"
+      },
+      {
+        "sententiaId": 96,
+        "latin": "Odi et amo.",
+        "form": "amo",
+        "meaning": "私は愛している"
+      }
+    ]
+  },
+  {
+    "lemma": "amor",
+    "pos": "名詞・男性",
+    "meanings": [
+      "愛"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 9,
+        "latin": "Amor fati.",
+        "form": "Amor",
+        "meaning": "愛"
+      },
+      {
+        "sententiaId": 10,
+        "latin": "Amor vincit omnia.",
+        "form": "Amor",
+        "meaning": "愛"
+      }
+    ]
+  },
+  {
+    "lemma": "arma",
+    "pos": "名詞・中性複数",
+    "meanings": [
+      "武器は"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 44,
+        "latin": "Cedant arma togae.",
+        "form": "arma",
+        "meaning": "武器は"
+      }
+    ]
+  },
+  {
+    "lemma": "ars",
+    "pos": "名詞・女性",
+    "meanings": [
+      "技術、芸術"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 4,
+        "latin": "Ars longa, vita brevis.",
+        "form": "Ars",
+        "meaning": "技術、芸術"
+      }
+    ]
+  },
+  {
+    "lemma": "asper",
+    "pos": "形容詞",
+    "meanings": [
+      "険しいもの、苦難"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 8,
+        "latin": "Per aspera ad astra.",
+        "form": "aspera",
+        "meaning": "険しいもの、苦難"
+      }
+    ]
+  },
+  {
+    "lemma": "astrum",
+    "pos": "名詞・中性",
+    "meanings": [
+      "星々"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 8,
+        "latin": "Per aspera ad astra.",
+        "form": "astra",
+        "meaning": "星々"
+      }
+    ]
+  },
+  {
+    "lemma": "āctum",
+    "pos": "名詞・中性",
+    "meanings": [
+      "行い、実績"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 40,
+        "latin": "Acta, non verba.",
+        "form": "Acta",
+        "meaning": "行い、実績"
+      }
+    ]
+  },
+  {
+    "lemma": "audāx",
+    "pos": "形容詞",
+    "meanings": [
+      "大胆な者たちを"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 17,
+        "latin": "Audaces fortuna iuvat.",
+        "form": "Audaces",
+        "meaning": "大胆な者たちを"
+      }
+    ]
+  },
+  {
+    "lemma": "audeō",
+    "pos": "半形式受動態動詞",
+    "meanings": [
+      "あえて〜せよ、勇気を持て",
+      "あえて挑む者たちを"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 16,
+        "latin": "Sapere aude.",
+        "form": "aude",
+        "meaning": "あえて〜せよ、勇気を持て"
+      },
+      {
+        "sententiaId": 66,
+        "latin": "Audentes deus ipse iuvat.",
+        "form": "Audentes",
+        "meaning": "あえて挑む者たちを"
+      }
+    ]
+  },
+  {
+    "lemma": "audiō",
+    "pos": "動詞",
+    "meanings": [
+      "聴かれるように"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 46,
+        "latin": "Audiatur et altera pars.",
+        "form": "Audiatur",
+        "meaning": "聴かれるように"
+      }
+    ]
+  },
+  {
+    "lemma": "aureus",
+    "pos": "形容詞",
+    "meanings": [
+      "黄金の、この上なく貴重な"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 18,
+        "latin": "Aurea mediocritas.",
+        "form": "Aurea",
+        "meaning": "黄金の、この上なく貴重な"
+      }
+    ]
+  },
+  {
+    "lemma": "aut",
+    "pos": "接続詞",
+    "meanings": [
+      "〜か、さもなければ〜"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 42,
+        "latin": "Aut viam inveniam aut faciam.",
+        "form": "Aut ... aut",
+        "meaning": "〜か、さもなければ〜"
+      }
+    ]
+  },
+  {
+    "lemma": "barba",
+    "pos": "名詞・女性",
+    "meanings": [
+      "髭が"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 78,
+        "latin": "Barba non facit philosophum.",
+        "form": "Barba",
+        "meaning": "髭が"
+      }
+    ]
+  },
+  {
+    "lemma": "bellum",
+    "pos": "名詞・中性",
+    "meanings": [
+      "戦いを"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 43,
+        "latin": "Si vis pacem, para bellum.",
+        "form": "bellum",
+        "meaning": "戦いを"
+      }
+    ]
+  },
+  {
+    "lemma": "bonum",
+    "pos": "名詞・中性",
+    "meanings": [
+      "利益となるのか"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 25,
+        "latin": "Cui bono?",
+        "form": "bono",
+        "meaning": "利益となるのか"
+      }
+    ]
+  },
+  {
+    "lemma": "brevis",
+    "pos": "形容詞",
+    "meanings": [
+      "短い"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 4,
+        "latin": "Ars longa, vita brevis.",
+        "form": "brevis",
+        "meaning": "短い"
+      },
+      {
+        "sententiaId": 51,
+        "latin": "Vita brevis, occasio praeceps.",
+        "form": "brevis",
+        "meaning": "短い"
+      }
+    ]
+  },
+  {
+    "lemma": "Brūtus",
+    "pos": "固有名詞・男性",
+    "meanings": [
+      "ブルータスよ"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 29,
+        "latin": "Et tu, Brute?",
+        "form": "Brute",
+        "meaning": "ブルータスよ"
+      }
+    ]
+  },
+  {
+    "lemma": "caecus",
+    "pos": "形容詞",
+    "meanings": [
+      "盲目である"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 62,
+        "latin": "Fortuna caeca est.",
+        "form": "caeca",
+        "meaning": "盲目である"
+      }
+    ]
+  },
+  {
+    "lemma": "caelum",
+    "pos": "名詞・中性",
+    "meanings": [
+      "天が"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 49,
+        "latin": "Fiat iustitia, ruat caelum.",
+        "form": "caelum",
+        "meaning": "天が"
+      }
+    ]
+  },
+  {
+    "lemma": "carpō",
+    "pos": "動詞",
+    "meanings": [
+      "摘め、味わえ"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 1,
+        "latin": "Carpe diem.",
+        "form": "Carpe",
+        "meaning": "摘め、味わえ"
+      }
+    ]
+  },
+  {
+    "lemma": "caveō",
+    "pos": "動詞",
+    "meanings": [
+      "用心せよ、注意すべし"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 81,
+        "latin": "Caveat emptor.",
+        "form": "Caveat",
+        "meaning": "用心せよ、注意すべし"
+      }
+    ]
+  },
+  {
+    "lemma": "cavō",
+    "pos": "動詞",
+    "meanings": [
+      "うがつ、くぼませる"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 31,
+        "latin": "Gutta cavat lapidem.",
+        "form": "cavat",
+        "meaning": "うがつ、くぼませる"
+      }
+    ]
+  },
+  {
+    "lemma": "cēdō",
+    "pos": "動詞",
+    "meanings": [
+      "譲れ、退け"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 44,
+        "latin": "Cedant arma togae.",
+        "form": "Cedant",
+        "meaning": "譲れ、退け"
+      }
+    ]
+  },
+  {
+    "lemma": "cernō",
+    "pos": "動詞",
+    "meanings": [
+      "見分けられる"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 72,
+        "latin": "Amicus certus in re incerta cernitur.",
+        "form": "cernitur",
+        "meaning": "見分けられる"
+      }
+    ]
+  },
+  {
+    "lemma": "certus",
+    "pos": "形容詞",
+    "meanings": [
+      "確かな"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 72,
+        "latin": "Amicus certus in re incerta cernitur.",
+        "form": "certus",
+        "meaning": "確かな"
+      }
+    ]
+  },
+  {
+    "lemma": "circēnsis",
+    "pos": "形容詞",
+    "meanings": [
+      "円形競技場の（見世物を）"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 24,
+        "latin": "Panem et circenses.",
+        "form": "circenses",
+        "meaning": "円形競技場の（見世物を）"
+      }
+    ]
+  },
+  {
+    "lemma": "cito",
+    "pos": "副詞",
+    "meanings": [
+      "より速く"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 91,
+        "latin": "Citius, altius, fortius.",
+        "form": "Citius",
+        "meaning": "より速く"
+      }
+    ]
+  },
+  {
+    "lemma": "coepī",
+    "pos": "欠如動詞",
+    "meanings": [
+      "始めた"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 67,
+        "latin": "Dimidium facti, qui coepit, habet.",
+        "form": "coepit",
+        "meaning": "始めた"
+      }
+    ]
+  },
+  {
+    "lemma": "cōgitō",
+    "pos": "動詞",
+    "meanings": [
+      "私は考える、思う",
+      "考えること"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 5,
+        "latin": "Cogito, ergo sum.",
+        "form": "Cogito",
+        "meaning": "私は考える、思う"
+      },
+      {
+        "sententiaId": 88,
+        "latin": "Vivere est cogitare.",
+        "form": "cogitare",
+        "meaning": "考えること"
+      }
+    ]
+  },
+  {
+    "lemma": "concordia",
+    "pos": "名詞・女性",
+    "meanings": [
+      "調和、団結"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 74,
+        "latin": "Ubi concordia, ibi victoria.",
+        "form": "concordia",
+        "meaning": "調和、団結"
+      }
+    ]
+  },
+  {
+    "lemma": "corōnō",
+    "pos": "動詞",
+    "meanings": [
+      "冠を授ける、飾る"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 69,
+        "latin": "Finis coronat opus.",
+        "form": "coronat",
+        "meaning": "冠を授ける、飾る"
+      }
+    ]
+  },
+  {
+    "lemma": "corpus",
+    "pos": "名詞・中性",
+    "meanings": [
+      "身体"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 11,
+        "latin": "Mens sana in corpore sano.",
+        "form": "corpore",
+        "meaning": "身体"
+      }
+    ]
+  },
+  {
+    "lemma": "crās",
+    "pos": "副詞",
+    "meanings": [
+      "明日"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 56,
+        "latin": "Hodie mihi, cras tibi.",
+        "form": "cras",
+        "meaning": "明日"
+      }
+    ]
+  },
+  {
+    "lemma": "crēscō",
+    "pos": "動詞",
+    "meanings": [
+      "成長せよ"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 94,
+        "latin": "Vivat, crescat, floreat!",
+        "form": "crescat",
+        "meaning": "成長せよ"
+      }
+    ]
+  },
+  {
+    "lemma": "cūra",
+    "pos": "名詞・女性",
+    "meanings": [
+      "配慮・入念な準備を"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 90,
+        "latin": "Amat victoria curam.",
+        "form": "curam",
+        "meaning": "配慮・入念な準備を"
+      }
+    ]
+  },
+  {
+    "lemma": "custōdiō",
+    "pos": "動詞",
+    "meanings": [
+      "見張るだろうか"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 50,
+        "latin": "Quis custodiet ipsos custodes?",
+        "form": "custodiet",
+        "meaning": "見張るだろうか"
+      }
+    ]
+  },
+  {
+    "lemma": "custōs",
+    "pos": "名詞・男性",
+    "meanings": [
+      "見張り番たちを"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 50,
+        "latin": "Quis custodiet ipsos custodes?",
+        "form": "custodes",
+        "meaning": "見張り番たちを"
+      }
+    ]
+  },
+  {
+    "lemma": "dē",
+    "pos": "前置詞（+奪格）",
+    "meanings": [
+      "〜について"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 77,
+        "latin": "De gustibus non est disputandum.",
+        "form": "De",
+        "meaning": "〜について"
+      }
+    ]
+  },
+  {
+    "lemma": "dēspērō",
+    "pos": "動詞",
+    "meanings": [
+      "絶望されるべき（est省略）"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 93,
+        "latin": "Nil desperandum.",
+        "form": "desperandum",
+        "meaning": "絶望されるべき（est省略）"
+      }
+    ]
+  },
+  {
+    "lemma": "dēstruō",
+    "pos": "動詞",
+    "meanings": [
+      "破壊する、滅ぼす"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 95,
+        "latin": "Quod me nutrit me destruit.",
+        "form": "destruit",
+        "meaning": "破壊する、滅ぼす"
+      }
+    ]
+  },
+  {
+    "lemma": "Deus",
+    "pos": "名詞・男性",
+    "meanings": [
+      "神の"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 28,
+        "latin": "Vox populi, vox Dei.",
+        "form": "Dei",
+        "meaning": "神の"
+      }
+    ]
+  },
+  {
+    "lemma": "deus",
+    "pos": "名詞・男性",
+    "meanings": [
+      "神が"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 66,
+        "latin": "Audentes deus ipse iuvat.",
+        "form": "deus",
+        "meaning": "神が"
+      }
+    ]
+  },
+  {
+    "lemma": "diēs",
+    "pos": "名詞・男性/女性",
+    "meanings": [
+      "日、今日を",
+      "日"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 1,
+        "latin": "Carpe diem.",
+        "form": "diem",
+        "meaning": "日、今日を"
+      },
+      {
+        "sententiaId": 38,
+        "latin": "Nulla dies sine linea.",
+        "form": "dies",
+        "meaning": "日"
+      }
+    ]
+  },
+  {
+    "lemma": "dīmidium",
+    "pos": "名詞・中性",
+    "meanings": [
+      "半分を"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 67,
+        "latin": "Dimidium facti, qui coepit, habet.",
+        "form": "Dimidium",
+        "meaning": "半分を"
+      }
+    ]
+  },
+  {
+    "lemma": "discō",
+    "pos": "動詞",
+    "meanings": [
+      "我々は学ぶ"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 32,
+        "latin": "Non scholae, sed vitae discimus.",
+        "form": "discimus",
+        "meaning": "我々は学ぶ"
+      },
+      {
+        "sententiaId": 33,
+        "latin": "Docendo discimus.",
+        "form": "discimus",
+        "meaning": "我々は学ぶ"
+      }
+    ]
+  },
+  {
+    "lemma": "disputō",
+    "pos": "動詞",
+    "meanings": [
+      "議論されるべきである"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 77,
+        "latin": "De gustibus non est disputandum.",
+        "form": "est disputandum",
+        "meaning": "議論されるべきである"
+      }
+    ]
+  },
+  {
+    "lemma": "dīvidō",
+    "pos": "動詞",
+    "meanings": [
+      "分割せよ"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 23,
+        "latin": "Divide et impera.",
+        "form": "Divide",
+        "meaning": "分割せよ"
+      }
+    ]
+  },
+  {
+    "lemma": "dō",
+    "pos": "動詞",
+    "meanings": [
+      "私は与える",
+      "あなたが与えるように"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 83,
+        "latin": "Do ut des.",
+        "form": "Do",
+        "meaning": "私は与える"
+      },
+      {
+        "sententiaId": 83,
+        "latin": "Do ut des.",
+        "form": "des",
+        "meaning": "あなたが与えるように"
+      }
+    ]
+  },
+  {
+    "lemma": "doceō",
+    "pos": "動詞",
+    "meanings": [
+      "教えることによって"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 33,
+        "latin": "Docendo discimus.",
+        "form": "Docendo",
+        "meaning": "教えることによって"
+      }
+    ]
+  },
+  {
+    "lemma": "dubitō",
+    "pos": "動詞",
+    "meanings": [
+      "疑うことによって"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 37,
+        "latin": "Dubitando ad veritatem pervenimus.",
+        "form": "Dubitando",
+        "meaning": "疑うことによって"
+      }
+    ]
+  },
+  {
+    "lemma": "dubium",
+    "pos": "名詞・中性",
+    "meanings": [
+      "疑い、不確実な場合"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 47,
+        "latin": "In dubio pro reo.",
+        "form": "dubio",
+        "meaning": "疑い、不確実な場合"
+      }
+    ]
+  },
+  {
+    "lemma": "dūcō",
+    "pos": "動詞",
+    "meanings": [
+      "導く"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 61,
+        "latin": "Ducunt volentem fata, nolentem trahunt.",
+        "form": "Ducunt",
+        "meaning": "導く"
+      }
+    ]
+  },
+  {
+    "lemma": "dum",
+    "pos": "接続詞",
+    "meanings": [
+      "〜する間、〜する限り"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 15,
+        "latin": "Dum spiro, spero.",
+        "form": "Dum",
+        "meaning": "〜する間、〜する限り"
+      }
+    ]
+  },
+  {
+    "lemma": "dūrus",
+    "pos": "形容詞",
+    "meanings": [
+      "厳しい、過酷な"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 27,
+        "latin": "Dura lex, sed lex.",
+        "form": "Dura",
+        "meaning": "厳しい、過酷な"
+      }
+    ]
+  },
+  {
+    "lemma": "edāx",
+    "pos": "形容詞",
+    "meanings": [
+      "貪り食らう"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 52,
+        "latin": "Tempus edax rerum.",
+        "form": "edax",
+        "meaning": "貪り食らう"
+      }
+    ]
+  },
+  {
+    "lemma": "ego",
+    "pos": "人称代名詞",
+    "meanings": [
+      "私が（対格主語）",
+      "私に（私の番）",
+      "私を"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 36,
+        "latin": "Scio me nihil scire.",
+        "form": "me",
+        "meaning": "私が（対格主語）"
+      },
+      {
+        "sententiaId": 56,
+        "latin": "Hodie mihi, cras tibi.",
+        "form": "mihi",
+        "meaning": "私に（私の番）"
+      },
+      {
+        "sententiaId": 95,
+        "latin": "Quod me nutrit me destruit.",
+        "form": "me",
+        "meaning": "私を"
+      }
+    ]
+  },
+  {
+    "lemma": "ēmptor",
+    "pos": "名詞・男性",
+    "meanings": [
+      "買い手は"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 81,
+        "latin": "Caveat emptor.",
+        "form": "emptor",
+        "meaning": "買い手は"
+      }
+    ]
+  },
+  {
+    "lemma": "ergō",
+    "pos": "副詞・接続詞",
+    "meanings": [
+      "ゆえに、それゆえ"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 5,
+        "latin": "Cogito, ergo sum.",
+        "form": "ergo",
+        "meaning": "ゆえに、それゆえ"
+      }
+    ]
+  },
+  {
+    "lemma": "errō",
+    "pos": "動詞",
+    "meanings": [
+      "迷うこと、過つこと"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 12,
+        "latin": "Errare humanum est.",
+        "form": "Errare",
+        "meaning": "迷うこと、過つこと"
+      }
+    ]
+  },
+  {
+    "lemma": "et",
+    "pos": "接続詞・副詞",
+    "meanings": [
+      "そして",
+      "〜もまた"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 21,
+        "latin": "Vanitas vanitatum, et omnia vanitas.",
+        "form": "et",
+        "meaning": "そして"
+      },
+      {
+        "sententiaId": 23,
+        "latin": "Divide et impera.",
+        "form": "et",
+        "meaning": "そして"
+      },
+      {
+        "sententiaId": 24,
+        "latin": "Panem et circenses.",
+        "form": "et",
+        "meaning": "そして"
+      },
+      {
+        "sententiaId": 29,
+        "latin": "Et tu, Brute?",
+        "form": "Et",
+        "meaning": "〜もまた"
+      },
+      {
+        "sententiaId": 46,
+        "latin": "Audiatur et altera pars.",
+        "form": "et",
+        "meaning": "〜もまた"
+      },
+      {
+        "sententiaId": 54,
+        "latin": "Tempora mutantur, nos et mutamur in illis.",
+        "form": "et",
+        "meaning": "〜もまた"
+      },
+      {
+        "sententiaId": 64,
+        "latin": "Perfer et obdura.",
+        "form": "et",
+        "meaning": "そして"
+      },
+      {
+        "sententiaId": 96,
+        "latin": "Odi et amo.",
+        "form": "et",
+        "meaning": "そして"
+      }
+    ]
+  },
+  {
+    "lemma": "ex (ē)",
+    "pos": "前置詞（+奪格）",
+    "meanings": [
+      "〜から",
+      "〜の中から"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 59,
+        "latin": "Ex nihilo nihil fit.",
+        "form": "Ex",
+        "meaning": "〜から"
+      },
+      {
+        "sententiaId": 92,
+        "latin": "E pluribus unum.",
+        "form": "E",
+        "meaning": "〜の中から"
+      }
+    ]
+  },
+  {
+    "lemma": "excūsō",
+    "pos": "動詞",
+    "meanings": [
+      "弁明する、免責する"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 48,
+        "latin": "Ignorantia iuris non excusat.",
+        "form": "excusat",
+        "meaning": "弁明する、免責する"
+      }
+    ]
+  },
+  {
+    "lemma": "faber",
+    "pos": "名詞・男性",
+    "meanings": [
+      "職人、鍛冶屋"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 41,
+        "latin": "Faber est suae quisque fortunae.",
+        "form": "Faber",
+        "meaning": "職人、鍛冶屋"
+      }
+    ]
+  },
+  {
+    "lemma": "faciō",
+    "pos": "動詞",
+    "meanings": [
+      "私は作り出すだろう",
+      "作る",
+      "作る、行う"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 42,
+        "latin": "Aut viam inveniam aut faciam.",
+        "form": "faciam",
+        "meaning": "私は作り出すだろう"
+      },
+      {
+        "sententiaId": 78,
+        "latin": "Barba non facit philosophum.",
+        "form": "facit",
+        "meaning": "作る"
+      },
+      {
+        "sententiaId": 89,
+        "latin": "Natura non facit saltus.",
+        "form": "facit",
+        "meaning": "作る、行う"
+      }
+    ]
+  },
+  {
+    "lemma": "factum",
+    "pos": "名詞・中性",
+    "meanings": [
+      "行為・仕事の"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 67,
+        "latin": "Dimidium facti, qui coepit, habet.",
+        "form": "facti",
+        "meaning": "行為・仕事の"
+      }
+    ]
+  },
+  {
+    "lemma": "fātum",
+    "pos": "名詞・中性",
+    "meanings": [
+      "運命の（運命への）",
+      "運命（の定め）は",
+      "運命は",
+      "運命を"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 9,
+        "latin": "Amor fati.",
+        "form": "fati",
+        "meaning": "運命の（運命への）"
+      },
+      {
+        "sententiaId": 60,
+        "latin": "Fata viam invenient.",
+        "form": "Fata",
+        "meaning": "運命（の定め）は"
+      },
+      {
+        "sententiaId": 61,
+        "latin": "Ducunt volentem fata, nolentem trahunt.",
+        "form": "fata",
+        "meaning": "運命は"
+      },
+      {
+        "sententiaId": 80,
+        "latin": "Habent sua fata libelli.",
+        "form": "fata",
+        "meaning": "運命を"
+      }
+    ]
+  },
+  {
+    "lemma": "festīnō",
+    "pos": "動詞",
+    "meanings": [
+      "急げ"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 14,
+        "latin": "Festina lente.",
+        "form": "Festina",
+        "meaning": "急げ"
+      }
+    ]
+  },
+  {
+    "lemma": "fīnis",
+    "pos": "名詞・男性",
+    "meanings": [
+      "終わり、結末が",
+      "結末・目的を"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 69,
+        "latin": "Finis coronat opus.",
+        "form": "Finis",
+        "meaning": "終わり、結末が"
+      },
+      {
+        "sententiaId": 70,
+        "latin": "Respice finem.",
+        "form": "finem",
+        "meaning": "結末・目的を"
+      }
+    ]
+  },
+  {
+    "lemma": "fīō",
+    "pos": "不規則動詞",
+    "meanings": [
+      "なされよ、実現せよ",
+      "生じる、作られる"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 49,
+        "latin": "Fiat iustitia, ruat caelum.",
+        "form": "Fiat",
+        "meaning": "なされよ、実現せよ"
+      },
+      {
+        "sententiaId": 59,
+        "latin": "Ex nihilo nihil fit.",
+        "form": "fit",
+        "meaning": "生じる、作られる"
+      }
+    ]
+  },
+  {
+    "lemma": "flōreō",
+    "pos": "動詞",
+    "meanings": [
+      "花開け、繁栄せよ"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 94,
+        "latin": "Vivat, crescat, floreat!",
+        "form": "floreat",
+        "meaning": "花開け、繁栄せよ"
+      }
+    ]
+  },
+  {
+    "lemma": "fortiter",
+    "pos": "副詞",
+    "meanings": [
+      "力強く、断固として",
+      "より強く"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 65,
+        "latin": "Fortiter in re, suaviter in modo.",
+        "form": "Fortiter",
+        "meaning": "力強く、断固として"
+      },
+      {
+        "sententiaId": 91,
+        "latin": "Citius, altius, fortius.",
+        "form": "fortius",
+        "meaning": "より強く"
+      }
+    ]
+  },
+  {
+    "lemma": "fortūna",
+    "pos": "名詞・女性",
+    "meanings": [
+      "運命、幸運の女神",
+      "運命の",
+      "運命、幸運の女神は"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 17,
+        "latin": "Audaces fortuna iuvat.",
+        "form": "fortuna",
+        "meaning": "運命、幸運の女神"
+      },
+      {
+        "sententiaId": 41,
+        "latin": "Faber est suae quisque fortunae.",
+        "form": "fortunae",
+        "meaning": "運命の"
+      },
+      {
+        "sententiaId": 62,
+        "latin": "Fortuna caeca est.",
+        "form": "Fortuna",
+        "meaning": "運命、幸運の女神は"
+      }
+    ]
+  },
+  {
+    "lemma": "fugiō",
+    "pos": "動詞",
+    "meanings": [
+      "逃げる、過ぎ去る"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 3,
+        "latin": "Tempus fugit.",
+        "form": "fugit",
+        "meaning": "逃げる、過ぎ去る"
+      }
+    ]
+  },
+  {
+    "lemma": "gaudeō",
+    "pos": "半形式受動態動詞",
+    "meanings": [
+      "喜ぶ"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 75,
+        "latin": "Similis simili gaudet.",
+        "form": "gaudet",
+        "meaning": "喜ぶ"
+      }
+    ]
+  },
+  {
+    "lemma": "glōria",
+    "pos": "名詞・女性",
+    "meanings": [
+      "栄光が"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 55,
+        "latin": "Sic transit gloria mundi.",
+        "form": "gloria",
+        "meaning": "栄光が"
+      }
+    ]
+  },
+  {
+    "lemma": "gustus",
+    "pos": "名詞・男性",
+    "meanings": [
+      "好み、趣味"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 77,
+        "latin": "De gustibus non est disputandum.",
+        "form": "gustibus",
+        "meaning": "好み、趣味"
+      }
+    ]
+  },
+  {
+    "lemma": "gutta",
+    "pos": "名詞・女性",
+    "meanings": [
+      "一滴のしずくが"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 31,
+        "latin": "Gutta cavat lapidem.",
+        "form": "Gutta",
+        "meaning": "一滴のしずくが"
+      }
+    ]
+  },
+  {
+    "lemma": "habeō",
+    "pos": "動詞",
+    "meanings": [
+      "持っている"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 67,
+        "latin": "Dimidium facti, qui coepit, habet.",
+        "form": "habet",
+        "meaning": "持っている"
+      },
+      {
+        "sententiaId": 80,
+        "latin": "Habent sua fata libelli.",
+        "form": "Habent",
+        "meaning": "持っている"
+      }
+    ]
+  },
+  {
+    "lemma": "hodiē",
+    "pos": "副詞",
+    "meanings": [
+      "今日"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 56,
+        "latin": "Hodie mihi, cras tibi.",
+        "form": "Hodie",
+        "meaning": "今日"
+      }
+    ]
+  },
+  {
+    "lemma": "homō",
+    "pos": "名詞・男性",
+    "meanings": [
+      "人間（は）",
+      "人間にとって"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 22,
+        "latin": "Homo homini lupus.",
+        "form": "Homo",
+        "meaning": "人間（は）"
+      },
+      {
+        "sententiaId": 22,
+        "latin": "Homo homini lupus.",
+        "form": "homini",
+        "meaning": "人間にとって"
+      }
+    ]
+  },
+  {
+    "lemma": "homō + sum",
+    "pos": "名詞主格＋動詞現在1単",
+    "meanings": [
+      "私は人間である"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 71,
+        "latin": "Homo sum, humani nihil a me alienum puto.",
+        "form": "Homo sum",
+        "meaning": "私は人間である"
+      }
+    ]
+  },
+  {
+    "lemma": "hūmānus",
+    "pos": "形容詞",
+    "meanings": [
+      "人間的な",
+      "人間的なものの（うち）"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 12,
+        "latin": "Errare humanum est.",
+        "form": "humanum",
+        "meaning": "人間的な"
+      },
+      {
+        "sententiaId": 71,
+        "latin": "Homo sum, humani nihil a me alienum puto.",
+        "form": "humani",
+        "meaning": "人間的なものの（うち）"
+      }
+    ]
+  },
+  {
+    "lemma": "iaciō",
+    "pos": "動詞",
+    "meanings": [
+      "投げられた"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 7,
+        "latin": "Alea iacta est.",
+        "form": "iacta est",
+        "meaning": "投げられた"
+      }
+    ]
+  },
+  {
+    "lemma": "ibi",
+    "pos": "指示副詞",
+    "meanings": [
+      "そこに"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 74,
+        "latin": "Ubi concordia, ibi victoria.",
+        "form": "ibi",
+        "meaning": "そこに"
+      },
+      {
+        "sententiaId": 84,
+        "latin": "Ubi societas, ibi ius.",
+        "form": "ibi",
+        "meaning": "そこに"
+      }
+    ]
+  },
+  {
+    "lemma": "ignōrantia",
+    "pos": "名詞・女性",
+    "meanings": [
+      "無知、知らないこと"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 48,
+        "latin": "Ignorantia iuris non excusat.",
+        "form": "Ignorantia",
+        "meaning": "無知、知らないこと"
+      }
+    ]
+  },
+  {
+    "lemma": "imperō",
+    "pos": "動詞",
+    "meanings": [
+      "支配せよ、命じよ"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 23,
+        "latin": "Divide et impera.",
+        "form": "impera",
+        "meaning": "支配せよ、命じよ"
+      }
+    ]
+  },
+  {
+    "lemma": "in",
+    "pos": "前置詞（+奪格）",
+    "meanings": [
+      "〜の中に",
+      "〜においては",
+      "〜において"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 11,
+        "latin": "Mens sana in corpore sano.",
+        "form": "in",
+        "meaning": "〜の中に"
+      },
+      {
+        "sententiaId": 20,
+        "latin": "In vino veritas.",
+        "form": "In",
+        "meaning": "〜の中に"
+      },
+      {
+        "sententiaId": 47,
+        "latin": "In dubio pro reo.",
+        "form": "In",
+        "meaning": "〜においては"
+      },
+      {
+        "sententiaId": 65,
+        "latin": "Fortiter in re, suaviter in modo.",
+        "form": "in",
+        "meaning": "〜において"
+      },
+      {
+        "sententiaId": 97,
+        "latin": "In medio stat virtus.",
+        "form": "In",
+        "meaning": "〜の中に"
+      }
+    ]
+  },
+  {
+    "lemma": "in + ille",
+    "pos": "前置詞＋指示代名詞・中性奪格複数",
+    "meanings": [
+      "それら（時代）の中で"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 54,
+        "latin": "Tempora mutantur, nos et mutamur in illis.",
+        "form": "in illis",
+        "meaning": "それら（時代）の中で"
+      }
+    ]
+  },
+  {
+    "lemma": "in + rēs + incertus",
+    "pos": "前置詞＋女性奪格単数",
+    "meanings": [
+      "不確かな事態（逆境）において"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 72,
+        "latin": "Amicus certus in re incerta cernitur.",
+        "form": "in re incerta",
+        "meaning": "不確かな事態（逆境）において"
+      }
+    ]
+  },
+  {
+    "lemma": "iniūria",
+    "pos": "名詞・女性",
+    "meanings": [
+      "不正、不法"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 85,
+        "latin": "Summum ius, summa iniuria.",
+        "form": "iniuria",
+        "meaning": "不正、不法"
+      }
+    ]
+  },
+  {
+    "lemma": "intereō",
+    "pos": "不規則動詞",
+    "meanings": [
+      "滅びる、消え去る"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 57,
+        "latin": "Omnia mutantur, nihil interit.",
+        "form": "interit",
+        "meaning": "滅びる、消え去る"
+      }
+    ]
+  },
+  {
+    "lemma": "inveniō",
+    "pos": "動詞",
+    "meanings": [
+      "私は見つけ出すだろう",
+      "見出すだろう"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 42,
+        "latin": "Aut viam inveniam aut faciam.",
+        "form": "inveniam",
+        "meaning": "私は見つけ出すだろう"
+      },
+      {
+        "sententiaId": 60,
+        "latin": "Fata viam invenient.",
+        "form": "invenient",
+        "meaning": "見出すだろう"
+      }
+    ]
+  },
+  {
+    "lemma": "ipse",
+    "pos": "強意代名詞",
+    "meanings": [
+      "〜自身を",
+      "自ら"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 35,
+        "latin": "Nosce te ipsum.",
+        "form": "ipsum",
+        "meaning": "〜自身を"
+      },
+      {
+        "sententiaId": 50,
+        "latin": "Quis custodiet ipsos custodes?",
+        "form": "ipsos",
+        "meaning": "〜自身を"
+      },
+      {
+        "sententiaId": 66,
+        "latin": "Audentes deus ipse iuvat.",
+        "form": "ipse",
+        "meaning": "自ら"
+      }
+    ]
+  },
+  {
+    "lemma": "iūs",
+    "pos": "名詞・中性",
+    "meanings": [
+      "法の",
+      "法、正義",
+      "法"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 48,
+        "latin": "Ignorantia iuris non excusat.",
+        "form": "iuris",
+        "meaning": "法の"
+      },
+      {
+        "sententiaId": 84,
+        "latin": "Ubi societas, ibi ius.",
+        "form": "ius",
+        "meaning": "法、正義"
+      },
+      {
+        "sententiaId": 85,
+        "latin": "Summum ius, summa iniuria.",
+        "form": "ius",
+        "meaning": "法"
+      }
+    ]
+  },
+  {
+    "lemma": "iūstitia",
+    "pos": "名詞・女性",
+    "meanings": [
+      "正義が"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 49,
+        "latin": "Fiat iustitia, ruat caelum.",
+        "form": "iustitia",
+        "meaning": "正義が"
+      }
+    ]
+  },
+  {
+    "lemma": "iuvō",
+    "pos": "動詞",
+    "meanings": [
+      "助ける、味方する",
+      "助ける"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 17,
+        "latin": "Audaces fortuna iuvat.",
+        "form": "iuvat",
+        "meaning": "助ける、味方する"
+      },
+      {
+        "sententiaId": 66,
+        "latin": "Audentes deus ipse iuvat.",
+        "form": "iuvat",
+        "meaning": "助ける"
+      }
+    ]
+  },
+  {
+    "lemma": "labor",
+    "pos": "名詞・男性",
+    "meanings": [
+      "労苦、勤勉"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 39,
+        "latin": "Labor omnia vincit.",
+        "form": "Labor",
+        "meaning": "労苦、勤勉"
+      }
+    ]
+  },
+  {
+    "lemma": "lapis",
+    "pos": "名詞・男性",
+    "meanings": [
+      "石を"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 31,
+        "latin": "Gutta cavat lapidem.",
+        "form": "lapidem",
+        "meaning": "石を"
+      }
+    ]
+  },
+  {
+    "lemma": "lavō",
+    "pos": "動詞",
+    "meanings": [
+      "洗う"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 76,
+        "latin": "Manus manum lavat.",
+        "form": "lavat",
+        "meaning": "洗う"
+      }
+    ]
+  },
+  {
+    "lemma": "lentē",
+    "pos": "副詞",
+    "meanings": [
+      "ゆっくりと、慎重に"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 14,
+        "latin": "Festina lente.",
+        "form": "lente",
+        "meaning": "ゆっくりと、慎重に"
+      }
+    ]
+  },
+  {
+    "lemma": "lēx",
+    "pos": "名詞・女性",
+    "meanings": [
+      "法、法律",
+      "法"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 27,
+        "latin": "Dura lex, sed lex.",
+        "form": "lex",
+        "meaning": "法、法律"
+      },
+      {
+        "sententiaId": 45,
+        "latin": "Salus populi suprema lex esto.",
+        "form": "lex",
+        "meaning": "法"
+      }
+    ]
+  },
+  {
+    "lemma": "libellus",
+    "pos": "名詞・男性",
+    "meanings": [
+      "小冊子・書物は"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 80,
+        "latin": "Habent sua fata libelli.",
+        "form": "libelli",
+        "meaning": "小冊子・書物は"
+      }
+    ]
+  },
+  {
+    "lemma": "līberō",
+    "pos": "動詞",
+    "meanings": [
+      "解放するだろう"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 19,
+        "latin": "Veritas vos liberabit.",
+        "form": "liberabit",
+        "meaning": "解放するだろう"
+      }
+    ]
+  },
+  {
+    "lemma": "līnea",
+    "pos": "名詞・女性",
+    "meanings": [
+      "線"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 38,
+        "latin": "Nulla dies sine linea.",
+        "form": "linea",
+        "meaning": "線"
+      }
+    ]
+  },
+  {
+    "lemma": "longus",
+    "pos": "形容詞",
+    "meanings": [
+      "長い"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 4,
+        "latin": "Ars longa, vita brevis.",
+        "form": "longa",
+        "meaning": "長い"
+      }
+    ]
+  },
+  {
+    "lemma": "lupus",
+    "pos": "名詞・男性",
+    "meanings": [
+      "狼（である）"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 22,
+        "latin": "Homo homini lupus.",
+        "form": "lupus",
+        "meaning": "狼（である）"
+      }
+    ]
+  },
+  {
+    "lemma": "maior (magnus の比較級)",
+    "pos": "形容詞比較級",
+    "meanings": [
+      "より大きなもの（高み）"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 100,
+        "latin": "Ad maiora.",
+        "form": "maiora",
+        "meaning": "より大きなもの（高み）"
+      }
+    ]
+  },
+  {
+    "lemma": "maneō",
+    "pos": "動詞",
+    "meanings": [
+      "留まる、残る"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 79,
+        "latin": "Verba volant, scripta manent.",
+        "form": "manent",
+        "meaning": "留まる、残る"
+      }
+    ]
+  },
+  {
+    "lemma": "manus",
+    "pos": "名詞・女性",
+    "meanings": [
+      "手が",
+      "手を"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 76,
+        "latin": "Manus manum lavat.",
+        "form": "Manus",
+        "meaning": "手が"
+      },
+      {
+        "sententiaId": 76,
+        "latin": "Manus manum lavat.",
+        "form": "manum",
+        "meaning": "手を"
+      }
+    ]
+  },
+  {
+    "lemma": "māter",
+    "pos": "名詞・女性",
+    "meanings": [
+      "母"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 34,
+        "latin": "Repetitio est mater studiorum.",
+        "form": "mater",
+        "meaning": "母"
+      }
+    ]
+  },
+  {
+    "lemma": "mediocritās",
+    "pos": "名詞・女性",
+    "meanings": [
+      "中庸、ほどよさ"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 18,
+        "latin": "Aurea mediocritas.",
+        "form": "mediocritas",
+        "meaning": "中庸、ほどよさ"
+      }
+    ]
+  },
+  {
+    "lemma": "medium",
+    "pos": "名詞・中性",
+    "meanings": [
+      "中央、中庸"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 97,
+        "latin": "In medio stat virtus.",
+        "form": "medio",
+        "meaning": "中央、中庸"
+      }
+    ]
+  },
+  {
+    "lemma": "meminī",
+    "pos": "欠如動詞",
+    "meanings": [
+      "覚えておけ、思え",
+      "忘れるな、覚えておけ",
+      "覚えておけ、忘れるな"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 2,
+        "latin": "Memento mori.",
+        "form": "Memento",
+        "meaning": "覚えておけ、思え"
+      },
+      {
+        "sententiaId": 87,
+        "latin": "Aequam memento rebus in arduis servare mentem.",
+        "form": "memento",
+        "meaning": "忘れるな、覚えておけ"
+      },
+      {
+        "sententiaId": 99,
+        "latin": "Memento vivere.",
+        "form": "Memento",
+        "meaning": "覚えておけ、忘れるな"
+      }
+    ]
+  },
+  {
+    "lemma": "mēns",
+    "pos": "名詞・女性",
+    "meanings": [
+      "精神、心",
+      "心を"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 11,
+        "latin": "Mens sana in corpore sano.",
+        "form": "Mens",
+        "meaning": "精神、心"
+      },
+      {
+        "sententiaId": 87,
+        "latin": "Aequam memento rebus in arduis servare mentem.",
+        "form": "mentem",
+        "meaning": "心を"
+      }
+    ]
+  },
+  {
+    "lemma": "modus",
+    "pos": "名詞・男性",
+    "meanings": [
+      "方法、態度"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 65,
+        "latin": "Fortiter in re, suaviter in modo.",
+        "form": "modo",
+        "meaning": "方法、態度"
+      }
+    ]
+  },
+  {
+    "lemma": "morior",
+    "pos": "形式受動態動詞",
+    "meanings": [
+      "死ぬこと"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 2,
+        "latin": "Memento mori.",
+        "form": "mori",
+        "meaning": "死ぬこと"
+      }
+    ]
+  },
+  {
+    "lemma": "mōs",
+    "pos": "名詞・男性",
+    "meanings": [
+      "風紀・道徳よ"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 86,
+        "latin": "O tempora, o mores!",
+        "form": "mores",
+        "meaning": "風紀・道徳よ"
+      }
+    ]
+  },
+  {
+    "lemma": "mundus",
+    "pos": "名詞・男性",
+    "meanings": [
+      "この世の"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 55,
+        "latin": "Sic transit gloria mundi.",
+        "form": "mundi",
+        "meaning": "この世の"
+      }
+    ]
+  },
+  {
+    "lemma": "mūtō",
+    "pos": "動詞",
+    "meanings": [
+      "変わる",
+      "変えられる、変わる",
+      "変化する"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 54,
+        "latin": "Tempora mutantur, nos et mutamur in illis.",
+        "form": "mutantur",
+        "meaning": "変わる"
+      },
+      {
+        "sententiaId": 54,
+        "latin": "Tempora mutantur, nos et mutamur in illis.",
+        "form": "mutamur",
+        "meaning": "変えられる、変わる"
+      },
+      {
+        "sententiaId": 57,
+        "latin": "Omnia mutantur, nihil interit.",
+        "form": "mutantur",
+        "meaning": "変化する"
+      }
+    ]
+  },
+  {
+    "lemma": "nātūra",
+    "pos": "名詞・女性",
+    "meanings": [
+      "自然は"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 89,
+        "latin": "Natura non facit saltus.",
+        "form": "Natura",
+        "meaning": "自然は"
+      }
+    ]
+  },
+  {
+    "lemma": "nihil",
+    "pos": "不変化名詞・中性",
+    "meanings": [
+      "何もないことを",
+      "何ひとつ〜ない",
+      "何も〜ない"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 36,
+        "latin": "Scio me nihil scire.",
+        "form": "nihil",
+        "meaning": "何もないことを"
+      },
+      {
+        "sententiaId": 57,
+        "latin": "Omnia mutantur, nihil interit.",
+        "form": "nihil",
+        "meaning": "何ひとつ〜ない"
+      },
+      {
+        "sententiaId": 58,
+        "latin": "Nihil novi sub sole.",
+        "form": "Nihil",
+        "meaning": "何も〜ない"
+      },
+      {
+        "sententiaId": 59,
+        "latin": "Ex nihilo nihil fit.",
+        "form": "nihil",
+        "meaning": "何も〜ない"
+      },
+      {
+        "sententiaId": 71,
+        "latin": "Homo sum, humani nihil a me alienum puto.",
+        "form": "nihil",
+        "meaning": "何も〜ない"
+      }
+    ]
+  },
+  {
+    "lemma": "nihil (nīl)",
+    "pos": "不変化名詞・副詞的対格",
+    "meanings": [
+      "決して〜ない"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 93,
+        "latin": "Nil desperandum.",
+        "form": "Nil",
+        "meaning": "決して〜ない"
+      }
+    ]
+  },
+  {
+    "lemma": "nihilum",
+    "pos": "名詞・中性",
+    "meanings": [
+      "無"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 59,
+        "latin": "Ex nihilo nihil fit.",
+        "form": "nihilo",
+        "meaning": "無"
+      }
+    ]
+  },
+  {
+    "lemma": "nōlō",
+    "pos": "不規則動詞",
+    "meanings": [
+      "望まぬ者（逆らう者）を"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 61,
+        "latin": "Ducunt volentem fata, nolentem trahunt.",
+        "form": "nolentem",
+        "meaning": "望まぬ者（逆らう者）を"
+      }
+    ]
+  },
+  {
+    "lemma": "nōn",
+    "pos": "副詞",
+    "meanings": [
+      "〜ではなく",
+      "〜ない",
+      "〜しないこと"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 32,
+        "latin": "Non scholae, sed vitae discimus.",
+        "form": "Non",
+        "meaning": "〜ではなく"
+      },
+      {
+        "sententiaId": 40,
+        "latin": "Acta, non verba.",
+        "form": "non",
+        "meaning": "〜ではなく"
+      },
+      {
+        "sententiaId": 48,
+        "latin": "Ignorantia iuris non excusat.",
+        "form": "non",
+        "meaning": "〜ない"
+      },
+      {
+        "sententiaId": 68,
+        "latin": "Non progredi est regredi.",
+        "form": "Non",
+        "meaning": "〜しないこと"
+      },
+      {
+        "sententiaId": 77,
+        "latin": "De gustibus non est disputandum.",
+        "form": "non",
+        "meaning": "〜ない"
+      },
+      {
+        "sententiaId": 78,
+        "latin": "Barba non facit philosophum.",
+        "form": "non",
+        "meaning": "〜ない"
+      },
+      {
+        "sententiaId": 82,
+        "latin": "Pecunia non olet.",
+        "form": "non",
+        "meaning": "〜ない"
+      },
+      {
+        "sententiaId": 89,
+        "latin": "Natura non facit saltus.",
+        "form": "non",
+        "meaning": "〜ない"
+      }
+    ]
+  },
+  {
+    "lemma": "nōs",
+    "pos": "人称代名詞",
+    "meanings": [
+      "我々は"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 54,
+        "latin": "Tempora mutantur, nos et mutamur in illis.",
+        "form": "nos",
+        "meaning": "我々は"
+      }
+    ]
+  },
+  {
+    "lemma": "nōscō",
+    "pos": "動詞",
+    "meanings": [
+      "知れ、認識せよ"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 35,
+        "latin": "Nosce te ipsum.",
+        "form": "Nosce",
+        "meaning": "知れ、認識せよ"
+      }
+    ]
+  },
+  {
+    "lemma": "novus",
+    "pos": "形容詞",
+    "meanings": [
+      "新しいものの（うち）"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 58,
+        "latin": "Nihil novi sub sole.",
+        "form": "novi",
+        "meaning": "新しいものの（うち）"
+      }
+    ]
+  },
+  {
+    "lemma": "nūbilum",
+    "pos": "名詞・中性",
+    "meanings": [
+      "暗雲、曇天"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 63,
+        "latin": "Post nubila Phoebus.",
+        "form": "nubila",
+        "meaning": "暗雲、曇天"
+      }
+    ]
+  },
+  {
+    "lemma": "nūllus",
+    "pos": "形容詞",
+    "meanings": [
+      "少しも〜ない"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 38,
+        "latin": "Nulla dies sine linea.",
+        "form": "Nulla",
+        "meaning": "少しも〜ない"
+      }
+    ]
+  },
+  {
+    "lemma": "nūtriō",
+    "pos": "動詞",
+    "meanings": [
+      "養う、育てる"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 95,
+        "latin": "Quod me nutrit me destruit.",
+        "form": "nutrit",
+        "meaning": "養う、育てる"
+      }
+    ]
+  },
+  {
+    "lemma": "ō",
+    "pos": "間投詞",
+    "meanings": [
+      "ああ"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 86,
+        "latin": "O tempora, o mores!",
+        "form": "O",
+        "meaning": "ああ"
+      }
+    ]
+  },
+  {
+    "lemma": "obdūrō",
+    "pos": "動詞",
+    "meanings": [
+      "心を固く持て、耐え忍べ"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 64,
+        "latin": "Perfer et obdura.",
+        "form": "obdura",
+        "meaning": "心を固く持て、耐え忍べ"
+      }
+    ]
+  },
+  {
+    "lemma": "occāsiō",
+    "pos": "名詞・女性",
+    "meanings": [
+      "好機は"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 51,
+        "latin": "Vita brevis, occasio praeceps.",
+        "form": "occasio",
+        "meaning": "好機は"
+      }
+    ]
+  },
+  {
+    "lemma": "ōdī",
+    "pos": "欠如動詞",
+    "meanings": [
+      "私は憎んでいる"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 96,
+        "latin": "Odi et amo.",
+        "form": "Odi",
+        "meaning": "私は憎んでいる"
+      }
+    ]
+  },
+  {
+    "lemma": "oleō",
+    "pos": "動詞",
+    "meanings": [
+      "臭う、匂いを発する"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 82,
+        "latin": "Pecunia non olet.",
+        "form": "olet",
+        "meaning": "臭う、匂いを発する"
+      }
+    ]
+  },
+  {
+    "lemma": "omnis",
+    "pos": "形容詞",
+    "meanings": [
+      "すべてのもの",
+      "すべてのことを",
+      "すべてのものは",
+      "すべてのものを"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 10,
+        "latin": "Amor vincit omnia.",
+        "form": "omnia",
+        "meaning": "すべてのもの"
+      },
+      {
+        "sententiaId": 21,
+        "latin": "Vanitas vanitatum, et omnia vanitas.",
+        "form": "omnia",
+        "meaning": "すべてのもの"
+      },
+      {
+        "sententiaId": 39,
+        "latin": "Labor omnia vincit.",
+        "form": "omnia",
+        "meaning": "すべてのものを"
+      },
+      {
+        "sententiaId": 53,
+        "latin": "Tempus omnia revelat.",
+        "form": "omnia",
+        "meaning": "すべてのことを"
+      },
+      {
+        "sententiaId": 57,
+        "latin": "Omnia mutantur, nihil interit.",
+        "form": "Omnia",
+        "meaning": "すべてのものは"
+      }
+    ]
+  },
+  {
+    "lemma": "opus",
+    "pos": "名詞・中性",
+    "meanings": [
+      "仕事・作品を"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 69,
+        "latin": "Finis coronat opus.",
+        "form": "opus",
+        "meaning": "仕事・作品を"
+      }
+    ]
+  },
+  {
+    "lemma": "pactum",
+    "pos": "名詞・中性",
+    "meanings": [
+      "合意、契約は"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 26,
+        "latin": "Pacta sunt servanda.",
+        "form": "Pacta",
+        "meaning": "合意、契約は"
+      }
+    ]
+  },
+  {
+    "lemma": "pānis",
+    "pos": "名詞・男性",
+    "meanings": [
+      "パンを"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 24,
+        "latin": "Panem et circenses.",
+        "form": "Panem",
+        "meaning": "パンを"
+      }
+    ]
+  },
+  {
+    "lemma": "parō",
+    "pos": "動詞",
+    "meanings": [
+      "準備せよ"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 43,
+        "latin": "Si vis pacem, para bellum.",
+        "form": "para",
+        "meaning": "準備せよ"
+      }
+    ]
+  },
+  {
+    "lemma": "pars",
+    "pos": "名詞・女性",
+    "meanings": [
+      "側、当事者"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 46,
+        "latin": "Audiatur et altera pars.",
+        "form": "pars",
+        "meaning": "側、当事者"
+      }
+    ]
+  },
+  {
+    "lemma": "pāx",
+    "pos": "名詞・女性",
+    "meanings": [
+      "平和を"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 43,
+        "latin": "Si vis pacem, para bellum.",
+        "form": "pacem",
+        "meaning": "平和を"
+      }
+    ]
+  },
+  {
+    "lemma": "pecūnia",
+    "pos": "名詞・女性",
+    "meanings": [
+      "金銭は"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 82,
+        "latin": "Pecunia non olet.",
+        "form": "Pecunia",
+        "meaning": "金銭は"
+      }
+    ]
+  },
+  {
+    "lemma": "per",
+    "pos": "前置詞（+対格）",
+    "meanings": [
+      "〜を通って、〜を経て"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 8,
+        "latin": "Per aspera ad astra.",
+        "form": "Per",
+        "meaning": "〜を通って、〜を経て"
+      }
+    ]
+  },
+  {
+    "lemma": "perferō",
+    "pos": "不規則動詞",
+    "meanings": [
+      "耐え抜け"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 64,
+        "latin": "Perfer et obdura.",
+        "form": "Perfer",
+        "meaning": "耐え抜け"
+      }
+    ]
+  },
+  {
+    "lemma": "perveniō",
+    "pos": "動詞",
+    "meanings": [
+      "我々は到達する"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 37,
+        "latin": "Dubitando ad veritatem pervenimus.",
+        "form": "pervenimus",
+        "meaning": "我々は到達する"
+      }
+    ]
+  },
+  {
+    "lemma": "philosophus",
+    "pos": "名詞・男性",
+    "meanings": [
+      "哲学者を"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 78,
+        "latin": "Barba non facit philosophum.",
+        "form": "philosophum",
+        "meaning": "哲学者を"
+      }
+    ]
+  },
+  {
+    "lemma": "Phoebus",
+    "pos": "固有名詞・男性",
+    "meanings": [
+      "ポエブス（太陽神・太陽）"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 63,
+        "latin": "Post nubila Phoebus.",
+        "form": "Phoebus",
+        "meaning": "ポエブス（太陽神・太陽）"
+      }
+    ]
+  },
+  {
+    "lemma": "plūs",
+    "pos": "形容詞比較級",
+    "meanings": [
+      "多くのもの"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 92,
+        "latin": "E pluribus unum.",
+        "form": "pluribus",
+        "meaning": "多くのもの"
+      }
+    ]
+  },
+  {
+    "lemma": "populus",
+    "pos": "名詞・男性",
+    "meanings": [
+      "民衆の"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 28,
+        "latin": "Vox populi, vox Dei.",
+        "form": "populi",
+        "meaning": "民衆の"
+      },
+      {
+        "sententiaId": 45,
+        "latin": "Salus populi suprema lex esto.",
+        "form": "populi",
+        "meaning": "民衆の"
+      }
+    ]
+  },
+  {
+    "lemma": "post",
+    "pos": "前置詞（+対格）",
+    "meanings": [
+      "〜の後に"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 63,
+        "latin": "Post nubila Phoebus.",
+        "form": "Post",
+        "meaning": "〜の後に"
+      }
+    ]
+  },
+  {
+    "lemma": "potentia",
+    "pos": "名詞・女性",
+    "meanings": [
+      "力、能力"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 13,
+        "latin": "Scientia potentia est.",
+        "form": "potentia",
+        "meaning": "力、能力"
+      }
+    ]
+  },
+  {
+    "lemma": "prō",
+    "pos": "前置詞（+奪格）",
+    "meanings": [
+      "〜に有利に、〜のために"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 47,
+        "latin": "In dubio pro reo.",
+        "form": "pro",
+        "meaning": "〜に有利に、〜のために"
+      }
+    ]
+  },
+  {
+    "lemma": "praeceps",
+    "pos": "形容詞",
+    "meanings": [
+      "急転する、つかの間の"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 51,
+        "latin": "Vita brevis, occasio praeceps.",
+        "form": "praeceps",
+        "meaning": "急転する、つかの間の"
+      }
+    ]
+  },
+  {
+    "lemma": "prōgredior",
+    "pos": "形式受動態動詞",
+    "meanings": [
+      "前進すること"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 68,
+        "latin": "Non progredi est regredi.",
+        "form": "progredi",
+        "meaning": "前進すること"
+      }
+    ]
+  },
+  {
+    "lemma": "putō",
+    "pos": "動詞",
+    "meanings": [
+      "私は考える、みなす"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 71,
+        "latin": "Homo sum, humani nihil a me alienum puto.",
+        "form": "puto",
+        "meaning": "私は考える、みなす"
+      }
+    ]
+  },
+  {
+    "lemma": "quī",
+    "pos": "関係代名詞",
+    "meanings": [
+      "〜する者（先行詞省略）",
+      "〜するものは（先行詞省略）"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 67,
+        "latin": "Dimidium facti, qui coepit, habet.",
+        "form": "qui",
+        "meaning": "〜する者（先行詞省略）"
+      },
+      {
+        "sententiaId": 95,
+        "latin": "Quod me nutrit me destruit.",
+        "form": "Quod",
+        "meaning": "〜するものは（先行詞省略）"
+      }
+    ]
+  },
+  {
+    "lemma": "quis",
+    "pos": "疑問代名詞",
+    "meanings": [
+      "誰にとって",
+      "誰が"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 25,
+        "latin": "Cui bono?",
+        "form": "Cui",
+        "meaning": "誰にとって"
+      },
+      {
+        "sententiaId": 50,
+        "latin": "Quis custodiet ipsos custodes?",
+        "form": "Quis",
+        "meaning": "誰が"
+      }
+    ]
+  },
+  {
+    "lemma": "quisque",
+    "pos": "不定代名詞",
+    "meanings": [
+      "各人が、誰もが"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 41,
+        "latin": "Faber est suae quisque fortunae.",
+        "form": "quisque",
+        "meaning": "各人が、誰もが"
+      }
+    ]
+  },
+  {
+    "lemma": "quō",
+    "pos": "疑問副詞",
+    "meanings": [
+      "どこへ（方向）"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 30,
+        "latin": "Quo vadis?",
+        "form": "Quo",
+        "meaning": "どこへ（方向）"
+      }
+    ]
+  },
+  {
+    "lemma": "regredior",
+    "pos": "形式受動態動詞",
+    "meanings": [
+      "後退すること"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 68,
+        "latin": "Non progredi est regredi.",
+        "form": "regredi",
+        "meaning": "後退すること"
+      }
+    ]
+  },
+  {
+    "lemma": "repetītiō",
+    "pos": "名詞・女性",
+    "meanings": [
+      "反復、繰り返し"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 34,
+        "latin": "Repetitio est mater studiorum.",
+        "form": "Repetitio",
+        "meaning": "反復、繰り返し"
+      }
+    ]
+  },
+  {
+    "lemma": "rēs",
+    "pos": "名詞・女性",
+    "meanings": [
+      "万物を（の）",
+      "事柄、実行"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 52,
+        "latin": "Tempus edax rerum.",
+        "form": "rerum",
+        "meaning": "万物を（の）"
+      },
+      {
+        "sententiaId": 65,
+        "latin": "Fortiter in re, suaviter in modo.",
+        "form": "re",
+        "meaning": "事柄、実行"
+      }
+    ]
+  },
+  {
+    "lemma": "rēs + in + arduus",
+    "pos": "女性奪格複数＋前置詞",
+    "meanings": [
+      "困難な状況において"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 87,
+        "latin": "Aequam memento rebus in arduis servare mentem.",
+        "form": "rebus in arduis",
+        "meaning": "困難な状況において"
+      }
+    ]
+  },
+  {
+    "lemma": "respiciō",
+    "pos": "動詞",
+    "meanings": [
+      "振り返って見よ、考慮せよ"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 70,
+        "latin": "Respice finem.",
+        "form": "Respice",
+        "meaning": "振り返って見よ、考慮せよ"
+      }
+    ]
+  },
+  {
+    "lemma": "reus",
+    "pos": "名詞・男性",
+    "meanings": [
+      "被告人"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 47,
+        "latin": "In dubio pro reo.",
+        "form": "reo",
+        "meaning": "被告人"
+      }
+    ]
+  },
+  {
+    "lemma": "revēlō",
+    "pos": "動詞",
+    "meanings": [
+      "覆いを取り払う、明らかにする"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 53,
+        "latin": "Tempus omnia revelat.",
+        "form": "revelat",
+        "meaning": "覆いを取り払う、明らかにする"
+      }
+    ]
+  },
+  {
+    "lemma": "ruō",
+    "pos": "動詞",
+    "meanings": [
+      "崩れ落ちようとも"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 49,
+        "latin": "Fiat iustitia, ruat caelum.",
+        "form": "ruat",
+        "meaning": "崩れ落ちようとも"
+      }
+    ]
+  },
+  {
+    "lemma": "saltus",
+    "pos": "名詞・男性",
+    "meanings": [
+      "跳躍・飛躍を"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 89,
+        "latin": "Natura non facit saltus.",
+        "form": "saltus",
+        "meaning": "跳躍・飛躍を"
+      }
+    ]
+  },
+  {
+    "lemma": "salūs",
+    "pos": "名詞・女性",
+    "meanings": [
+      "安全、福祉"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 45,
+        "latin": "Salus populi suprema lex esto.",
+        "form": "Salus",
+        "meaning": "安全、福祉"
+      }
+    ]
+  },
+  {
+    "lemma": "sānus",
+    "pos": "形容詞",
+    "meanings": [
+      "健全な"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 11,
+        "latin": "Mens sana in corpore sano.",
+        "form": "sana",
+        "meaning": "健全な"
+      },
+      {
+        "sententiaId": 11,
+        "latin": "Mens sana in corpore sano.",
+        "form": "sano",
+        "meaning": "健全な"
+      }
+    ]
+  },
+  {
+    "lemma": "sapiō",
+    "pos": "動詞",
+    "meanings": [
+      "賢明であること、識別すること"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 16,
+        "latin": "Sapere aude.",
+        "form": "Sapere",
+        "meaning": "賢明であること、識別すること"
+      }
+    ]
+  },
+  {
+    "lemma": "schola",
+    "pos": "名詞・女性",
+    "meanings": [
+      "学校のために"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 32,
+        "latin": "Non scholae, sed vitae discimus.",
+        "form": "scholae",
+        "meaning": "学校のために"
+      }
+    ]
+  },
+  {
+    "lemma": "scientia",
+    "pos": "名詞・女性",
+    "meanings": [
+      "知識、学知"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 13,
+        "latin": "Scientia potentia est.",
+        "form": "Scientia",
+        "meaning": "知識、学知"
+      }
+    ]
+  },
+  {
+    "lemma": "sciō",
+    "pos": "動詞",
+    "meanings": [
+      "私は知っている",
+      "知っていること"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 36,
+        "latin": "Scio me nihil scire.",
+        "form": "Scio",
+        "meaning": "私は知っている"
+      },
+      {
+        "sententiaId": 36,
+        "latin": "Scio me nihil scire.",
+        "form": "scire",
+        "meaning": "知っていること"
+      }
+    ]
+  },
+  {
+    "lemma": "scrīptum",
+    "pos": "名詞・中性",
+    "meanings": [
+      "書かれたものは"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 79,
+        "latin": "Verba volant, scripta manent.",
+        "form": "scripta",
+        "meaning": "書かれたものは"
+      }
+    ]
+  },
+  {
+    "lemma": "sed",
+    "pos": "接続詞",
+    "meanings": [
+      "しかし",
+      "むしろ、〜ではなく"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 27,
+        "latin": "Dura lex, sed lex.",
+        "form": "sed",
+        "meaning": "しかし"
+      },
+      {
+        "sententiaId": 32,
+        "latin": "Non scholae, sed vitae discimus.",
+        "form": "sed",
+        "meaning": "むしろ、〜ではなく"
+      }
+    ]
+  },
+  {
+    "lemma": "servō",
+    "pos": "動詞",
+    "meanings": [
+      "守られるべき",
+      "保つこと"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 26,
+        "latin": "Pacta sunt servanda.",
+        "form": "servanda",
+        "meaning": "守られるべき"
+      },
+      {
+        "sententiaId": 87,
+        "latin": "Aequam memento rebus in arduis servare mentem.",
+        "form": "servare",
+        "meaning": "保つこと"
+      }
+    ]
+  },
+  {
+    "lemma": "sī",
+    "pos": "接続詞",
+    "meanings": [
+      "もし〜なら"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 43,
+        "latin": "Si vis pacem, para bellum.",
+        "form": "Si",
+        "meaning": "もし〜なら"
+      },
+      {
+        "sententiaId": 73,
+        "latin": "Si vis amari, ama.",
+        "form": "Si",
+        "meaning": "もし〜なら"
+      }
+    ]
+  },
+  {
+    "lemma": "sīc",
+    "pos": "副詞",
+    "meanings": [
+      "このようにして"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 55,
+        "latin": "Sic transit gloria mundi.",
+        "form": "Sic",
+        "meaning": "このようにして"
+      }
+    ]
+  },
+  {
+    "lemma": "similis",
+    "pos": "形容詞",
+    "meanings": [
+      "似た者は",
+      "似た者によって（を）"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 75,
+        "latin": "Similis simili gaudet.",
+        "form": "Similis",
+        "meaning": "似た者は"
+      },
+      {
+        "sententiaId": 75,
+        "latin": "Similis simili gaudet.",
+        "form": "simili",
+        "meaning": "似た者によって（を）"
+      }
+    ]
+  },
+  {
+    "lemma": "sine",
+    "pos": "前置詞（+奪格）",
+    "meanings": [
+      "〜なしに"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 38,
+        "latin": "Nulla dies sine linea.",
+        "form": "sine",
+        "meaning": "〜なしに"
+      }
+    ]
+  },
+  {
+    "lemma": "societās",
+    "pos": "名詞・女性",
+    "meanings": [
+      "社会、共同体"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 84,
+        "latin": "Ubi societas, ibi ius.",
+        "form": "societas",
+        "meaning": "社会、共同体"
+      }
+    ]
+  },
+  {
+    "lemma": "sōl",
+    "pos": "名詞・男性",
+    "meanings": [
+      "太陽"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 58,
+        "latin": "Nihil novi sub sole.",
+        "form": "sole",
+        "meaning": "太陽"
+      }
+    ]
+  },
+  {
+    "lemma": "solvō",
+    "pos": "動詞",
+    "meanings": [
+      "（それは）解決される"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 98,
+        "latin": "Solvitur ambulando.",
+        "form": "Solvitur",
+        "meaning": "（それは）解決される"
+      }
+    ]
+  },
+  {
+    "lemma": "spērō",
+    "pos": "動詞",
+    "meanings": [
+      "私は希望する"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 15,
+        "latin": "Dum spiro, spero.",
+        "form": "spero",
+        "meaning": "私は希望する"
+      }
+    ]
+  },
+  {
+    "lemma": "spīrō",
+    "pos": "動詞",
+    "meanings": [
+      "私は息をする"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 15,
+        "latin": "Dum spiro, spero.",
+        "form": "spiro",
+        "meaning": "私は息をする"
+      }
+    ]
+  },
+  {
+    "lemma": "stō",
+    "pos": "動詞",
+    "meanings": [
+      "立つ、存する"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 97,
+        "latin": "In medio stat virtus.",
+        "form": "stat",
+        "meaning": "立つ、存する"
+      }
+    ]
+  },
+  {
+    "lemma": "studium",
+    "pos": "名詞・中性",
+    "meanings": [
+      "学問・研究の"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 34,
+        "latin": "Repetitio est mater studiorum.",
+        "form": "studiorum",
+        "meaning": "学問・研究の"
+      }
+    ]
+  },
+  {
+    "lemma": "suāviter",
+    "pos": "副詞",
+    "meanings": [
+      "穏やかに、優しく"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 65,
+        "latin": "Fortiter in re, suaviter in modo.",
+        "form": "suaviter",
+        "meaning": "穏やかに、優しく"
+      }
+    ]
+  },
+  {
+    "lemma": "sub",
+    "pos": "前置詞（+奪格）",
+    "meanings": [
+      "〜の下に"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 58,
+        "latin": "Nihil novi sub sole.",
+        "form": "sub",
+        "meaning": "〜の下に"
+      }
+    ]
+  },
+  {
+    "lemma": "sum (esse)",
+    "pos": "不規則動詞",
+    "meanings": [
+      "私は存在する",
+      "〜である",
+      "〜たるべし"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 5,
+        "latin": "Cogito, ergo sum.",
+        "form": "sum",
+        "meaning": "私は存在する"
+      },
+      {
+        "sententiaId": 12,
+        "latin": "Errare humanum est.",
+        "form": "est",
+        "meaning": "〜である"
+      },
+      {
+        "sententiaId": 13,
+        "latin": "Scientia potentia est.",
+        "form": "est",
+        "meaning": "〜である"
+      },
+      {
+        "sententiaId": 26,
+        "latin": "Pacta sunt servanda.",
+        "form": "sunt",
+        "meaning": "〜である"
+      },
+      {
+        "sententiaId": 34,
+        "latin": "Repetitio est mater studiorum.",
+        "form": "est",
+        "meaning": "〜である"
+      },
+      {
+        "sententiaId": 41,
+        "latin": "Faber est suae quisque fortunae.",
+        "form": "est",
+        "meaning": "〜である"
+      },
+      {
+        "sententiaId": 45,
+        "latin": "Salus populi suprema lex esto.",
+        "form": "esto",
+        "meaning": "〜たるべし"
+      },
+      {
+        "sententiaId": 62,
+        "latin": "Fortuna caeca est.",
+        "form": "est",
+        "meaning": "〜である"
+      },
+      {
+        "sententiaId": 68,
+        "latin": "Non progredi est regredi.",
+        "form": "est",
+        "meaning": "〜である"
+      },
+      {
+        "sententiaId": 88,
+        "latin": "Vivere est cogitare.",
+        "form": "est",
+        "meaning": "〜である"
+      }
+    ]
+  },
+  {
+    "lemma": "summus",
+    "pos": "形容詞最上級",
+    "meanings": [
+      "最高の、極端な",
+      "最大の、極端な"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 85,
+        "latin": "Summum ius, summa iniuria.",
+        "form": "Summum",
+        "meaning": "最高の、極端な"
+      },
+      {
+        "sententiaId": 85,
+        "latin": "Summum ius, summa iniuria.",
+        "form": "summa",
+        "meaning": "最大の、極端な"
+      }
+    ]
+  },
+  {
+    "lemma": "suprēmus",
+    "pos": "形容詞最上級",
+    "meanings": [
+      "最高の"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 45,
+        "latin": "Salus populi suprema lex esto.",
+        "form": "suprema",
+        "meaning": "最高の"
+      }
+    ]
+  },
+  {
+    "lemma": "suus",
+    "pos": "所有形容詞",
+    "meanings": [
+      "自分自身の",
+      "それぞれ自身の"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 41,
+        "latin": "Faber est suae quisque fortunae.",
+        "form": "suae",
+        "meaning": "自分自身の"
+      },
+      {
+        "sententiaId": 80,
+        "latin": "Habent sua fata libelli.",
+        "form": "sua",
+        "meaning": "それぞれ自身の"
+      }
+    ]
+  },
+  {
+    "lemma": "tempus",
+    "pos": "名詞・中性",
+    "meanings": [
+      "時、時間",
+      "時よ",
+      "時は",
+      "時代は",
+      "時代よ"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 3,
+        "latin": "Tempus fugit.",
+        "form": "Tempus",
+        "meaning": "時、時間"
+      },
+      {
+        "sententiaId": 52,
+        "latin": "Tempus edax rerum.",
+        "form": "Tempus",
+        "meaning": "時よ"
+      },
+      {
+        "sententiaId": 53,
+        "latin": "Tempus omnia revelat.",
+        "form": "Tempus",
+        "meaning": "時は"
+      },
+      {
+        "sententiaId": 54,
+        "latin": "Tempora mutantur, nos et mutamur in illis.",
+        "form": "Tempora",
+        "meaning": "時代は"
+      },
+      {
+        "sententiaId": 86,
+        "latin": "O tempora, o mores!",
+        "form": "tempora",
+        "meaning": "時代よ"
+      }
+    ]
+  },
+  {
+    "lemma": "toga",
+    "pos": "名詞・女性",
+    "meanings": [
+      "トガ（文民）に"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 44,
+        "latin": "Cedant arma togae.",
+        "form": "togae",
+        "meaning": "トガ（文民）に"
+      }
+    ]
+  },
+  {
+    "lemma": "trahō",
+    "pos": "動詞",
+    "meanings": [
+      "引きずる"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 61,
+        "latin": "Ducunt volentem fata, nolentem trahunt.",
+        "form": "trahunt",
+        "meaning": "引きずる"
+      }
+    ]
+  },
+  {
+    "lemma": "trānseō",
+    "pos": "不規則動詞",
+    "meanings": [
+      "過ぎ去る"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 55,
+        "latin": "Sic transit gloria mundi.",
+        "form": "transit",
+        "meaning": "過ぎ去る"
+      }
+    ]
+  },
+  {
+    "lemma": "tū",
+    "pos": "人称代名詞",
+    "meanings": [
+      "お前（あなた）",
+      "あなたを",
+      "あなたに（あなたの番）"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 29,
+        "latin": "Et tu, Brute?",
+        "form": "tu",
+        "meaning": "お前（あなた）"
+      },
+      {
+        "sententiaId": 35,
+        "latin": "Nosce te ipsum.",
+        "form": "te",
+        "meaning": "あなたを"
+      },
+      {
+        "sententiaId": 56,
+        "latin": "Hodie mihi, cras tibi.",
+        "form": "tibi",
+        "meaning": "あなたに（あなたの番）"
+      }
+    ]
+  },
+  {
+    "lemma": "ubi",
+    "pos": "関係副詞",
+    "meanings": [
+      "〜あるところに"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 74,
+        "latin": "Ubi concordia, ibi victoria.",
+        "form": "Ubi",
+        "meaning": "〜あるところに"
+      },
+      {
+        "sententiaId": 84,
+        "latin": "Ubi societas, ibi ius.",
+        "form": "Ubi",
+        "meaning": "〜あるところに"
+      }
+    ]
+  },
+  {
+    "lemma": "ūnus",
+    "pos": "数詞",
+    "meanings": [
+      "ひとつのもの"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 92,
+        "latin": "E pluribus unum.",
+        "form": "unum",
+        "meaning": "ひとつのもの"
+      }
+    ]
+  },
+  {
+    "lemma": "ut",
+    "pos": "接続詞（+接続法）",
+    "meanings": [
+      "〜するために"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 83,
+        "latin": "Do ut des.",
+        "form": "ut",
+        "meaning": "〜するために"
+      }
+    ]
+  },
+  {
+    "lemma": "vādō",
+    "pos": "動詞",
+    "meanings": [
+      "あなたは行く"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 30,
+        "latin": "Quo vadis?",
+        "form": "vadis",
+        "meaning": "あなたは行く"
+      }
+    ]
+  },
+  {
+    "lemma": "vānitās",
+    "pos": "名詞・女性",
+    "meanings": [
+      "空虚、むなしさ",
+      "空虚のうちの"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 21,
+        "latin": "Vanitas vanitatum, et omnia vanitas.",
+        "form": "Vanitas",
+        "meaning": "空虚、むなしさ"
+      },
+      {
+        "sententiaId": 21,
+        "latin": "Vanitas vanitatum, et omnia vanitas.",
+        "form": "vanitatum",
+        "meaning": "空虚のうちの"
+      }
+    ]
+  },
+  {
+    "lemma": "veniō",
+    "pos": "動詞",
+    "meanings": [
+      "私は来た"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 6,
+        "latin": "Veni, vidi, vici.",
+        "form": "Veni",
+        "meaning": "私は来た"
+      }
+    ]
+  },
+  {
+    "lemma": "verbum",
+    "pos": "名詞・中性",
+    "meanings": [
+      "言葉",
+      "（話された）言葉は"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 40,
+        "latin": "Acta, non verba.",
+        "form": "verba",
+        "meaning": "言葉"
+      },
+      {
+        "sententiaId": 79,
+        "latin": "Verba volant, scripta manent.",
+        "form": "Verba",
+        "meaning": "（話された）言葉は"
+      }
+    ]
+  },
+  {
+    "lemma": "vēritās",
+    "pos": "名詞・女性",
+    "meanings": [
+      "真理、真実",
+      "真実",
+      "真理"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 19,
+        "latin": "Veritas vos liberabit.",
+        "form": "Veritas",
+        "meaning": "真理、真実"
+      },
+      {
+        "sententiaId": 20,
+        "latin": "In vino veritas.",
+        "form": "veritas",
+        "meaning": "真実"
+      },
+      {
+        "sententiaId": 37,
+        "latin": "Dubitando ad veritatem pervenimus.",
+        "form": "veritatem",
+        "meaning": "真理"
+      }
+    ]
+  },
+  {
+    "lemma": "via",
+    "pos": "名詞・女性",
+    "meanings": [
+      "道を"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 42,
+        "latin": "Aut viam inveniam aut faciam.",
+        "form": "viam",
+        "meaning": "道を"
+      },
+      {
+        "sententiaId": 60,
+        "latin": "Fata viam invenient.",
+        "form": "viam",
+        "meaning": "道を"
+      }
+    ]
+  },
+  {
+    "lemma": "victōria",
+    "pos": "名詞・女性",
+    "meanings": [
+      "勝利",
+      "勝利は"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 74,
+        "latin": "Ubi concordia, ibi victoria.",
+        "form": "victoria",
+        "meaning": "勝利"
+      },
+      {
+        "sententiaId": 90,
+        "latin": "Amat victoria curam.",
+        "form": "victoria",
+        "meaning": "勝利は"
+      }
+    ]
+  },
+  {
+    "lemma": "videō",
+    "pos": "動詞",
+    "meanings": [
+      "私は見た"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 6,
+        "latin": "Veni, vidi, vici.",
+        "form": "vidi",
+        "meaning": "私は見た"
+      }
+    ]
+  },
+  {
+    "lemma": "vincō",
+    "pos": "動詞",
+    "meanings": [
+      "私は勝った",
+      "打ち勝つ、征服する",
+      "打ち勝つ、克服する"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 6,
+        "latin": "Veni, vidi, vici.",
+        "form": "vici",
+        "meaning": "私は勝った"
+      },
+      {
+        "sententiaId": 10,
+        "latin": "Amor vincit omnia.",
+        "form": "vincit",
+        "meaning": "打ち勝つ、征服する"
+      },
+      {
+        "sententiaId": 39,
+        "latin": "Labor omnia vincit.",
+        "form": "vincit",
+        "meaning": "打ち勝つ、克服する"
+      }
+    ]
+  },
+  {
+    "lemma": "vīnum",
+    "pos": "名詞・中性",
+    "meanings": [
+      "ぶどう酒"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 20,
+        "latin": "In vino veritas.",
+        "form": "vino",
+        "meaning": "ぶどう酒"
+      }
+    ]
+  },
+  {
+    "lemma": "virtūs",
+    "pos": "名詞・女性",
+    "meanings": [
+      "美徳、徳が"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 97,
+        "latin": "In medio stat virtus.",
+        "form": "virtus",
+        "meaning": "美徳、徳が"
+      }
+    ]
+  },
+  {
+    "lemma": "vīta",
+    "pos": "名詞・女性",
+    "meanings": [
+      "人生、命",
+      "人生のために",
+      "人生は"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 4,
+        "latin": "Ars longa, vita brevis.",
+        "form": "vita",
+        "meaning": "人生、命"
+      },
+      {
+        "sententiaId": 32,
+        "latin": "Non scholae, sed vitae discimus.",
+        "form": "vitae",
+        "meaning": "人生のために"
+      },
+      {
+        "sententiaId": 51,
+        "latin": "Vita brevis, occasio praeceps.",
+        "form": "Vita",
+        "meaning": "人生は"
+      }
+    ]
+  },
+  {
+    "lemma": "vīvō",
+    "pos": "動詞",
+    "meanings": [
+      "生きること",
+      "生きよ、栄えよ"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 88,
+        "latin": "Vivere est cogitare.",
+        "form": "Vivere",
+        "meaning": "生きること"
+      },
+      {
+        "sententiaId": 94,
+        "latin": "Vivat, crescat, floreat!",
+        "form": "Vivat",
+        "meaning": "生きよ、栄えよ"
+      },
+      {
+        "sententiaId": 99,
+        "latin": "Memento vivere.",
+        "form": "vivere",
+        "meaning": "生きること"
+      }
+    ]
+  },
+  {
+    "lemma": "volō",
+    "pos": "不規則動詞・動詞",
+    "meanings": [
+      "あなたが望む",
+      "望む者（従う者）を",
+      "飛び去る"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 43,
+        "latin": "Si vis pacem, para bellum.",
+        "form": "vis",
+        "meaning": "あなたが望む"
+      },
+      {
+        "sententiaId": 61,
+        "latin": "Ducunt volentem fata, nolentem trahunt.",
+        "form": "volentem",
+        "meaning": "望む者（従う者）を"
+      },
+      {
+        "sententiaId": 73,
+        "latin": "Si vis amari, ama.",
+        "form": "vis",
+        "meaning": "あなたが望む"
+      },
+      {
+        "sententiaId": 79,
+        "latin": "Verba volant, scripta manent.",
+        "form": "volant",
+        "meaning": "飛び去る"
+      }
+    ]
+  },
+  {
+    "lemma": "vōs",
+    "pos": "人称代名詞",
+    "meanings": [
+      "あなたがたを"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 19,
+        "latin": "Veritas vos liberabit.",
+        "form": "vos",
+        "meaning": "あなたがたを"
+      }
+    ]
+  },
+  {
+    "lemma": "vōx",
+    "pos": "名詞・女性",
+    "meanings": [
+      "声"
+    ],
+    "occurrences": [
+      {
+        "sententiaId": 28,
+        "latin": "Vox populi, vox Dei.",
+        "form": "Vox",
+        "meaning": "声"
+      }
+    ]
+  }
+]
