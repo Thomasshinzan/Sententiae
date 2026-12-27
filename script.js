@@ -838,6 +838,8 @@ function bindEvents() {
   });
 
   el.prevPageBtn.addEventListener('click', () => stepPage(-1));
+  document.getElementById('mobile-prev-btn')?.addEventListener('click', () => { switchView('reader'); stepPage(-1); });
+  document.getElementById('mobile-next-btn')?.addEventListener('click', () => { switchView('reader'); stepPage(1); });
   el.nextPageBtn.addEventListener('click', () => stepPage(1));
   el.openTocBtn.addEventListener('click', () => {
     switchView('toc');

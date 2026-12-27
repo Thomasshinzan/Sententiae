@@ -16,7 +16,7 @@
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./style.css?v=2" />
   </head>
   <body id="top">
     <!-- Compact Top Header -->
@@ -31,6 +31,7 @@
         </nav>
 
         <div class="header-action">
+          <button type="button" class="icon-action-btn" data-view="lexicon">単語集</button>
           <button type="button" class="icon-action-btn" id="header-random-btn" title="ランダムな格言へ移動">
             乱数頁
           </button>
@@ -213,32 +214,24 @@
     </main>
 
     <!-- Mobile Fixed Bottom Navigation -->
-    <nav class="mobile-bottom-nav" aria-label="モバイルナビゲーション">
-      <button type="button" class="mobile-tab is-active" data-view="reader">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-          <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 22V5.5Z" />
-          <path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5A2.5 2.5 0 0 1 20 22V5.5Z" />
-        </svg>
-        <span>本文</span>
+    <nav class="mobile-bottom-nav" aria-label="ページ移動">
+      <button type="button" class="mobile-tab" id="mobile-prev-btn" aria-label="前の格言へ">
+        <span class="mobile-tab-arrow">←</span><span>前へ</span>
       </button>
-      <button type="button" class="mobile-tab" data-view="toc">
+      <button type="button" class="mobile-tab" id="mobile-toc-btn" data-view="toc">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
           <path d="M4 7h16M4 12h16M4 17h11" stroke-linecap="round" />
         </svg>
         <span id="mobile-toc-label">目次</span>
       </button>
-      <button type="button" class="mobile-tab" data-view="lexicon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-          <path d="M6 4h11a2 2 0 0 1 2 2v14H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z" />
-          <path d="M8 8h7M8 12h5" stroke-linecap="round" />
-        </svg>
-        <span>単語集</span>
+      <button type="button" class="mobile-tab" id="mobile-next-btn" aria-label="次の格言へ">
+        <span class="mobile-tab-arrow">→</span><span>次へ</span>
       </button>
     </nav>
 
     <!-- Status Toast -->
     <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-    <script type="module" src="./script.js"></script>
+    <script type="module" src="./script.js?v=2"></script>
   </body>
 </html>

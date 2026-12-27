@@ -962,3 +962,6 @@ body.hide-linguistics [data-lang='linguistics'] {
     bottom: 24px;
   }
 }
+
+.mobile-tab-arrow{font-size:1.1rem;line-height:1}
+@media (max-width:767px){.page-turn-bar{display:none}}
